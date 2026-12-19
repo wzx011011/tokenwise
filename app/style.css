@@ -744,3 +744,60 @@ td small, th small { display: block; font-weight: normal; }
   .work-counts div { padding-inline: .7rem; }
   .hist-bin { grid-template-columns: 5.65rem 1fr 2rem 2rem; font-size: .74rem; }
 }
+
+/* ModelDial boards share the same chart, with separate measurement scopes. */
+.board-links, .execution-detail { grid-column: 1/-1; }
+.board-links small { padding-bottom: .65rem; }
+.metrics [data-config] { margin: -.28rem -.5rem; padding: .28rem .5rem; color: var(--deep); border-radius: 6px; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--brandline); }
+.metrics [data-config]:is(:hover,[aria-pressed=true]) { background: var(--soft); text-decoration: none; }
+.metrics tr:has([data-config][aria-pressed=true]),
+.metrics tr:has([data-config][aria-pressed=true]) > th[scope=row] { background: var(--hover); }
+.metrics small em { margin-left: .4rem; color: var(--warn); font-style: normal; }
+.execution-detail { display: grid; gap: var(--gap); grid-template-columns: repeat(auto-fit,minmax(min(100%, 32rem), 1fr)); scroll-margin-top: 6rem; }
+.scene { min-width: 0; container-type: inline-size; scroll-margin-top: 1rem; }
+.scene .section-head { flex-wrap: wrap; gap: .4rem 1rem; border-bottom: 1px solid var(--rule); min-height: 64px; }
+.scene h2, .scene .section-head span { overflow-wrap: anywhere; }
+.scene h2::before { content: ""; display: inline-block; width: .65rem; height: .65rem; background: var(--series); margin-right: .65rem; border-radius: 50%; }
+.scene.s1 h2::before { border-radius: 2px; }
+.scene .section-head span, .scene p { font-size: .84rem; color: var(--muted); }
+.scene-body { display: grid; grid-template-columns: minmax(0,1.6fr) minmax(0,1fr); gap: 1.5rem 2.5rem; padding: 1.3rem; }
+.scene-body h3 { margin-bottom: .85rem; display: flex; align-items: center; justify-content: space-between; }
+.scene-body h3 strong { color: var(--accent); font-size: 1.12rem; }
+.scene :is(td,th) { padding: .65rem .5rem; text-align: right; }
+.scene th:first-child { text-align: left; }
+.scene td:nth-child(2) { font-weight: 650; }
+.scene thead th { font-size: .83rem; }
+.scene th small { font-size: .76rem; }
+.token-breakdown dl > div { display: flex; justify-content: space-between; border-top: 1px solid var(--rule); font-size: .9rem; padding: .45rem 0; }
+.token-breakdown dt { color: var(--muted); }
+.token-breakdown dd { font-weight: 550; }
+.token-breakdown p { margin-top: .6rem; }
+.scene .source-flags { display: flex; gap: .5rem; align-items: center; color: var(--warn); padding: 0 1.3rem 1.25rem; }
+.scene .source-flags svg { flex: none; }
+@container (max-width: 54rem) {
+  .scene-body { grid-template-columns: minmax(0,1fr); }
+}
+@container (max-width: 32rem) {
+  .scene-body { padding: .9rem; }
+  .scene :is(th,td) { padding-inline: .2rem; font-size: .83rem; }
+  .scene thead th { font-size: .75rem; }
+  .scene tbody th span { display: none; }
+  .scene th small { font-size: .71rem; }
+}
+@container (max-width: 20rem) {
+  .scene-body { padding-inline: .65rem; }
+  .scene :is(th,td) { padding-inline: .14rem; font-size: .77rem; }
+  .scene thead th { font-size: .71rem; }
+}
+@media (max-width: 38rem) {
+  .board-links small { display: none; }
+  .board-links a { text-align: center; flex: 1; }
+  .radar[data-board=execution] .metrics tbody td:nth-child(3)::before { content: "三场 Token"; }
+  .radar[data-board=execution] .metrics tbody td:nth-child(6)::before { content: "目标"; }
+  .radar[data-board=execution] .metrics tbody td:nth-child(7)::before { content: "应变"; }
+  .radar[data-board=execution] .metrics tbody td:nth-child(8)::before { content: "验证"; }
+  .radar[data-board=execution] .metrics tbody td:nth-child(9)::before { content: "排险"; }
+  .radar[data-board=execution] .metrics tbody td:nth-child(10)::before { content: "步数"; }
+  .metrics [data-config] { min-height: 38px; }
+  .metrics [data-config] + small { margin-left: .35rem; }
+}

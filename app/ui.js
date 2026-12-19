@@ -1,8 +1,8 @@
 import { escape, regions, comparePlans, subscriptions, officialPlans, catalogSummary, filterCatalog,
-  planDetails, toggleLabel, vendors } from './official-view.js?v=cd84c08f7c40';
-import { modelReference, modelLink, modelSummary, modelFromHash, setProfile } from './modeldial.js?v=cd84c08f7c40';
-import { icon, illustration, vendorIcon, initTheme } from './visuals.js?v=cd84c08f7c40';
-import { benchmarkPage, benchmarkSummary, handleBenchmark } from './benchmark.js?v=cd84c08f7c40';
+  planDetails, toggleLabel, vendors } from './official-view.js?v=9a6dcece859f';
+import { modelReference, modelLink, modelSummary, referenceFromHash, referenceHash, setProfile } from './modeldial.js?v=9a6dcece859f';
+import { icon, illustration, vendorIcon, initTheme } from './visuals.js?v=9a6dcece859f';
+import { benchmarkPage, benchmarkSummary, handleBenchmark } from './benchmark.js?v=9a6dcece859f';
 
 const local = false;
 const lab = null;
@@ -12,6 +12,7 @@ const filters = byId('filters');
 const profiles = new Map();
 let filterMode;
 let referenceModel;
+let referenceBoard = 'coding';
 let compareModel;
 const selected = [];
 const owned = { demo: [], official: [] };
@@ -79,16 +80,18 @@ function navigation(view, demo) {
   workspace.classList.toggle('reference', reference || benchmark);
   workspace.classList.toggle('browse', browsing);
   byId('toolbar').hidden = !browsing;
-  byId('summary').innerHTML = browsing ? catalogSummary() : reference ? modelSummary() : benchmark ? benchmarkSummary() : '';
+  byId('summary').innerHTML = browsing ? catalogSummary() : reference ? modelSummary(referenceBoard) : benchmark ? benchmarkSummary() : '';
   byId('art').hidden = !(reference || browsing || benchmark);
   byId('data-label').hidden = !demo && !pilot;
   byId('data-label').textContent = demo ? '虚构算例 · 非模型实测' : pilot ? '本地预览 · 单题试测' : '';
   byId('footer-source').textContent = demo ? '数据来源 · TokenWise PRD v0.1 第 4 节' :
     benchmark ? '来源 · 本项目 Orca 匿名汇总与 TokenWise 原创题库' :
-    reference ? '编程评测数据来自 ModelDial Radar' : reviewed ? '仅限人工审核通过的多题批次' : pilot ? '试测记录仅保存在当前浏览器' : '价格和权限以厂商结账页和官方说明为准';
+    reference ? '评测数据来自 ModelDial Radar' : reviewed ? '仅限人工审核通过的多题批次' : pilot ? '试测记录仅保存在当前浏览器' : '价格和权限以厂商结账页和官方说明为准';
   [byId('title').textContent, byId('subtitle').textContent] = browsing
     ? ['AI 订阅套餐对比', '选择 2–4 个套餐，比较月费、模型权限与额度限制。']
-    : reference ? ['模型与推理档参考', '对照不同推理档的编程表现、Token 消耗和耗时。']
+    : reference ? ['模型与推理档参考', referenceBoard === 'execution'
+      ? '对比三个多轮工程场景中的得分、交互轮数、Token 和耗时。'
+      : '对照不同推理档的编程表现、Token 消耗和耗时。']
     : benchmark ? ['基准评测', '查看真实任务用量，下载同题对照的评测材料。']
     : reviewed ? ['审核结果', '按任务分组查看已审核的配置，比较通过率与每次成功交付的 Token。']
     : pilot ? ['试测批次', '导入脱敏记录，核对各配置的通过次数、用量与逐轮证据。'] : lab.views[view];
@@ -193,8 +196,9 @@ function render() {
     return;
   }
   if (view === 'modeldial') {
-    content.innerHTML = modelReference(referenceModel, showScores, compareModel, profiles);
+    content.innerHTML = modelReference(referenceModel, showScores, compareModel, profiles, referenceBoard);
     referenceModel = byId('reference-model').value;
+    compareModel = byId('reference-compare').value || undefined;
     return;
   }
   if (!demo && view === 'plans') {
@@ -244,13 +248,14 @@ function applySharedFilters() {
 
 function navigate() {
   for (const modal of document.querySelectorAll('dialog[open]')) modal.close();
-  const linkedModel = modelFromHash(location.hash);
-  if (linkedModel) {
-    referenceModel = linkedModel;
-    compareModel = undefined;
+  const linked = referenceFromHash(location.hash);
+  if (linked || location.hash === '#modeldial') {
+    referenceBoard = linked?.board ?? 'coding';
+    referenceModel = linked?.model;
+    compareModel = linked?.compare;
     showScores = false;
   }
-  if (!local && !linkedModel && location.hash && !['#plans', '#modeldial', '#benchmark', '#benchmark?tab=cases', '#benchmark?tab=method'].includes(location.hash)) {
+  if (!local && !linked && location.hash && !['#plans', '#modeldial', '#benchmark', '#benchmark?tab=cases', '#benchmark?tab=method'].includes(location.hash)) {
     window.history.replaceState(null, '', '#plans');
   }
   applySharedFilters();
@@ -303,7 +308,7 @@ content.addEventListener('change', async event => {
     if (id === 'reference-model') referenceModel = event.target.value;
     else compareModel = event.target.value;
     if (compareModel === referenceModel) compareModel = undefined;
-    if (modelFromHash(location.hash)) history.replaceState(null, '', '#modeldial?model=' + encodeURIComponent(referenceModel));
+    history.replaceState(null, '', referenceHash(referenceBoard, referenceModel, compareModel));
     render();
     byId(id).focus({ preventScroll: true });
     return;
@@ -321,6 +326,18 @@ content.addEventListener('click', async event => {
     button = event.target.closest('.subscription')?.querySelector('.expand');
   }
   if (!button) return;
+  if (button.dataset.config) {
+    const controls = [...content.querySelectorAll('[data-profile]')];
+    const select = controls.find(node =>
+      [...node.options].some(o => o.value === button.dataset.config));
+    if (!select) return;
+    select.value = button.dataset.config;
+    select.dispatchEvent(new Event('change', {bubbles:true}));
+    const detail = byId('execution-detail').children[controls.indexOf(select)];
+    detail.focus({preventScroll:true});
+    detail.scrollIntoView({block:'nearest'});
+    return;
+  }
   if (currentView() === 'benchmark') return handleBenchmark(button, content);
   if (button.dataset.unset) return removeFilter(button.dataset.unset);
   if (button.id === 'show-profile') {

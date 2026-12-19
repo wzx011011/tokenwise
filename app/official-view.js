@@ -1,5 +1,5 @@
-import { catalog, verifiedOn } from './catalog.js?v=cd84c08f7c40';
-import { icon, vendorIcon } from './visuals.js?v=cd84c08f7c40';
+import { catalog, verifiedOn } from './catalog.js?v=9a6dcece859f';
+import { icon, vendorIcon } from './visuals.js?v=9a6dcece859f';
 
 export const escape = value => String(value).replace(/[&<>"']/g, char => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
