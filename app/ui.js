@@ -1,7 +1,8 @@
 import { escape, regions, comparePlans, subscriptions, officialPlans, catalogSummary, filterCatalog,
-  planDetails, toggleLabel, vendors } from './official-view.js?v=90a9e4446030';
-import { modelReference, modelLink, modelSummary, modelFromHash, setProfile } from './modeldial.js?v=90a9e4446030';
-import { icon, illustration, vendorIcon, initTheme } from './visuals.js?v=90a9e4446030';
+  planDetails, toggleLabel, vendors } from './official-view.js?v=cd84c08f7c40';
+import { modelReference, modelLink, modelSummary, modelFromHash, setProfile } from './modeldial.js?v=cd84c08f7c40';
+import { icon, illustration, vendorIcon, initTheme } from './visuals.js?v=cd84c08f7c40';
+import { benchmarkPage, benchmarkSummary, handleBenchmark } from './benchmark.js?v=cd84c08f7c40';
 
 const local = false;
 const lab = null;
@@ -71,21 +72,24 @@ function navigation(view, demo) {
   });
   const browsing = !demo && view === 'plans';
   const reference = view === 'modeldial';
+  const benchmark = view === 'benchmark';
   const reviewed = !demo && view === 'recommend';
   const pilot = !demo && view === 'rank';
   const workspace = document.querySelector('.workspace');
-  workspace.classList.toggle('reference', reference);
+  workspace.classList.toggle('reference', reference || benchmark);
   workspace.classList.toggle('browse', browsing);
   byId('toolbar').hidden = !browsing;
-  byId('summary').innerHTML = browsing ? catalogSummary() : reference ? modelSummary() : '';
-  byId('art').hidden = !(reference || browsing);
+  byId('summary').innerHTML = browsing ? catalogSummary() : reference ? modelSummary() : benchmark ? benchmarkSummary() : '';
+  byId('art').hidden = !(reference || browsing || benchmark);
   byId('data-label').hidden = !demo && !pilot;
   byId('data-label').textContent = demo ? '虚构算例 · 非模型实测' : pilot ? '本地预览 · 单题试测' : '';
   byId('footer-source').textContent = demo ? '数据来源 · TokenWise PRD v0.1 第 4 节' :
+    benchmark ? '来源 · 本项目 Orca 匿名汇总与 TokenWise 原创题库' :
     reference ? '编程评测数据来自 ModelDial Radar' : reviewed ? '仅限人工审核通过的多题批次' : pilot ? '试测记录仅保存在当前浏览器' : '价格和权限以厂商结账页和官方说明为准';
   [byId('title').textContent, byId('subtitle').textContent] = browsing
     ? ['AI 订阅套餐对比', '选择 2–4 个套餐，比较月费、模型权限与额度限制。']
     : reference ? ['模型与推理档参考', '对照不同推理档的编程表现、Token 消耗和耗时。']
+    : benchmark ? ['基准评测', '查看真实任务用量，下载同题对照的评测材料。']
     : reviewed ? ['审核结果', '按任务分组查看已审核的配置，比较通过率与每次成功交付的 Token。']
     : pilot ? ['试测批次', '导入脱敏记录，核对各配置的通过次数、用量与逐轮证据。'] : lab.views[view];
   document.title = `${byId('title').textContent} · TokenWise`;
@@ -184,6 +188,10 @@ function render() {
   configureFilters(demo, view);
   const settings = readFilters();
   byId('result-status').textContent = '';
+  if (view === 'benchmark') {
+    content.innerHTML = benchmarkPage();
+    return;
+  }
   if (view === 'modeldial') {
     content.innerHTML = modelReference(referenceModel, showScores, compareModel, profiles);
     referenceModel = byId('reference-model').value;
@@ -215,7 +223,7 @@ function render() {
 function currentView() {
   const key = location.hash.slice(isDemo() ? 6 : 1).split('?')[0];
   if (isDemo()) return ['plans', 'recommend', 'rank'].includes(key) ? key : 'recommend';
-  if (key === 'modeldial' || (local && ['rank', 'recommend'].includes(key))) return key;
+  if (key === 'modeldial' || key === 'benchmark' || (local && ['rank', 'recommend'].includes(key))) return key;
   return 'plans';
 }
 
@@ -242,7 +250,7 @@ function navigate() {
     compareModel = undefined;
     showScores = false;
   }
-  if (!local && !linkedModel && location.hash && !['#plans', '#modeldial'].includes(location.hash)) {
+  if (!local && !linkedModel && location.hash && !['#plans', '#modeldial', '#benchmark', '#benchmark?tab=cases', '#benchmark?tab=method'].includes(location.hash)) {
     window.history.replaceState(null, '', '#plans');
   }
   applySharedFilters();
@@ -313,6 +321,7 @@ content.addEventListener('click', async event => {
     button = event.target.closest('.subscription')?.querySelector('.expand');
   }
   if (!button) return;
+  if (currentView() === 'benchmark') return handleBenchmark(button, content);
   if (button.dataset.unset) return removeFilter(button.dataset.unset);
   if (button.id === 'show-profile') {
     const profile = content.querySelector('.profile');

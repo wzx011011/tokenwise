@@ -1,0 +1,1 @@
+export const observations = {"schema":1,"model":"gpt-6.3-astra","efforts":["high","max"],"startDay":"2026-12-19","endDay":"2026-12-20","measured":6,"unmatched":0,"totalTokens":15247966,"medianTokens":2600000,"medianSeconds":490,"tokenCounts":[1,1,2,2],"durationCounts":[0,4,2,0]};

@@ -1,6 +1,6 @@
-import { icon } from './visuals.js?v=90a9e4446030';
-import { snapshot } from './modeldial-data.js?v=90a9e4446030';
-import { escape } from './official-view.js?v=90a9e4446030';
+import { icon } from './visuals.js?v=cd84c08f7c40';
+import { snapshot } from './modeldial-data.js?v=cd84c08f7c40';
+import { escape } from './official-view.js?v=cd84c08f7c40';
 
 const models = new Map(snapshot.rows.map(row => [row.model, row.name]));
 const modelOptions = [...models].sort((a, b) => a[1].localeCompare(b[1], 'zh-CN'));
