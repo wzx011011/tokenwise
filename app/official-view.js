@@ -1,5 +1,5 @@
-import { catalog, verifiedOn } from './catalog.js?v=815b43edcc5b';
-import { icon, vendorIcon } from './visuals.js?v=815b43edcc5b';
+import { catalog, verifiedOn } from './catalog.js?v=90a9e4446030';
+import { icon, vendorIcon } from './visuals.js?v=90a9e4446030';
 
 export const escape = value => String(value).replace(/[&<>"']/g, char => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
@@ -11,9 +11,10 @@ export const vendors = [...new Set(catalog.map(p => p.vendor))];
 export const outdated = date => Date.now() - Date.parse(date) > 30 * 86400000;
 
 export function catalogSummary() {
+  const latest = catalog.map(p => p.priceVerifiedOn ?? p.verifiedOn).sort().at(-1) ?? verifiedOn;
   return `<span>${icon('building', 16)}${vendors.length} 家厂商</span>
     <span>${icon('layers', 16)}${catalog.length} 个套餐</span>
-    <span>${icon('calendar', 16)}${verifiedOn.replaceAll('-', '.')} ${outdated(verifiedOn) ? '待更新' : '核验'}</span>`;
+    <span>${icon('calendar', 16)}${outdated(latest) ? '月价待更新' : '最近核价'} ${latest.replaceAll('-', '.')}</span>`;
 }
 
 // Give every provider a turn before showing additional tiers. This is not a ranking.
@@ -44,6 +45,13 @@ const price = plan => Number.isFinite(plan.monthly)
   ? `<strong>${plan.currency === 'USD' ? '$' : '¥'}${plan.monthly.toLocaleString('zh-CN')}</strong><span>${escape(plan.currency)}<span class="period"> / 月</span></span>`
   : '待核实';
 const list = values => escape(values.join('、') || '待核实');
+function verifiedDates(plan) {
+  const date = value => escape(value) + (outdated(value) ? ' · 待更新' : '');
+  const fields = [['月价', plan.priceVerifiedOn], ['年价', plan.annualVerifiedOn], ['额度数值', plan.quotaAmountVerifiedOn]]
+    .filter(([, value]) => value && value !== plan.verifiedOn);
+  if (!fields.length) return date(plan.verifiedOn);
+  return [...fields, ['其余项目', plan.verifiedOn]].map(([label, value]) => label + ' ' + date(value)).join('<br>');
+}
 const fields = [
   ['月付价格', p => `<div class="price">${price(p)}</div>`],
   ['额度与限制', p => escape(p.quota ?? '未披露')],
@@ -53,7 +61,7 @@ const fields = [
   ['另行计费', p => escape(p.api ?? '待核实')],
   ['年付与折月', p => escape(p.annual ?? '待核实')],
   ['地区与税费', p => regions[p.region] + ' · ' + escape(p.tax ?? '未知')],
-  ['核验日期', p => escape(p.verifiedOn) + (outdated(p.verifiedOn) ? ' · 待更新' : '')],
+  ['核验日期', verifiedDates],
   ['官方来源', p => p.sources.map(([label, url]) =>
     `<a href="${escape(url)}" target="_blank" rel="noopener noreferrer">${escape(label)}${icon('external', 13)}</a>`).join(' ')],
 ];
