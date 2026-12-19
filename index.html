@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="tokenwise-mode" content="public">
+  <meta name="theme-color" content="#f5f8f7">
+  <meta name="description" content="按地区、月预算、模型和客户端筛选 AI 订阅，比较原币价格、额度与权限，查阅编程评测得分和消耗。">
+  <title>AI 订阅套餐对比 · TokenWise</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='10' fill='%23075445'/%3E%3Cpath fill='white' d='M6 9h24l-4 6H10zM14 17h8l-4 12z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./app/style.css">
+  <script type="module" src="./app/ui.js"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="shell header-inner">
+      <a class="brand" href="#plans" aria-label="TokenWise 首页">
+        <svg aria-hidden="true" width="36" height="36" viewBox="0 0 36 36">
+          <rect width="36" height="36" rx="10" fill="#075445"/>
+          <path fill="white" d="M6 9h24l-4 6H10z"/><path fill="#86efbf" d="M14 17h8l-4 12z"/>
+        </svg>TokenWise
+      </a>
+      <nav aria-label="主导航">
+        <a href="#plans">套餐对比</a>
+        <a href="#modeldial">模型参考</a>
+      </nav>
+      <nav id="local-nav" aria-label="本地开发" hidden></nav>
+    </div>
+  </header>
+  <main class="shell">
+    <noscript>请启用 JavaScript 查看套餐和模型数据。</noscript>
+    <div class="intro">
+      <div>
+        <div class="sample" id="data-label" hidden></div>
+        <h1 id="title" tabindex="-1">AI 订阅套餐对比</h1>
+        <p id="subtitle">按预算和使用场景筛选，选择 2–4 个套餐并排比较。</p>
+      </div>
+      <a id="reference-link" href="#modeldial">查看模型得分与用量 <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="workspace reference">
+      <aside class="panel filters" aria-label="筛选条件">
+        <form id="filters">
+          <div id="catalog-filters" hidden>
+            <label>地区<select id="region"></select></label>
+            <div>
+              <label for="budget">月预算上限</label>
+              <div class="money">
+                <select id="currency" aria-label="预算币种"></select>
+                <input id="budget" type="number" min="0" step="any" inputmode="decimal" placeholder="不限">
+              </div>
+            </div>
+            <label>厂商<select id="vendor"></select></label>
+            <label>模型<select id="model"></select></label>
+            <label>客户端<select id="client"></select></label>
+          </div>
+          <label id="task-label" hidden>任务<select id="task"><option></option></select></label>
+          <details id="ownership">
+            <summary>已持有的套餐<span id="owned-count"></span></summary>
+            <fieldset id="plan-options"><legend class="sr-only">已持有的套餐</legend></fieldset>
+            <p class="hint">未勾选时显示全部套餐。</p>
+          </details>
+          <fieldset class="threshold" hidden>
+            <legend>最低通过率</legend>
+            <div class="segments">
+              <label><input type="radio" name="minimum" value="90" checked><span>90%</span></label>
+              <label><input type="radio" name="minimum" value="95"><span>95%</span></label>
+            </div>
+            <label>P90 耗时上限（秒）
+              <input id="p90" type="number" min="1" step="1" placeholder="不限">
+            </label>
+          </fieldset>
+          <button class="quiet" type="reset">重置筛选</button>
+        </form>
+      </aside>
+      <p id="result-status" class="sr-only" role="status"></p>
+      <section id="content" aria-label="结果"></section>
+    </div>
+    <footer><strong>TokenWise</strong><span id="footer-source"></span></footer>
+    <div id="selection" hidden></div>
+  </main>
+  <dialog id="comparison" aria-labelledby="comparison-title">
+    <form method="dialog" class="section-head">
+      <h2 id="comparison-title">套餐对比</h2>
+      <button class="button">关闭对比</button>
+    </form>
+    <div id="comparison-content"></div>
+  </dialog>
+  <dialog id="evidence" aria-labelledby="evidence-title">
+    <form method="dialog"><button class="button">关闭证据</button></form>
+    <div id="evidence-content"></div>
+  </dialog>
+</body>
+</html>
