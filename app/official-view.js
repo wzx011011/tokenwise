@@ -1,85 +1,127 @@
-import { catalog, verifiedOn } from './catalog.js';
+import { catalog, verifiedOn } from './catalog.js?v=815b43edcc5b';
+import { icon, vendorIcon } from './visuals.js?v=815b43edcc5b';
+
 export const escape = value => String(value).replace(/[&<>"']/g, char => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
 })[char]);
 
 export const regions = { US: '美国', CN: '中国内地' };
-export const subscriptions = catalog.map(plan => ({
-  region: 'US', currency: 'USD', verifiedOn, models: [], clients: [], ...plan,
-}));
+export const subscriptions = catalog;
+export const vendors = [...new Set(catalog.map(p => p.vendor))];
+export const outdated = date => Date.now() - Date.parse(date) > 30 * 86400000;
+
+export function catalogSummary() {
+  return `<span>${icon('building', 16)}${vendors.length} 家厂商</span>
+    <span>${icon('layers', 16)}${catalog.length} 个套餐</span>
+    <span>${icon('calendar', 16)}${verifiedOn.replaceAll('-', '.')} ${outdated(verifiedOn) ? '待更新' : '核验'}</span>`;
+}
+
+// Give every provider a turn before showing additional tiers. This is not a ranking.
+const leads = ['chatgpt-plus', 'claude-pro', 'google-ai-pro', 'copilot-pro', 'kimi-plus',
+  'bailian-token-lite', 'tencent-general-lite'];
+const normalize = value => value.normalize('NFKC').toLowerCase().replace(/[\s._-]/g, '');
+const searchIndex = new Map(catalog.map(p => [p.id, [p.name, p.vendor, ...p.models, ...p.clients].map(normalize)]));
+
+export function filterCatalog({ plans = [], providers = [], region, budget, currency = 'USD',
+  model, client, query = '', sort = 'default' } = {}) {
+  const needle = normalize(query);
+  const visible = catalog.filter(p =>
+    (!plans.length || plans.includes(p.id)) && (!providers.length || providers.includes(p.vendor)) &&
+    (!region || region === p.region) && (!model || p.models.includes(model)) &&
+    (!client || p.clients.includes(client)) &&
+    (budget == null || (currency === p.currency && Number.isFinite(p.monthly) && p.monthly <= budget)) &&
+    (!needle || searchIndex.get(p.id).some(value => value.includes(needle))));
+  if (sort === 'asc' || sort === 'desc') {
+    return visible.sort((a, b) => b.currency.localeCompare(a.currency) ||
+      (sort === 'asc' ? 1 : -1) * (a.monthly - b.monthly));
+  }
+  if (sort === 'vendor' || new Set(visible.map(p => p.vendor)).size < 2) return visible;
+  const rank = p => leads.includes(p.id) ? leads.indexOf(p.id) : leads.length;
+  return visible.sort((a, b) => rank(a) - rank(b));
+}
 
 const price = plan => Number.isFinite(plan.monthly)
-  ? `<strong>${plan.monthly.toLocaleString('zh-CN')}</strong> ${escape(plan.currency)}`
+  ? `<strong>${plan.currency === 'USD' ? '$' : '¥'}${plan.monthly.toLocaleString('zh-CN')}</strong><span>${escape(plan.currency)}<span class="period"> / 月</span></span>`
   : '待核实';
 const list = values => escape(values.join('、') || '待核实');
 const fields = [
-  ['地区', plan => regions[plan.region] ?? escape(plan.region)],
-  ['月付', price],
-  ['年付 / 折月', plan => escape(plan.annual ?? '待核实')],
-  ['税费', plan => escape(plan.tax ?? '未知')],
-  ['模型', plan => list(plan.models)],
-  ['模型权限', plan => escape(plan.access ?? '具体版本与推理档待核实')],
-  ['客户端', plan => list(plan.clients.length ? plan.clients : [plan.entry]) +
-    (plan.clients.length && plan.entry && plan.entry !== plan.clients.join('、') ? `<small>${escape(plan.entry)}</small>` : '')],
-  ['额度与限制', plan => escape(plan.quota ?? '未披露')],
-  ['另行计费', plan => escape(plan.api ?? '待核实')],
-  ['核验日期', plan => escape(plan.verifiedOn) +
-    (Date.now() - Date.parse(plan.verifiedOn) > 30 * 86400000 ? ' · 待更新' : '')],
-  ['官方来源', plan => plan.sources.map(([label, url]) =>
-    `<a href="${escape(url)}" target="_blank" rel="noopener noreferrer">${escape(label)} ↗</a>`).join('　')],
+  ['月付价格', p => `<div class="price">${price(p)}</div>`],
+  ['额度与限制', p => escape(p.quota ?? '未披露')],
+  ['代表模型', p => list(p.models)],
+  ['模型权限', p => escape(p.access ?? '待核实')],
+  ['客户端', p => list(p.clients) + (p.entry ? `<small>${escape(p.entry)}</small>` : '')],
+  ['另行计费', p => escape(p.api ?? '待核实')],
+  ['年付与折月', p => escape(p.annual ?? '待核实')],
+  ['地区与税费', p => regions[p.region] + ' · ' + escape(p.tax ?? '未知')],
+  ['核验日期', p => escape(p.verifiedOn) + (outdated(p.verifiedOn) ? ' · 待更新' : '')],
+  ['官方来源', p => p.sources.map(([label, url]) =>
+    `<a href="${escape(url)}" target="_blank" rel="noopener noreferrer">${escape(label)}${icon('external', 13)}</a>`).join(' ')],
 ];
 
 export function comparePlans(selected) {
-  return `<p class="note">按原币展示常规月费。模型权限因客户端而异，可左右滚动查看各套餐。</p>
-    <div class="table-scroll catalog" tabindex="0" role="region" aria-label="官方套餐对比"><table>
-      <thead><tr><th scope="col">项目</th>${selected.map(plan => `<th scope="col">${escape(plan.name)}</th>`).join('')}</tr></thead>
-      <tbody>${fields.map(([label, cell]) => `<tr><th scope="row">${label}</th>${selected.map(plan => `<td>${cell(plan)}</td>`).join('')}</tr>`).join('')}</tbody>
+  const currencies = new Set(selected.map(plan => plan.currency));
+  return `<p class="note">${currencies.size > 1 ? '各套餐按原币计价，未换算汇率。' : ''}订阅额度和 API 费用分列，点数与 Token 不能直接换算。</p>
+    <div class="table-scroll catalog" tabindex="0" role="region" aria-label="官方套餐对比">
+    <table style="--cols:${selected.length}">
+      <thead><tr><th scope="col">项目</th>${selected.map(p => `<th scope="col">${vendorIcon(p.vendor)}${escape(p.name)}</th>`).join('')}</tr></thead>
+      <tbody>${fields.map(([label, cell]) => {
+        const values = selected.map(cell);
+        return `<tr ${new Set(values).size === 1 ? 'data-equal' : ''}><th scope="row">${label}</th>${values.map(value => `<td>${value}</td>`).join('')}</tr>`;
+      }).join('')}</tbody>
     </table></div>`;
 }
 
-// Always show the matched option even when a plan supports many models or clients.
-function highlights(values, match, limit) {
-  if (values.length <= limit) return list(values);
-  const sample = values.slice(0, limit);
-  if (match && !sample.includes(match)) sample[limit - 1] = match;
-  return `${list(sample)} 等 ${values.length} 个`;
+const toggleText = chosen => chosen ? icon('check', 17) + '已选' : icon('plus', 17) + '对比';
+export function toggleLabel(plan, chosen) {
+  return `${toggleText(chosen)}<span class="sr-only"> ${escape(plan.name)}</span>`;
 }
 
-function planRow(plan, selected, comparison) {
-  const chosen = selected.includes(plan);
+function highlights(plan, { model, query }) {
+  const { models } = plan;
+  if (!models.length) return '待核实';
+  const match = model || (normalize(query) && models.find(value => normalize(value).includes(normalize(query))));
+  const sample = match ? [match, ...models.filter(value => value !== match)] : models;
+  const remaining = models.length > 1 ? `<span class="more remaining">+${models.length - 1}</span>` : '';
+  const more = models.length > 2 ? `<span class="more" title="另有 ${models.length - 2} 个模型">+${models.length - 2}</span>` : '';
+  return `<span>${escape(sample[0])}${remaining}</span>${sample.length > 1 ? `<small>${escape(sample[1])}${more}</small>` : ''}`;
+}
+
+function planRow(p, selected, filters) {
+  const chosen = selected.includes(p);
+  const id = escape(p.id);
   return `<article class="subscription">
-    <div class="plan-name">
-      <span aria-hidden="true" class="monogram" data-vendor="${escape(plan.vendor)}">${escape(plan.vendor.slice(0, 1))}</span>
-      <div><h3>${escape(plan.name)}</h3><small>${escape(plan.vendor)} · ${regions[plan.region] ?? escape(plan.region)}</small></div>
+    <div class="plan-name">${vendorIcon(p.vendor)}
+      <div><h3>${escape(p.name)}</h3><small>${escape(p.vendor)} · ${regions[p.region]}${outdated(p.verifiedOn) ? ' · 待更新' : ''}</small></div>
     </div>
-    <div class="price">${price(plan)}<span class="mobile"> / 月</span></div>
-    <div class="models"><span class="mobile">模型</span>${highlights(plan.models, comparison.model, 4)}</div>
-    <div class="clients"><span class="mobile">客户端</span>${highlights(plan.clients.length ? plan.clients : [plan.entry], comparison.client, 4)}</div>
-    <button class="toggle-plan" data-plan="${escape(plan.id)}" aria-pressed="${chosen}"
-      ${!chosen && selected.length >= 4 ? 'disabled' : ''}>
-      <span aria-hidden="true">${chosen ? '✓' : '＋'}</span> 对比<span class="sr-only"> ${escape(plan.name)}</span>
-    </button>
-    <button class="expand" aria-expanded="false" aria-controls="info-${escape(plan.id)}">详情<span class="sr-only"> · ${escape(plan.name)}</span></button>
-    <dl hidden id="info-${escape(plan.id)}">${fields.map(([name, cell]) => `<div><dt>${name}</dt><dd>${cell(plan)}</dd></div>`).join('')}</dl>
+    <div class="price">${price(p)}</div>
+    <div class="models"><span class="mobile">代表模型</span><div>${highlights(p, filters)}</div></div>
+    <div class="limits"><span class="mobile">额度规则</span><div>${escape(p.limits[0])}<small>${escape(p.limits[1])}</small></div></div>
+    <div class="row-actions">
+      <button class="toggle-plan" data-plan="${id}" aria-pressed="${chosen}" ${!chosen && selected.length >= 4 ? 'disabled' : ''}>${toggleLabel(p, chosen)}</button>
+      <button class="expand" aria-expanded="false" aria-controls="info-${id}" title="查看详情"><span>详情</span><span class="sr-only"> · ${escape(p.name)}</span>${icon('down')}</button>
+    </div>
+    <div hidden id="info-${id}" class="details"></div>
   </article>`;
 }
 
-export function officialPlans(settings, comparison, selected = []) {
-  const { vendor, region, model, client, budget, currency = 'USD' } = comparison;
-  const visible = subscriptions.filter(plan =>
-    (!settings.plans.length || settings.plans.includes(plan.id)) &&
-    (!vendor || vendor === plan.vendor) && (!region || region === plan.region) &&
-    (!model || plan.models.includes(model)) && (!client || plan.clients.includes(client)) &&
-    (budget == null || (currency === plan.currency && Number.isFinite(plan.monthly) && plan.monthly <= budget)));
-  return `<div class="count-line">
-      <h2>${visible.length} 个套餐</h2>
-      <span>官方公布 · ${budget == null ? '按原币展示月费' : `仅显示月费不超过 ${budget} ${escape(currency)} 的套餐`}</span>
+export function planDetails(plan, modelLink) {
+  return `<dl>${fields.slice(1).map(([name, cell]) =>
+    `<div><dt>${name}</dt><dd>${name === '代表模型' && plan.models.length
+      ? plan.models.map(modelLink).join('、') : cell(plan)}</dd></div>`).join('')}</dl>`;
+}
+
+export function officialPlans(visible, filters, selected) {
+  const notes = [];
+  if (filters.model && filters.client) notes.push('模型和客户端分别匹配，请展开详情核对具体组合权限。');
+  if (['asc', 'desc'].includes(filters.sort) && new Set(visible.map(p => p.currency)).size > 1) {
+    notes.push('美元与人民币分别排序，未换算汇率。');
+  }
+  if (!visible.length) return `<div class="panel empty">${icon('search', 28)}<h2>没有匹配的套餐</h2>
+    <p>试试缩短搜索词、放宽预算或减少筛选条件。</p><button class="button" type="reset" form="filters">重置筛选</button></div>`;
+  return `${notes.length ? `<p class="access-note">${icon('info', 17)}${notes.join(' ')}</p>` : ''}
+    <div class="listings">
+      <div class="column-head" aria-hidden="true"><span>套餐名称</span><span>月付价格</span><span>代表模型</span><span>额度规则</span><span>操作</span></div>
+      ${visible.map(p => planRow(p, selected, filters)).join('')}
     </div>
-    ${model && client ? '<p class="note access-note">模型和客户端分别匹配。请展开详情核对该客户端是否支持所选模型。</p>' : ''}
-    ${visible.length ? `<div class="panel listings">
-      <div class="column-head" aria-hidden="true"><span>套餐 / 地区</span><span>月付价格</span><span>代表模型</span><span>客户端</span><span>操作</span></div>
-      ${visible.map(plan => planRow(plan, selected, comparison)).join('')}
-    </div>
-    <p class="note">套餐内的模型版本与额度可能随时间调整。展开「详情」查看权限、核验日期和官方来源。</p>` :
-    '<div class="panel empty"><h2>没有匹配的套餐</h2><p>试试放宽预算或减少筛选条件。</p><button class="text-button" type="reset" form="filters">重置筛选</button></div>'}`;
+    <p class="note">展开详情可查看客户端、年付价格、额外费用和官方来源。</p>`;
 }

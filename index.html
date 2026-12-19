@@ -2,62 +2,83 @@
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="tokenwise-mode" content="public">
   <meta name="theme-color" content="#f5f8f7">
-  <meta name="description" content="按地区、月预算、模型和客户端筛选 AI 订阅，比较原币价格、额度与权限，查阅编程评测得分和消耗。">
+  <meta name="description" content="查找和比较中美 AI 订阅套餐的月费、额度、模型与客户端权限。按推理档查看 ModelDial 编程评测得分和 Token 消耗。">
   <title>AI 订阅套餐对比 · TokenWise</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='10' fill='%23075445'/%3E%3Cpath fill='white' d='M6 9h24l-4 6H10zM14 17h8l-4 12z'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="./app/style.css">
-  <script type="module" src="./app/ui.js"></script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%23029779' d='m1 12 19-10 19 10-19 10zm0 8 5-3 14 8 14-8 5 3-19 11zM1 28l5-3 14 9 14-9 5 3-19 11z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./app/style.css?v=815b43edcc5b">
+  <script type="module" src="./app/ui.js?v=815b43edcc5b"></script>
 </head>
 <body>
   <header class="header">
     <div class="shell header-inner">
       <a class="brand" href="#plans" aria-label="TokenWise 首页">
-        <svg aria-hidden="true" width="36" height="36" viewBox="0 0 36 36">
-          <rect width="36" height="36" rx="10" fill="#075445"/>
-          <path fill="white" d="M6 9h24l-4 6H10z"/><path fill="#86efbf" d="M14 17h8l-4 12z"/>
+        <svg aria-hidden="true" width="36" height="36" viewBox="0 0 40 40">
+          <path fill="#087e68" d="m2 27 4-2.2 14 7.4 14-7.4 4 2.2q2 1.2 0 2.4L22 38q-2 1-4 0L2 29.4q-2-1.2 0-2.4Z"/>
+          <path fill="#12ad89" d="m2 18.6 4-2.2 14 7.4 14-7.4 4 2.2q2 1.2 0 2.4L22 29.6q-2 1-4 0L2 21q-2-1.2 0-2.4Z"/>
+          <path fill="#1bc496" d="M2 10 18 1.6q2-1 4 0L38 10q2 1.2 0 2.4L22 21q-2 1-4 0L2 12.4Q0 11.2 2 10Z"/>
+          <path fill="white" d="m12 8 5-2.5L29 12l-5 2.5-3.5-2-6 3.2-4-2.2 6-3.2Z"/>
         </svg>TokenWise
       </a>
       <nav aria-label="主导航">
-        <a href="#plans">套餐对比</a>
-        <a href="#modeldial">模型参考</a>
+        <a href="#plans"><i data-icon="plans"></i>套餐对比</a>
+        <a href="#modeldial"><i data-icon="model"></i>模型参考</a>
       </nav>
-      <nav id="local-nav" aria-label="本地开发" hidden></nav>
+      <div class="header-actions">
+        <button id="about" aria-label="数据说明" aria-haspopup="dialog"><i data-icon="book"></i><span>数据说明</span></button>
+        <button id="theme" aria-label="切换深色模式"><i data-icon="moon"></i></button>
+      </div>
     </div>
+    <nav class="shell" id="local-nav" aria-label="本地开发" hidden></nav>
   </header>
-  <main class="shell">
+  <main>
     <noscript>请启用 JavaScript 查看套餐和模型数据。</noscript>
     <div class="intro">
-      <div>
-        <div class="sample" id="data-label" hidden></div>
-        <h1 id="title" tabindex="-1">AI 订阅套餐对比</h1>
-        <p id="subtitle">按预算和使用场景筛选，选择 2–4 个套餐并排比较。</p>
+      <div class="shell intro-inner">
+        <div class="intro-copy">
+          <div class="sample" id="data-label" hidden></div>
+          <h1 id="title" tabindex="-1">AI 订阅套餐对比</h1>
+          <p id="subtitle">按预算筛选，选择 2–4 个套餐并排比较。</p>
+          <div id="summary"></div>
+        </div>
+        <div id="art" aria-hidden="true"></div>
       </div>
-      <a id="reference-link" href="#modeldial">查看模型得分与用量 <span aria-hidden="true">→</span></a>
     </div>
-    <div class="workspace reference">
+    <div class="shell workspace reference">
       <aside class="panel filters" aria-label="筛选条件">
         <form id="filters">
+          <div class="filter-title">
+            <h2 id="filter-heading"><i data-icon="filter"></i>筛选条件</h2>
+            <button class="quiet" type="reset"><i data-icon="reset"></i>重置</button>
+            <button class="icon-btn" type="button" id="dismiss-filters" aria-label="关闭筛选"><i data-icon="close"></i></button>
+          </div>
           <div id="catalog-filters" hidden>
-            <label>地区<select id="region"></select></label>
-            <div>
+            <fieldset class="field" id="region">
+              <legend>地区</legend>
+              <div class="segments">
+                <label><input type="radio" name="region" value="" checked><span>全部</span></label>
+                <label><input type="radio" name="region" value="US"><span>美国</span></label>
+                <label><input type="radio" name="region" value="CN"><span>中国内地</span></label>
+              </div>
+            </fieldset>
+            <div class="field">
               <label for="budget">月预算上限</label>
               <div class="money">
                 <select id="currency" aria-label="预算币种"></select>
                 <input id="budget" type="number" min="0" step="any" inputmode="decimal" placeholder="不限">
               </div>
             </div>
-            <label>厂商<select id="vendor"></select></label>
-            <label>模型<select id="model"></select></label>
-            <label>客户端<select id="client"></select></label>
+            <fieldset class="field" id="vendor"><legend>厂商</legend></fieldset>
+            <label class="field">模型<select id="model"></select></label>
+            <label class="field">客户端<select id="client"></select></label>
           </div>
-          <label id="task-label" hidden>任务<select id="task"><option></option></select></label>
+          <label class="field" id="task-label" hidden>任务<select id="task"><option></option></select></label>
           <details id="ownership">
-            <summary>已持有的套餐<span id="owned-count"></span></summary>
-            <fieldset id="plan-options"><legend class="sr-only">已持有的套餐</legend></fieldset>
+            <summary>已持有的套餐<span id="owned-count"></span><i data-icon="down"></i></summary>
             <p class="hint">未勾选时显示全部套餐。</p>
+            <fieldset id="plan-options"><legend class="sr-only">已持有的套餐</legend></fieldset>
           </details>
           <fieldset class="threshold" hidden>
             <legend>最低通过率</legend>
@@ -69,25 +90,65 @@
               <input id="p90" type="number" min="1" step="1" placeholder="不限">
             </label>
           </fieldset>
-          <button class="quiet" type="reset">重置筛选</button>
+          <div class="apply"><button type="button" class="button" id="see-results">查看结果</button></div>
         </form>
       </aside>
-      <p id="result-status" class="sr-only" role="status"></p>
-      <section id="content" aria-label="结果"></section>
+      <div class="results">
+        <div id="toolbar" hidden>
+          <h2>套餐列表 <span id="count"></span></h2>
+          <label class="search"><i data-icon="search"></i>
+            <input type="search" id="query" aria-label="搜索套餐、厂商或模型" placeholder="搜索套餐、厂商或模型" autocomplete="off">
+            <kbd>/</kbd>
+          </label>
+          <button id="filter-trigger" aria-haspopup="dialog"><i data-icon="filter"></i>筛选<span id="filter-count"></span></button>
+          <label class="sort"><i data-icon="sort"></i>
+            <select aria-label="套餐排序" id="sort">
+              <option value="default">默认排序</option><option value="asc">月费从低到高</option>
+              <option value="desc">月费从高到低</option><option value="vendor">按厂商分组</option>
+            </select>
+          </label>
+          <div class="display-mode" role="group" aria-label="套餐布局">
+            <button aria-label="列表视图" title="列表视图" data-mode="list" aria-pressed="true"><i data-icon="list"></i></button>
+            <button aria-label="卡片视图" title="卡片视图" data-mode="cards" aria-pressed="false"><i data-icon="grid"></i></button>
+          </div>
+        </div>
+        <p id="result-status" class="sr-only" role="status"></p>
+        <section id="content" aria-label="结果"></section>
+      </div>
     </div>
-    <footer><strong>TokenWise</strong><span id="footer-source"></span></footer>
+    <footer class="shell"><strong>TokenWise</strong><span id="footer-source"></span></footer>
+    <button id="to-top" aria-label="返回顶部" title="返回顶部" hidden><i data-icon="down"></i></button>
     <div id="selection" hidden></div>
   </main>
+  <dialog id="filter-dialog" aria-labelledby="filter-heading"></dialog>
   <dialog id="comparison" aria-labelledby="comparison-title">
     <form method="dialog" class="section-head">
       <h2 id="comparison-title">套餐对比</h2>
-      <button class="button">关闭对比</button>
+      <label class="check"><input type="checkbox" id="differences">只看差异</label>
+      <button class="icon-btn" aria-label="关闭对比"><i data-icon="close"></i></button>
     </form>
     <div id="comparison-content"></div>
   </dialog>
   <dialog id="evidence" aria-labelledby="evidence-title">
     <form method="dialog"><button class="button">关闭证据</button></form>
     <div id="evidence-content"></div>
+  </dialog>
+  <dialog id="method" aria-labelledby="method-title">
+    <form method="dialog" class="section-head">
+      <h2 id="method-title">数据说明</h2>
+      <button class="icon-btn" aria-label="关闭说明"><i data-icon="close"></i></button>
+    </form>
+    <div class="prose">
+      <h3>套餐与价格</h3>
+      <p>各厂商美国或中国内地官网的个人套餐常规月价，按原币展示。年费折月价、限时优惠、税费和官方链接见各套餐详情。超过 30 天未核验的套餐会标注待更新。</p>
+      <p>默认先展示各家的一档套餐，顺序不代表推荐。按月费排序时，美元和人民币各自排序。填写预算后，只匹配所选币种。</p>
+      <h3>额度和模型权限</h3>
+      <p>不同厂商按时间窗口、请求数或点数计量，不能直接换算成 Token。模型和客户端分别筛选，具体组合请核对详情中的模型权限。API 费用单列。</p>
+      <h3>模型参考</h3>
+      <p>编程评测引用 <a href="https://modeldial.com/leaderboard/coding" target="_blank" rel="noopener noreferrer">ModelDial Radar</a> 的公开快照。综合分不能换算成任务通过率，部分用量仅覆盖已披露的记录。详见模型参考页的批次与许可。</p>
+      <h3>隐私</h3>
+      <p>搜索和套餐选择都在当前页面完成，无需登录。仅外观偏好保存在本机。</p>
+    </div>
   </dialog>
 </body>
 </html>

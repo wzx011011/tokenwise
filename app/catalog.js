@@ -31,6 +31,7 @@ function chatPro(monthly, speed) {
   return {
     ...chatGPT, id: `chatgpt-pro-${monthly}`, name: `ChatGPT Pro ${monthly}`, monthly,
     access: `含 Codex Cloud，视开放进度而定。ChatGPT 的 Pro 推理档对应 Codex 的 Ultra。GPT-6.3 Astra 无 Ultrafast。${speed}`,
+    limits: ['每周共享额度', '无 5 小时限制'],
     quota: 'ChatGPT 与 Codex 共享周额度，无五小时窗口。100、200、500 档周额依次增加，提速可能加快消耗。用尽可等重置或另购适用点数。固定 Token 数未披露。',
     api: `API 单独计量。符合资格并激活后每月可获 USD ${monthly} 抵用额，首次按比例发放，当期到期。`,
     sources: [['价格、周额度与加速', openai + '9793128-about-chatgpt-pro-tiers'], ...chatSources],
@@ -47,6 +48,7 @@ function claudePlan(tier, monthly, details, quota) {
     entry: 'Claude Code 通过个人订阅登录，与 Claude 网页和桌面端共享用量。',
     models: ['Claude Opus 5.5', 'Claude Sonnet 5.5', 'Claude Haiku 5.5', ...(pro ? [] : ['Claude Fable 5.2'])],
     access: pro ? 'Fable 5.2 需另付用量点数，不计入常规权益。' : '含 Fable 5.2，最多可用周额度的一半。',
+    limits: pro ? ['5 小时 + 每周', '多端共享额度'] : tier === 'Max' ? ['5 小时 + 每周', 'Pro 额度的 5 倍'] : ['周额度为 Pro 的 10 倍', '另有账号验证限制'],
     quota: quota + '各入口共享，消耗随模型、对话和文件大小变化。固定 Token 数未披露。',
     api: pro ? 'Claude API 独立计费，不含每月 API 抵用额。'
       : `API 单独计量。新订户满七天后可绑定 Console 组织领取每月 USD ${monthly} 抵用额。`,
@@ -74,6 +76,7 @@ function copilotPlan(id, name, monthly, base, flex) {
       'Gemini 4 Carbon', 'Gemini 4 Neon', 'GPT-6.2 Sol', 'GPT-6.2 Astra', 'GPT-6.3 Astra'],
     access: (id === 'pro' ? '仅部分模型可选。' : id === 'max' ? '优先访问高级模型。' : '可访问高级模型。')
       + '列举月付套餐模型，各客户端的模型、上下文与推理档有差异。',
+    limits: [`${(base + flex).toLocaleString('en-US')} AI Credits`, '每月重置，含浮动额度'],
     quota: `每月 ${base} 基础 + ${flex} 浮动 Flex，共 ${base + flex} AI Credits。先扣基础，跨入口共享，每月 1 日 UTC 00:00 重置，不结转。固定 Token 数未披露。`,
     api: '可设预算另购 Copilot 用量，每 AI Credit 为 USD 0.01。通用模型 API 权益未知。',
     sources: [
@@ -97,6 +100,7 @@ function googlePlan(id, name, monthly, limit) {
     models: ['Gemini Helium', 'Gemini 4 Hydrogen', ...(plus ? [] : codingModels)],
     access: plus ? 'Gemini 应用上下文 128K。Antigravity 仅列有限访问，具体模型未知。'
       : `Gemini 应用上下文 1M。Antigravity 和 AI Studio 可用 ${codingModels.join('、')}。`,
+    limits: ['5 小时 + 每周', '算力为' + limit.trim()],
     quota: `Gemini 算力上限为${limit}，每五小时刷新，受周上限约束。按模型、功能与对话复杂度扣减。固定 Token 数未披露。`,
     api: '通用 Gemini API 调用额度未知，未计入应用权益。',
     sources: [
@@ -120,6 +124,7 @@ function kimiPlan(tier, monthly, total, agent) {
     access: code ? '列举 Kimi Code 模型。K3.1 Pro 系列仅支持思考模式，默认 high。'
       + (highspeed ? 'K3 和 K3.1 Pro 支持 1M 上下文。Highspeed 消耗约为标准版两倍。' : 'K3.1 Pro Highspeed 需 Pro 及以上。')
       : '可用深度研究与文件处理，不含 Kimi Code。具体模型版本未知。',
+    limits: [code ? agent.slice(1) : '可同时运行 1 个任务', code ? '代码另限 5 小时窗口' : '每月重置'],
     quota: `新套餐${agent}。会员功能共享月额度，年付也按月刷新，不结转。固定 Token 数未披露。`
       + (code ? 'Kimi Code 另有滚动五小时限制，无周限额。' : ''),
     api: 'Kimi 开放平台独立计费，会员权益与开放平台余额不互通。',
@@ -143,6 +148,7 @@ function bailianPlan(tier, monthly, credits, agents, promo) {
     entry: '在工具中配置百炼 Token Plan 的密钥和接入地址。',
     access: `个人版限华北 2（北京），列举编程相关模型。支持 ${agents} 个并发 Agent。`
       + (promo ? `符合条件的新客限时价 CNY ${promo} / 月，至北京时间 2027-01-01 00:00。` : ''),
+    limits: [credits.toLocaleString('en-US') + ' Credits', '按订阅月重置'],
     quota: `每订阅月 ${credits} Credits，部分模型有分时优惠。用尽可另购用量包。固定 Token 数未披露。`,
     api: toolsOnly,
     sources: [
@@ -164,6 +170,7 @@ function tencentPlan(series, tier, monthly, credits) {
     entry: '通用与 Hy 使用同一套个人版密钥，按模型 ID 匹配套餐。',
     access: hy ? '限混元模型，暂不支持多模态。Hy3 计划于 2026-12-30 下线。'
       : '通用个人版四档共享同一模型清单，列举部分可选版本。选择 Auto 时由平台路由。',
+    limits: [credits.toLocaleString('en-US') + ' 积分', '按订阅月重置'],
     quota: `每订阅月 ${credits} 积分，各工具共享，到期不结转。并发随套餐与资源动态调整，固定 Token 数未披露。`,
     api: toolsOnly,
     sources: [['个人版价格、积分、模型与工具', 'https://cloud.tencent.com/document/product/1823/130060']],
@@ -175,12 +182,14 @@ export const catalog = [
     ...chatGPT, id: 'chatgpt-go', name: 'ChatGPT Go', monthly: 8,
     clients: ['ChatGPT 网页', 'ChatGPT App', 'Codex 桌面端'], models: ['GPT-6 Luna'],
     access: '聊天默认使用 GPT-6 Luna，可单次延长思考，无模型选择器。不含 Codex Cloud。',
+    limits: ['动态额度', '高峰期可能限流'],
     quota: '上传、生成图片等工具额度高于免费档，高峰期可能临时限流。固定 Token 数未披露。',
     sources: chatSources,
   },
   {
     ...chatGPT, id: 'chatgpt-plus', name: 'ChatGPT Plus', monthly: 20,
     access: '可选推理档，聊天不含 Pro 模型。GPT-6.3 Astra 可在 Work 或 Codex 中查找。云端 Codex 按资格开放。',
+    limits: ['5 小时 + 每周', '多端共享逐步开放'],
     quota: '正逐步推出 ChatGPT 与 Codex 共享额度。五小时和每周窗口均需有余量。用尽可等重置或另购适用点数。固定 Token 数未披露。',
     sources: [['月费与共享额度', openai + '6950777-what-is-chatgpt-plus'], ...chatSources],
   },
@@ -209,6 +218,7 @@ export const catalog = [
     entry: '在工具中配置百炼 Coding Plan 专用密钥和接入地址。',
     models: ['qwen3.7-plus', 'qwen3.6-plus', 'kimi-k2.5', 'glm-5', 'MiniMax-M2.5', 'qwen3.5-plus'],
     access: '仅支持所列版本。限量发售，新客首月 CNY 39.90，优惠截止日未知，续费按常规价。',
+    limits: ['90,000 次请求 / 月', '另有 5 小时和周限制'],
     quota: '按模型请求计，滚动五小时 6,000 次，每周 45,000 次，每月 90,000 次。北京时间周一及订阅日零点分别重置周、月额度。用尽即停。固定 Token 数未披露。',
     api: toolsOnly,
     sources: [

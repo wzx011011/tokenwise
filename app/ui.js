@@ -1,12 +1,14 @@
-import { escape, comparePlans, regions, subscriptions, officialPlans } from './official-view.js';
-import { modelReference } from './modeldial.js';
+import { escape, regions, comparePlans, subscriptions, officialPlans, catalogSummary, filterCatalog,
+  planDetails, toggleLabel, vendors } from './official-view.js?v=815b43edcc5b';
+import { modelReference, modelLink, modelSummary, modelFromHash, setProfile } from './modeldial.js?v=815b43edcc5b';
+import { icon, illustration, vendorIcon, initTheme } from './visuals.js?v=815b43edcc5b';
 
 const local = false;
 const lab = null;
 const byId = id => document.getElementById(id);
 const content = byId('content');
 const filters = byId('filters');
-const dialog = byId('evidence');
+const profiles = new Map();
 let filterMode;
 let referenceModel;
 let compareModel;
@@ -21,9 +23,18 @@ function options(id, values, all, labels = {}) {
   for (const value of unique(values)) select.add(new Option(labels[value] ?? value, value));
 }
 
-options('region', subscriptions.map(plan => plan.region), '全部地区', regions);
+for (const el of document.querySelectorAll('[data-icon]')) el.outerHTML = icon(el.dataset.icon);
+initTheme(byId('theme'));
+byId('art').innerHTML = illustration();
+byId('about').addEventListener('click', () => byId('method').showModal());
+
 options('currency', subscriptions.map(plan => plan.currency));
-options('vendor', subscriptions.map(plan => plan.vendor), '全部厂商');
+for (const vendor of vendors) {
+  const count = subscriptions.filter(p => p.vendor === vendor).length;
+  byId('vendor').insertAdjacentHTML('beforeend', `<label class="check">
+    <input type="checkbox" name="vendors" value="${escape(vendor)}">
+    ${vendorIcon(vendor)}${escape(vendor)}<small>${count}</small></label>`);
+}
 options('model', subscriptions.flatMap(plan => plan.models), '全部模型');
 options('client', subscriptions.flatMap(plan => plan.clients), '全部客户端');
 
@@ -65,14 +76,16 @@ function navigation(view, demo) {
   const workspace = document.querySelector('.workspace');
   workspace.classList.toggle('reference', reference);
   workspace.classList.toggle('browse', browsing);
-  byId('reference-link').hidden = !browsing;
+  byId('toolbar').hidden = !browsing;
+  byId('summary').innerHTML = browsing ? catalogSummary() : reference ? modelSummary() : '';
+  byId('art').hidden = !(reference || browsing);
   byId('data-label').hidden = !demo && !pilot;
   byId('data-label').textContent = demo ? '虚构算例 · 非模型实测' : pilot ? '本地预览 · 单题试测' : '';
   byId('footer-source').textContent = demo ? '数据来源 · TokenWise PRD v0.1 第 4 节' :
     reference ? '编程评测数据来自 ModelDial Radar' : reviewed ? '仅限人工审核通过的多题批次' : pilot ? '试测记录仅保存在当前浏览器' : '价格和权限以厂商结账页和官方说明为准';
   [byId('title').textContent, byId('subtitle').textContent] = browsing
-    ? ['AI 订阅套餐对比', '按预算和使用场景筛选，选择 2–4 个套餐并排比较。']
-    : reference ? ['模型与推理档参考', '选择模型，对照各档位在 ModelDial 编程评测中的得分与消耗。']
+    ? ['AI 订阅套餐对比', '选择 2–4 个套餐，比较月费、模型权限与额度限制。']
+    : reference ? ['模型与推理档参考', '对照不同推理档的编程表现、Token 消耗和耗时。']
     : reviewed ? ['审核结果', '按任务分组查看已审核的配置，比较通过率与每次成功交付的 Token。']
     : pilot ? ['试测批次', '导入脱敏记录，核对各配置的通过次数、用量与逐轮证据。'] : lab.views[view];
   document.title = `${byId('title').textContent} · TokenWise`;
@@ -81,29 +94,41 @@ function navigation(view, demo) {
 function updateSelection() {
   const bar = byId('selection');
   bar.hidden = !selected.length || isDemo() || currentView() !== 'plans';
-  bar.innerHTML = `<strong role="status">已选 ${selected.length} / 4</strong>
-    <div class="chosen">${selected.map(plan => `<button data-remove="${escape(plan.id)}" aria-label="移除 ${escape(plan.name)}">${escape(plan.name)} ×</button>`).join('')}</div>
-    <button class="quiet" id="clear">清空</button>
+  document.body.classList.toggle('selecting', !bar.hidden);
+  bar.innerHTML = `<strong role="status">${icon('compare', 20)} 已选 ${selected.length} / 4</strong>
+    <div class="chosen">${selected.map(plan => `<button data-remove="${escape(plan.id)}" aria-label="移除 ${escape(plan.name)}">${vendorIcon(plan.vendor)}<span>${escape(plan.name)}</span>${icon('close', 15)}</button>`).join('')}</div>
+    <button id="clear">清空</button>
     <button class="button" id="compare" ${selected.length < 2 ? 'disabled' : ''}>${selected.length < 2 ? '再选一个' : '并排对比'}</button>`;
   for (const button of content.querySelectorAll('[data-plan]')) {
     const chosen = selected.some(plan => plan.id === button.dataset.plan);
     button.setAttribute('aria-pressed', String(chosen));
-    button.firstElementChild.textContent = chosen ? '✓' : '＋';
+    button.innerHTML = toggleLabel(subscriptions.find(p => p.id === button.dataset.plan), chosen);
     button.disabled = !chosen && selected.length >= 4;
   }
 }
 
 function togglePlan(id) {
+  const first = !selected.length;
   const index = selected.findIndex(plan => plan.id === id);
   if (index >= 0) selected.splice(index, 1);
   else if (selected.length < 4) selected.push(subscriptions.find(plan => plan.id === id));
   updateSelection();
+  if (first && narrow.matches) {
+    // Keep the next visible action above the comparison tray when it first opens.
+    const row = content.querySelector('[data-plan="' + id + '"]').closest('.subscription');
+    const next = row.nextElementSibling?.querySelector('[data-plan]');
+    const button = next && next.getBoundingClientRect().bottom <= innerHeight
+      ? next : row.querySelector('[data-plan]');
+    const overlap = button.getBoundingClientRect().bottom + 14 - byId('selection').getBoundingClientRect().top;
+    if (overlap > 0) window.scrollBy(0, overlap);
+  }
 }
 
 byId('selection').addEventListener('click', event => {
   const button = event.target.closest('button');
   if (!button) return;
   if (button.id === 'compare') {
+    byId('differences').checked = false;
     byId('comparison-content').innerHTML = comparePlans(selected);
     byId('comparison').showModal();
     byId('comparison').scrollTop = 0;
@@ -113,7 +138,7 @@ byId('selection').addEventListener('click', event => {
     selected.length = 0;
     updateSelection();
   } else if (button.dataset.remove) togglePlan(button.dataset.remove);
-  (byId('selection').hidden ? content.querySelector('[data-plan]') ?? byId('region') : byId('clear')).focus();
+  (byId('selection').hidden ? content.querySelector('[data-plan]') ?? byId('query') : byId('clear')).focus();
 });
 
 function readFilters() {
@@ -126,6 +151,33 @@ function readFilters() {
   };
 }
 
+function filterChips(filter) {
+  const chips = [];
+  const add = (key, label) => chips.push(`<button data-unset="${escape(key)}" aria-label="取消筛选 ${escape(label)}">${escape(label)}${icon('close', 14)}</button>`);
+  if (filter.region) add('region', regions[filter.region]);
+  if (filter.budget != null) add('budget', `≤ ${filter.budget} ${filter.currency}`);
+  for (const name of filter.providers) add('vendor:' + name, name);
+  if (filter.model) add('model', filter.model);
+  if (filter.client) add('client', filter.client);
+  if (filter.plans.length) add('owned', `已持有 ${filter.plans.length} 个`);
+  byId('filter-count').textContent = chips.length || '';
+  return chips.length ? `<div class="chips">${chips.join('')}</div>` : '';
+}
+
+function removeFilter(key) {
+  if (key === 'region') filters.querySelector('[name="region"][value=""]').checked = true;
+  else if (key === 'owned') {
+    for (const input of filters.querySelectorAll('[name="plans"]')) input.checked = false;
+    owned.official = [];
+  } else if (key.startsWith('vendor:')) {
+    for (const input of filters.querySelectorAll('[name="vendors"]')) {
+      if (input.value === key.slice(7)) input.checked = false;
+    }
+  } else byId(key).value = '';
+  render();
+  (content.querySelector('[data-unset]') ?? byId('query')).focus({ preventScroll: true });
+}
+
 function render() {
   const view = currentView();
   const demo = isDemo();
@@ -133,20 +185,28 @@ function render() {
   const settings = readFilters();
   byId('result-status').textContent = '';
   if (view === 'modeldial') {
-    content.innerHTML = modelReference(referenceModel, showScores, compareModel);
+    content.innerHTML = modelReference(referenceModel, showScores, compareModel, profiles);
     referenceModel = byId('reference-model').value;
     return;
   }
   if (!demo && view === 'plans') {
     const budget = byId('budget');
-    content.innerHTML = officialPlans(settings, {
-      vendor: byId('vendor').value, region: byId('region').value,
+    const values = new FormData(filters);
+    const filter = {
+      plans: settings.plans, providers: values.getAll('vendors'), region: values.get('region'),
       model: byId('model').value, client: byId('client').value,
-      currency: byId('currency').value,
+      query: byId('query').value.trim(), sort: byId('sort').value, currency: byId('currency').value,
       budget: budget.value ? budget.valueAsNumber : null,
-    }, selected);
-    if (!budget.validity.valid) content.innerHTML = '<p role="alert">请输入不小于 0 的月预算。</p>';
-    else byId('result-status').textContent = content.querySelector('h2').textContent;
+    };
+    const visible = budget.validity.valid ? filterCatalog(filter) : [];
+    const count = visible.length;
+    byId('count').textContent = count;
+    byId('see-results').textContent = `查看 ${count} 个套餐`;
+    byId('see-results').disabled = !budget.validity.valid;
+    budget.setAttribute('aria-invalid', String(!budget.validity.valid));
+    content.innerHTML = filterChips(filter) + (budget.validity.valid ? officialPlans(visible, filter, selected)
+      : '<p class="panel empty" role="alert">请输入不小于 0 的月预算。</p>');
+    byId('result-status').textContent = `找到 ${count} 个套餐`;
     return;
   }
   lab.renderLocal(view, demo, settings);
@@ -175,9 +235,14 @@ function applySharedFilters() {
 }
 
 function navigate() {
-  dialog.close();
-  byId('comparison').close();
-  if (!local && location.hash && !['#plans', '#modeldial'].includes(location.hash)) {
+  for (const modal of document.querySelectorAll('dialog[open]')) modal.close();
+  const linkedModel = modelFromHash(location.hash);
+  if (linkedModel) {
+    referenceModel = linkedModel;
+    compareModel = undefined;
+    showScores = false;
+  }
+  if (!local && !linkedModel && location.hash && !['#plans', '#modeldial'].includes(location.hash)) {
     window.history.replaceState(null, '', '#plans');
   }
   applySharedFilters();
@@ -194,13 +259,14 @@ window.addEventListener('hashchange', () => {
 filters.addEventListener('submit', event => event.preventDefault());
 filters.addEventListener('input', event => {
   const { id, value } = event.target;
-  if (id === 'region' && value) {
+  if (event.target.name === 'region' && value) {
     const currency = subscriptions.find(plan => plan.region === value).currency;
     if (byId('currency').value !== currency) byId('budget').value = '';
     byId('currency').value = currency;
   }
-  if (id === 'currency' && byId('region').value) {
-    byId('region').value = subscriptions.find(plan => plan.currency === value).region;
+  if (id === 'currency' && filters.querySelector('[name="region"]:checked').value) {
+    const region = subscriptions.find(plan => plan.currency === value).region;
+    filters.querySelector(`[name="region"][value="${region}"]`).checked = true;
   }
   owned[filterMode] = readFilters().plans;
   render();
@@ -215,9 +281,13 @@ filters.addEventListener('reset', event => {
   } else if (currentView() === 'plans') {
     for (const select of byId('catalog-filters').querySelectorAll('select')) select.selectedIndex = 0;
     byId('budget').value = '';
+    byId('query').value = '';
+    byId('sort').selectedIndex = 0;
+    filters.querySelector('[name="region"][value=""]').checked = true;
+    for (const node of filters.querySelectorAll('[name="vendors"]')) node.checked = false;
   }
   render();
-  if (document.activeElement === document.body && !isDemo() && currentView() === 'plans') byId('region').focus();
+  if (document.activeElement === document.body && !isDemo() && currentView() === 'plans') byId('query').focus();
 });
 content.addEventListener('change', async event => {
   const id = event.target.id;
@@ -225,29 +295,104 @@ content.addEventListener('change', async event => {
     if (id === 'reference-model') referenceModel = event.target.value;
     else compareModel = event.target.value;
     if (compareModel === referenceModel) compareModel = undefined;
+    if (modelFromHash(location.hash)) history.replaceState(null, '', '#modeldial?model=' + encodeURIComponent(referenceModel));
     render();
     byId(id).focus({ preventScroll: true });
     return;
+  }
+  if (event.target.matches('[data-profile]')) {
+    profiles.set(event.target.dataset.profile, event.target.value);
+    return setProfile(content);
   }
   if (local) await lab.upload(event, render);
 });
 
 content.addEventListener('click', async event => {
-  const button = event.target.closest('button');
+  let button = event.target.closest('button');
+  if (!button && !event.target.closest('.details') && !window.getSelection()?.toString()) {
+    button = event.target.closest('.subscription')?.querySelector('.expand');
+  }
   if (!button) return;
+  if (button.dataset.unset) return removeFilter(button.dataset.unset);
+  if (button.id === 'show-profile') {
+    const profile = content.querySelector('.profile');
+    profile.scrollIntoView({ block: 'center' });
+    profile.focus({ preventScroll: true });
+    return;
+  }
   if (button.dataset.axis) {
     showScores = button.dataset.axis === 'scores';
-    render();
-    content.querySelector('[aria-pressed="true"]').focus({ preventScroll: true });
+    for (const control of content.querySelectorAll('[data-axis]')) {
+      control.setAttribute('aria-pressed', String(button === control));
+    }
+    content.querySelector('.radar').dataset.mode = button.dataset.axis;
     return;
   }
   if (button.matches('.expand')) {
     const panel = byId(button.getAttribute('aria-controls'));
+    if (!panel.hasChildNodes()) {
+      const plan = subscriptions.find(p => panel.id === 'info-' + p.id);
+      panel.innerHTML = planDetails(plan, modelLink);
+    }
     panel.hidden = !panel.hidden;
+    button.title = panel.hidden ? '查看详情' : '收起详情';
     button.setAttribute('aria-expanded', String(!panel.hidden));
     return;
   }
   if (button.dataset.plan) return togglePlan(button.dataset.plan);
   if (local) await lab.handleLocalClick(button, render, readFilters, currentView);
+});
+
+const mobileFilters = byId('filter-dialog');
+const narrow = matchMedia('(max-width: 56rem)');
+byId('filter-trigger').addEventListener('click', () => {
+  mobileFilters.append(filters);
+  mobileFilters.showModal();
+  mobileFilters.scrollTop = 0;
+});
+mobileFilters.addEventListener('close', () => {
+  document.querySelector('aside.filters').append(filters);
+});
+narrow.addEventListener('change', () => mobileFilters.close());
+byId('dismiss-filters').addEventListener('click', () => mobileFilters.close());
+byId('see-results').addEventListener('click', () => mobileFilters.close());
+byId('query').addEventListener('input', render);
+byId('sort').addEventListener('change', render);
+
+// Only offer a list when there is enough room for all five columns.
+const results = document.querySelector('.results');
+new ResizeObserver(([entry]) => {
+  const em = parseFloat(getComputedStyle(entry.target).fontSize);
+  byId('query').placeholder = entry.contentRect.width / em < 7.5 ? '搜索' :
+    entry.contentRect.width / em < 9.5 ? '搜索套餐或模型' : '搜索套餐、厂商或模型';
+}).observe(byId('query'));
+new ResizeObserver(([entry]) => {
+  const rem = parseFloat(getComputedStyle(document.documentElement).fontSize);
+  results.classList.toggle('compact', entry.contentRect.width < 43 * rem);
+}).observe(results);
+for (const button of document.querySelectorAll('[data-mode]')) {
+  button.addEventListener('click', () => {
+    for (const choice of document.querySelectorAll('[data-mode]')) {
+      choice.setAttribute('aria-pressed', String(choice === button));
+    }
+    content.classList.toggle('cards', button.dataset.mode === 'cards');
+  });
+}
+const topButton = byId('to-top');
+new IntersectionObserver(([entry]) => {
+  topButton.hidden = entry.isIntersecting;
+}, { rootMargin: '320px 0px 0px' }).observe(byId('title'));
+topButton.addEventListener('click', () => {
+  window.scrollTo(0, 0);
+  byId('title').focus({ preventScroll: true });
+});
+
+document.addEventListener('keydown', event => {
+  if (event.key === '/' && !event.metaKey && !event.ctrlKey && !event.altKey &&
+    !byId('toolbar').hidden && !document.querySelector('dialog[open]') &&
+    !event.target.matches('input, select, textarea')) {
+    event.preventDefault();
+    byId('query').focus();
+  }
 });
 navigate();
