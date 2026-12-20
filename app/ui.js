@@ -1,8 +1,8 @@
 import { escape, regions, comparePlans, subscriptions, officialPlans, catalogSummary, filterCatalog,
-  planDetails, toggleLabel, vendors } from './official-view.js?v=9a6dcece859f';
-import { modelReference, modelLink, modelSummary, referenceFromHash, referenceHash, setProfile } from './modeldial.js?v=9a6dcece859f';
-import { icon, illustration, vendorIcon, initTheme } from './visuals.js?v=9a6dcece859f';
-import { benchmarkPage, benchmarkSummary, handleBenchmark } from './benchmark.js?v=9a6dcece859f';
+  quotaPage, quotaChoice, quotaSummary, planDetails, toggleLabel, vendors } from './official-view.js?v=11807a1344dd';
+import { modelReference, modelLink, modelSummary, referenceFromHash, referenceHash, setProfile } from './modeldial.js?v=11807a1344dd';
+import { icon, illustration, vendorIcon, initTheme } from './visuals.js?v=11807a1344dd';
+import { benchmarkPage, benchmarkSummary, handleBenchmark } from './benchmark.js?v=11807a1344dd';
 
 const local = false;
 const lab = null;
@@ -11,6 +11,7 @@ const content = byId('content');
 const filters = byId('filters');
 const profiles = new Map();
 let filterMode;
+let quotaApi = false;
 let referenceModel;
 let referenceBoard = 'coding';
 let compareModel;
@@ -67,8 +68,14 @@ function navigation(view, demo) {
       ? '<a href="#demo/recommend">算例选模</a><a href="#demo/rank">算例效率榜</a><a href="#demo/plans">算例套餐</a><a href="#rank">试测批次</a><a href="#recommend">审核结果</a>'
       : '<a href="#rank">试测批次</a><a href="#recommend">审核结果</a><a href="#demo/recommend">虚构算例</a>';
   }
+  const quota = view==='quota';
+  byId('plan-tabs').hidden=demo || !(quota || view==='plans');
+  for (const tab of byId('plan-tabs').querySelectorAll('a')) {
+    if(tab.hash==='#'+view) tab.setAttribute('aria-current','page');
+    else tab.removeAttribute('aria-current');
+  }
   document.querySelectorAll('nav a').forEach(link => {
-    if (link.hash === `#${demo ? 'demo/' : ''}${view}`) link.setAttribute('aria-current', 'page');
+    if (quota && link.hash==="#plans" || link.hash === `#${demo ? 'demo/' : ''}${view}`) link.setAttribute('aria-current', 'page');
     else link.removeAttribute('aria-current');
   });
   const browsing = !demo && view === 'plans';
@@ -77,18 +84,19 @@ function navigation(view, demo) {
   const reviewed = !demo && view === 'recommend';
   const pilot = !demo && view === 'rank';
   const workspace = document.querySelector('.workspace');
-  workspace.classList.toggle('reference', reference || benchmark);
+  workspace.classList.toggle('reference', reference || quota || benchmark);
   workspace.classList.toggle('browse', browsing);
   byId('toolbar').hidden = !browsing;
-  byId('summary').innerHTML = browsing ? catalogSummary() : reference ? modelSummary(referenceBoard) : benchmark ? benchmarkSummary() : '';
-  byId('art').hidden = !(reference || browsing || benchmark);
+  byId('summary').innerHTML = quota ? quotaSummary() : browsing ? catalogSummary() : reference ? modelSummary(referenceBoard) : benchmark ? benchmarkSummary() : '';
+  byId('art').hidden = !(reference || browsing || quota || benchmark);
   byId('data-label').hidden = !demo && !pilot;
   byId('data-label').textContent = demo ? '虚构算例 · 非模型实测' : pilot ? '本地预览 · 单题试测' : '';
   byId('footer-source').textContent = demo ? '数据来源 · TokenWise PRD v0.1 第 4 节' :
-    benchmark ? '来源 · 本项目 Orca 匿名汇总与 TokenWise 原创题库' :
+    quota ? '来源 · ModelDial 额度实测与公开样本' : benchmark ? '来源 · 本项目 Orca 匿名汇总与 TokenWise 原创题库' :
     reference ? '评测数据来自 ModelDial Radar' : reviewed ? '仅限人工审核通过的多题批次' : pilot ? '试测记录仅保存在当前浏览器' : '价格和权限以厂商结账页和官方说明为准';
   [byId('title').textContent, byId('subtitle').textContent] = browsing
     ? ['AI 订阅套餐对比', '选择 2–4 个套餐，比较月费、模型权限与额度限制。']
+    : quota ? ['订阅额度实测','比较不同模型在同一套餐内的用量，查看五小时、每周与平均月额度。']
     : reference ? ['模型与推理档参考', referenceBoard === 'execution'
       ? '对比三个多轮工程场景中的得分、交互轮数、Token 和耗时。'
       : '对照不同推理档的编程表现、Token 消耗和耗时。']
@@ -191,6 +199,10 @@ function render() {
   configureFilters(demo, view);
   const settings = readFilters();
   byId('result-status').textContent = '';
+  if (view === 'quota') {
+    content.innerHTML=quotaPage(quotaChoice(location.hash),quotaApi);
+    return;
+  }
   if (view === 'benchmark') {
     content.innerHTML = benchmarkPage();
     return;
@@ -227,6 +239,7 @@ function render() {
 function currentView() {
   const key = location.hash.slice(isDemo() ? 6 : 1).split('?')[0];
   if (isDemo()) return ['plans', 'recommend', 'rank'].includes(key) ? key : 'recommend';
+  if (quotaChoice(location.hash)) return 'quota';
   if (key === 'modeldial' || key === 'benchmark' || (local && ['rank', 'recommend'].includes(key))) return key;
   return 'plans';
 }
@@ -255,7 +268,7 @@ function navigate() {
     compareModel = linked?.compare;
     showScores = false;
   }
-  if (!local && !linked && location.hash && !['#plans', '#modeldial', '#benchmark', '#benchmark?tab=cases', '#benchmark?tab=method'].includes(location.hash)) {
+  if (!local && !linked && !quotaChoice(location.hash) && location.hash && !['#plans', '#modeldial', '#benchmark', '#benchmark?tab=cases', '#benchmark?tab=method'].includes(location.hash)) {
     window.history.replaceState(null, '', '#plans');
   }
   applySharedFilters();
@@ -304,6 +317,10 @@ filters.addEventListener('reset', event => {
 });
 content.addEventListener('change', async event => {
   const id = event.target.id;
+  if(id==='quota-view'){
+    location.hash='#quota?view='+encodeURIComponent(event.target.value);
+    return;
+  }
   if (id === 'reference-model' || id === 'reference-compare') {
     if (id === 'reference-model') referenceModel = event.target.value;
     else compareModel = event.target.value;
@@ -326,6 +343,12 @@ content.addEventListener('click', async event => {
     button = event.target.closest('.subscription')?.querySelector('.expand');
   }
   if (!button) return;
+  if(button.dataset.unit){
+    quotaApi=button.dataset.unit==='usd';
+    render();
+    content.querySelector('[data-unit][aria-pressed=true]').focus({preventScroll:true});
+    return;
+  }
   if (button.dataset.config) {
     const controls = [...content.querySelectorAll('[data-profile]')];
     const select = controls.find(node =>

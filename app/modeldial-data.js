@@ -9415,3 +9415,495 @@ export const snapshot = {
     ]
   }
 };
+export const quotaSample = {
+  "date": "2026-12-19",
+  "rows": [
+    {
+      "plan": "chatgpt-plus",
+      "model": "GPT-6.3 Astra",
+      "key": "openai-plus-gpt-6.3-astra-20261212",
+      "fiveHours": {
+        "tokens": 20000000,
+        "usd": 16
+      },
+      "week": {
+        "tokens": 125000000,
+        "usd": 98.8
+      },
+      "month": {
+        "tokens": 543000000,
+        "usd": 428.13
+      }
+    },
+    {
+      "plan": "chatgpt-plus",
+      "model": "GPT-6.2 Sol",
+      "key": "openai-plus-gpt-6.2-sol-20261208",
+      "fiveHours": {
+        "tokens": 45000000,
+        "usd": 8.8
+      },
+      "week": {
+        "tokens": 268000000,
+        "usd": 52.8
+      },
+      "month": {
+        "tokens": 1161000000,
+        "usd": 228.8
+      }
+    },
+    {
+      "plan": "chatgpt-plus",
+      "model": "GPT-6.2 Astra",
+      "key": "openai-plus-gpt-6.2-astra-20261208",
+      "fiveHours": {
+        "tokens": 10000000,
+        "usd": 7.86
+      },
+      "week": {
+        "tokens": 60000000,
+        "usd": 47.14
+      },
+      "month": {
+        "tokens": 259000000,
+        "usd": 204.29
+      }
+    },
+    {
+      "plan": "chatgpt-pro-100",
+      "model": "GPT-6.3 Astra",
+      "key": "openai-pro-100-gpt-6.3-astra-20261218",
+      "fiveHours": "sharedWeek",
+      "week": {
+        "tokens": 695000000,
+        "usd": 548
+      },
+      "month": {
+        "tokens": 3014000000,
+        "usd": 2374.67
+      }
+    },
+    {
+      "plan": "chatgpt-pro-100",
+      "model": "GPT-6.2 Sol",
+      "key": "openai-pro-100-gpt-6.2-sol-20261208",
+      "fiveHours": "sharedWeek",
+      "week": {
+        "tokens": 2715000000,
+        "usd": 534.83
+      },
+      "month": {
+        "tokens": 11764000000,
+        "usd": 2317.6
+      }
+    },
+    {
+      "plan": "chatgpt-pro-100",
+      "model": "GPT-6.2 Astra",
+      "key": "openai-pro-100-gpt-6.2-astra-20261208",
+      "fiveHours": "sharedWeek",
+      "week": {
+        "tokens": 606000000,
+        "usd": 477.53
+      },
+      "month": {
+        "tokens": 2626000000,
+        "usd": 2069.29
+      }
+    },
+    {
+      "plan": "chatgpt-pro-200",
+      "model": "GPT-6.3 Astra",
+      "key": "openai-pro-200-gpt-6.3-astra-20261218",
+      "fiveHours": "sharedWeek",
+      "week": {
+        "tokens": 1391000000,
+        "usd": 1096
+      },
+      "month": {
+        "tokens": 6027000000,
+        "usd": 4749.33
+      }
+    },
+    {
+      "plan": "chatgpt-pro-200",
+      "model": "GPT-6.2 Sol",
+      "key": "openai-pro-200-gpt-6.2-sol-20261208",
+      "fiveHours": "sharedWeek",
+      "week": {
+        "tokens": 5430000000,
+        "usd": 1069.66
+      },
+      "month": {
+        "tokens": 23529000000,
+        "usd": 4635.2
+      }
+    },
+    {
+      "plan": "chatgpt-pro-200",
+      "model": "GPT-6.2 Astra",
+      "key": "openai-pro-200-gpt-6.2-astra-20261208",
+      "fiveHours": "sharedWeek",
+      "week": {
+        "tokens": 1212000000,
+        "usd": 955.05
+      },
+      "month": {
+        "tokens": 5252000000,
+        "usd": 4138.57
+      }
+    },
+    {
+      "plan": "chatgpt-pro-500",
+      "model": "GPT-6.3 Astra",
+      "key": "openai-pro-500-gpt-6.3-astra-20261218",
+      "fiveHours": "sharedWeek",
+      "week": {
+        "tokens": 3259000000,
+        "usd": 2568
+      },
+      "month": {
+        "tokens": 14122000000,
+        "usd": 11128
+      }
+    },
+    {
+      "plan": "chatgpt-pro-500",
+      "model": "GPT-6.2 Sol",
+      "key": "openai-pro-500-gpt-6.2-sol-20261208",
+      "fiveHours": "sharedWeek",
+      "week": {
+        "tokens": 13036000000,
+        "usd": 2568
+      },
+      "month": {
+        "tokens": 56487000000,
+        "usd": 11128
+      }
+    },
+    {
+      "plan": "chatgpt-pro-500",
+      "model": "GPT-6.2 Astra",
+      "key": "openai-pro-500-gpt-6.2-astra-20261208",
+      "fiveHours": "sharedWeek",
+      "week": {
+        "tokens": 2910000000,
+        "usd": 2292.86
+      },
+      "month": {
+        "tokens": 12609000000,
+        "usd": 9935.71
+      }
+    },
+    {
+      "plan": "claude-pro",
+      "model": "Sonnet 5.5",
+      "key": "claude-pro-sonnet-5.5-20261005",
+      "fiveHours": {
+        "tokens": 126000000,
+        "usd": 37.23
+      },
+      "week": {
+        "tokens": 969000000,
+        "usd": 286.38
+      },
+      "month": {
+        "tokens": 4200000000,
+        "usd": 1241
+      }
+    },
+    {
+      "plan": "claude-pro",
+      "model": "Opus 5.5",
+      "key": "claude-pro-opus-5.5-20261005",
+      "fiveHours": {
+        "tokens": 87000000,
+        "usd": 35.34
+      },
+      "week": {
+        "tokens": 669000000,
+        "usd": 271.85
+      },
+      "month": {
+        "tokens": 2900000000,
+        "usd": 1178
+      }
+    },
+    {
+      "plan": "claude-max",
+      "model": "Sonnet 5.5",
+      "key": "claude-max-5x-sonnet-5.5-20261005",
+      "fiveHours": {
+        "tokens": 600000000,
+        "usd": 177.57
+      },
+      "week": {
+        "tokens": 4615000000,
+        "usd": 1365.92
+      },
+      "month": {
+        "tokens": 20000000000,
+        "usd": 5919
+      }
+    },
+    {
+      "plan": "claude-max",
+      "model": "Opus 5.5",
+      "key": "claude-max-5x-opus-5.5-20261005",
+      "fiveHours": {
+        "tokens": 420000000,
+        "usd": 171.75
+      },
+      "week": {
+        "tokens": 3231000000,
+        "usd": 1321.15
+      },
+      "month": {
+        "tokens": 14000000000,
+        "usd": 5725
+      }
+    },
+    {
+      "plan": "claude-ultra",
+      "model": "Sonnet 5.5",
+      "key": "claude-max-20x-sonnet-5.5-20261005",
+      "fiveHours": "noFiveHour",
+      "week": {
+        "tokens": 9762000000,
+        "usd": 2891.31
+      },
+      "month": {
+        "tokens": 42300000000,
+        "usd": 12529
+      }
+    },
+    {
+      "plan": "claude-ultra",
+      "model": "Opus 5.5",
+      "key": "claude-max-20x-opus-5.5-20261005",
+      "fiveHours": "noFiveHour",
+      "week": {
+        "tokens": 6600000000,
+        "usd": 2706
+      },
+      "month": {
+        "tokens": 28600000000,
+        "usd": 11726
+      }
+    },
+    {
+      "plan": "google-ai-pro",
+      "model": "Gemini Helium",
+      "key": "google-pro-helium-20261219",
+      "fiveHours": {
+        "tokens": 110000000,
+        "usd": 30.04
+      },
+      "week": {
+        "tokens": 385000000,
+        "usd": 105.13
+      },
+      "month": {
+        "tokens": 1668000000,
+        "usd": 455.56
+      }
+    },
+    {
+      "plan": "google-ai-pro",
+      "model": "Gemini 4 Neon",
+      "key": "google-pro-neon-20261119",
+      "fiveHours": {
+        "tokens": 55000000,
+        "usd": 30.04
+      },
+      "week": {
+        "tokens": 193000000,
+        "usd": 105.13
+      },
+      "month": {
+        "tokens": 834000000,
+        "usd": 455.56
+      }
+    },
+    {
+      "plan": "google-ai-ultra-5x",
+      "model": "Gemini Helium",
+      "key": "google-ultra-5x-helium-20261219",
+      "fiveHours": {
+        "tokens": 549000000,
+        "usd": 150
+      },
+      "week": {
+        "tokens": 2005000000,
+        "usd": 547.5
+      },
+      "month": {
+        "tokens": 8688000000,
+        "usd": 2372.5
+      }
+    },
+    {
+      "plan": "google-ai-ultra-5x",
+      "model": "Gemini 4 Neon",
+      "key": "google-ultra-5x-neon-20261208",
+      "fiveHours": {
+        "tokens": 275000000,
+        "usd": 150
+      },
+      "week": {
+        "tokens": 1003000000,
+        "usd": 547.5
+      },
+      "month": {
+        "tokens": 4344000000,
+        "usd": 2372.5
+      }
+    },
+    {
+      "plan": "google-ai-ultra-20x",
+      "model": "Gemini Helium",
+      "key": "google-ultra-20x-helium-20261219",
+      "fiveHours": {
+        "tokens": 2197000000,
+        "usd": 600
+      },
+      "week": {
+        "tokens": 8020000000,
+        "usd": 2190
+      },
+      "month": {
+        "tokens": 34754000000,
+        "usd": 9490
+      }
+    },
+    {
+      "plan": "google-ai-ultra-20x",
+      "model": "Gemini 4 Neon",
+      "key": "google-ultra-20x-neon-20261208",
+      "fiveHours": {
+        "tokens": 1099000000,
+        "usd": 600
+      },
+      "week": {
+        "tokens": 4010000000,
+        "usd": 2190
+      },
+      "month": {
+        "tokens": 17377000000,
+        "usd": 9490
+      }
+    },
+    {
+      "plan": "kimi-plus",
+      "model": "K3",
+      "key": "kimi-cn-new-plus-k3",
+      "fiveHours": {
+        "tokens": 18000000,
+        "usd": 9.58
+      },
+      "week": "sharedMonth",
+      "month": {
+        "tokens": 230000000,
+        "usd": 119.8
+      }
+    },
+    {
+      "plan": "kimi-plus",
+      "model": "K3.1 Pro",
+      "key": "kimi-cn-new-plus",
+      "fiveHours": {
+        "tokens": 18000000,
+        "usd": 5.96
+      },
+      "week": "sharedMonth",
+      "month": {
+        "tokens": 219000000,
+        "usd": 74.5
+      }
+    },
+    {
+      "plan": "kimi-pro",
+      "model": "K3",
+      "key": "kimi-cn-new-pro-k3",
+      "fiveHours": {
+        "tokens": 36000000,
+        "usd": 18.65
+      },
+      "week": "sharedMonth",
+      "month": {
+        "tokens": 454000000,
+        "usd": 236.87
+      }
+    },
+    {
+      "plan": "kimi-pro",
+      "model": "K3.1 Pro",
+      "key": "kimi-cn-new-pro",
+      "fiveHours": {
+        "tokens": 34000000,
+        "usd": 11.6
+      },
+      "week": "sharedMonth",
+      "month": {
+        "tokens": 433000000,
+        "usd": 147.29
+      }
+    },
+    {
+      "plan": "kimi-max",
+      "model": "K3",
+      "key": "kimi-cn-new-max-k3",
+      "fiveHours": {
+        "tokens": 129000000,
+        "usd": 67.09
+      },
+      "week": "sharedMonth",
+      "month": {
+        "tokens": 1609000000,
+        "usd": 838.62
+      }
+    },
+    {
+      "plan": "kimi-max",
+      "model": "K3.1 Pro",
+      "key": "kimi-cn-new-max",
+      "fiveHours": {
+        "tokens": 123000000,
+        "usd": 41.72
+      },
+      "week": "sharedMonth",
+      "month": {
+        "tokens": 1533000000,
+        "usd": 521.49
+      }
+    },
+    {
+      "plan": "kimi-ultra",
+      "model": "K3",
+      "key": "kimi-cn-new-ultra-k3",
+      "fiveHours": {
+        "tokens": 257000000,
+        "usd": 134.18
+      },
+      "week": "sharedMonth",
+      "month": {
+        "tokens": 3217000000,
+        "usd": 1677.24
+      }
+    },
+    {
+      "plan": "kimi-ultra",
+      "model": "K3.1 Pro",
+      "key": "kimi-cn-new-ultra",
+      "fiveHours": {
+        "tokens": 245000000,
+        "usd": 83.44
+      },
+      "week": "sharedMonth",
+      "month": {
+        "tokens": 3066000000,
+        "usd": 1042.98
+      }
+    }
+  ]
+};
