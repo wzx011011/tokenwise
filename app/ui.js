@@ -1,8 +1,8 @@
 import { escape, regions, comparePlans, subscriptions, officialPlans, catalogSummary, filterCatalog,
-  quotaPage, quotaChoice, quotaSummary, planDetails, toggleLabel, vendors } from './official-view.js?v=11807a1344dd';
-import { modelReference, modelLink, modelSummary, referenceFromHash, referenceHash, setProfile } from './modeldial.js?v=11807a1344dd';
-import { icon, illustration, vendorIcon, initTheme } from './visuals.js?v=11807a1344dd';
-import { benchmarkPage, benchmarkSummary, handleBenchmark } from './benchmark.js?v=11807a1344dd';
+  quotaPage, quotaChoice, quotaSummary, planDetails, toggleLabel, vendors } from './official-view.js?v=28471d298834';
+import { modelReference, modelLink, modelSummary, referenceFromHash, referenceHash, setProfile } from './modeldial.js?v=28471d298834';
+import { icon, illustration, vendorIcon, initTheme } from './visuals.js?v=28471d298834';
+import { benchmarkPage, benchmarkSummary, handleBenchmark } from './benchmark.js?v=28471d298834';
 
 const local = false;
 const lab = null;
@@ -18,6 +18,7 @@ let compareModel;
 const selected = [];
 const owned = { demo: [], official: [] };
 let showScores = false;
+let sceneIndex = -1;
 const isDemo = () => local && location.hash.startsWith('#demo/');
 const unique = values => [...new Set(values)];
 function options(id, values, all, labels = {}) {
@@ -208,7 +209,7 @@ function render() {
     return;
   }
   if (view === 'modeldial') {
-    content.innerHTML = modelReference(referenceModel, showScores, compareModel, profiles, referenceBoard);
+    content.innerHTML = modelReference(referenceModel, showScores, compareModel, profiles, referenceBoard, sceneIndex);
     referenceModel = byId('reference-model').value;
     compareModel = byId('reference-compare').value || undefined;
     return;
@@ -267,6 +268,7 @@ function navigate() {
     referenceModel = linked?.model;
     compareModel = linked?.compare;
     showScores = false;
+    sceneIndex = -1;
   }
   if (!local && !linked && !quotaChoice(location.hash) && location.hash && !['#plans', '#modeldial', '#benchmark', '#benchmark?tab=cases', '#benchmark?tab=method'].includes(location.hash)) {
     window.history.replaceState(null, '', '#plans');
@@ -317,6 +319,12 @@ filters.addEventListener('reset', event => {
 });
 content.addEventListener('change', async event => {
   const id = event.target.id;
+  if (id==='score-scene') {
+    sceneIndex=Number(event.target.value);
+    render();
+    byId(id).focus({preventScroll:true});
+    return;
+  }
   if(id==='quota-view'){
     location.hash='#quota?view='+encodeURIComponent(event.target.value);
     return;
@@ -371,10 +379,8 @@ content.addEventListener('click', async event => {
   }
   if (button.dataset.axis) {
     showScores = button.dataset.axis === 'scores';
-    for (const control of content.querySelectorAll('[data-axis]')) {
-      control.setAttribute('aria-pressed', String(button === control));
-    }
-    content.querySelector('.radar').dataset.mode = button.dataset.axis;
+    render();
+    content.querySelector('[data-axis][aria-pressed=true]').focus({preventScroll:true});
     return;
   }
   if (button.matches('.expand')) {

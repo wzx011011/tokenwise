@@ -1,6 +1,6 @@
-import { icon } from './visuals.js?v=11807a1344dd';
-import { snapshot } from './modeldial-data.js?v=11807a1344dd';
-import { escape } from './official-view.js?v=11807a1344dd';
+import { icon } from './visuals.js?v=28471d298834';
+import { snapshot } from './modeldial-data.js?v=28471d298834';
+import { escape } from './official-view.js?v=28471d298834';
 
 function makeBoard(data, title, preferred, scores) {
   const models = new Map(data.rows.map(row => [row.model, row.name]));
@@ -135,10 +135,30 @@ function profileChart(rows, scores) {
 const usageKeys = {input:'输入', output:'输出', cacheRead:'缓存读取', cacheWrite:'缓存写入', reasoning:'推理'};
 const scenarios = ['MeshRollout','LeaseGrid','PackShift'];
 
+function sceneScores(row) {
+  return `<div class="scene-scores">
+    <h3>各场景分项评分 <small>满分 100</small></h3>
+    <table aria-label="${escape(row.name)} ${effort(row)} 各场景分项评分">
+      <thead><tr><th scope="col">能力</th>${scenarios.map((name,i)=>`<th scope="col">C${i+1}<small>${name}</small></th>`).join('')}</tr></thead>
+      <tbody>${Object.entries(boards.get('execution').scores).map(([key,label])=>`<tr>
+        <th scope="row">${label}</th>${row.cases.map(c=>`<td data-subscore="${key}">${c.axes[key].toFixed(2)}<i aria-hidden="true" style="--score:${c.axes[key]}%"></i></td>`).join('')}
+      </tr>`).join('')}</tbody>
+    </table>
+    <p>目标达成衡量核心需求完成程度。各项均为评分，不能换算成通过率。</p>
+  </div>`;
+}
+
+function scopedRow(row,index) {
+  if (index<0) return row;
+  const scene=row.cases[index];
+  return {...row,scores:{overall:scene.score,...scene.axes}};
+}
+
 function executionDetails(rows) {
   return rows.map((row,i) => `<article class="panel scene s${i}" tabindex="-1">
     <div class="section-head"><h2>${escape(row.name)} · ${effort(row)}</h2><span>${route(row)}</span></div>
     <div class="scene-body">
+      ${sceneScores(row)}
       <div>
         <h3>三场景得分与消耗</h3>
         <table aria-label="${escape(row.name)} ${effort(row)} 三场景明细">
@@ -165,7 +185,8 @@ export function setProfile(container) {
   const key = container.querySelector('.radar').dataset.board;
   const {data,scores} = boards.get(key);
   const controls = [...container.querySelectorAll('[data-profile]')];
-  const rows = controls.map(select => data.rows.find(row => row.id === select.value));
+  const index=Number(container.querySelector('.radar').dataset.scene);
+  const rows = controls.map(select => scopedRow(data.rows.find(row => row.id === select.value),index));
   container.querySelector('.plot').innerHTML = profileChart(rows,scores);
   for (const [i, control] of controls.entries()) {
     control.closest('label').querySelector('strong').textContent = rows[i].scores.overall.toFixed(2);
@@ -178,13 +199,13 @@ export function setProfile(container) {
   }
 }
 
-function profilePanel(groups, rows, scores) {
+function profilePanel(groups, rows, scores, index) {
   return `<section class="panel profile" tabindex="-1" aria-label="五轴能力图">
-    <div class="section-head"><h2>五轴能力图</h2><span>满分 100</span></div>
+    <div class="section-head"><h2>${index<0?"":"C"+(index+1)+" · "}五轴能力图</h2><span>满分 100</span></div>
     <div class="plot">${profileChart(rows, scores)}</div>
     ${groups.map((group, i) => `<label class="profile-choice s${i}">
       <span>${escape(group[0].name)}</span>
-      <strong aria-label="综合分">${rows[i].scores.overall.toFixed(2)}</strong>
+      <strong aria-label="${index<0?'综合分':'场景分'}">${rows[i].scores.overall.toFixed(2)}</strong>
       <select data-profile="${escape(group[0].model)}" aria-label="${escape(group[0].name)} 的图表推理档">
         ${group.map(row => `<option value="${escape(row.id)}" ${row === rows[i] ? 'selected' : ''}>${effort(row)} · ${route(row)}</option>`).join('')}
       </select></label>`).join('')}
@@ -209,7 +230,7 @@ function effortCell(row, active, execution) {
     <small>${route(row)}${flagged ? '<em>有备注</em>' : ''}</small>`;
 }
 
-export function modelReference(model, showScores = false, compareModel, profiles = new Map(), key = 'coding') {
+export function modelReference(model, showScores = false, compareModel, profiles = new Map(), key = 'coding', scene = -1) {
   const board = boards.get(key);
   const {data, models, fallback, scores} = board;
   const dimensions = Object.keys(scores);
@@ -217,12 +238,13 @@ export function modelReference(model, showScores = false, compareModel, profiles
   const selected = models.has(model) ? model : fallback;
   const comparing = models.has(compareModel) && selected !== compareModel;
   const visible = comparing ? [selected, compareModel] : [selected];
-  const groups = visible.map(id => rowsFor(data,id));
+  const index=execution && showScores && Number.isInteger(scene) && scenarios[scene] ? scene : -1;
+  const groups = visible.map(id => rowsFor(data,id).map(row=>scopedRow(row,index)));
   const active = groups.map(group => group.find(row => row.id === profiles.get(row.model)) ??
     group.find(row => row.effort === (execution ? 'medium' : 'high')) ?? group[0]);
   const label = visible.map(id => escape(models.get(id))).join(' 与 ');
   const date = new Date(data.publishedAt).toISOString().slice(0,16).replace('T',' ');
-  return `<div class="radar" data-board="${key}" data-mode="${showScores ? 'scores' : 'usage'}">
+  return `<div class="radar" data-scene="${index}" data-board="${key}" data-mode="${showScores ? 'scores' : 'usage'}">
     ${boardLinks(key, selected, comparing ? compareModel : null, date)}
     <section class="panel model-pickers" aria-label="选择模型">
       ${modelSelect(board, 'reference-model', '查看模型', selected)}
@@ -238,9 +260,15 @@ export function modelReference(model, showScores = false, compareModel, profiles
           <button data-axis="scores" aria-pressed="${showScores}">五轴得分</button>
         </div>
       </div>
+      ${execution && showScores ? `<label class="scene-filter">评分范围
+        <select id="score-scene">
+          <option value="-1">三场综合</option>
+          ${scenarios.map((name,i)=>`<option value="${i}" ${index===i?'selected':''}>C${i+1} · ${name}</option>`).join('')}
+        </select>
+      </label>` : ''}
       <div class="table-scroll" tabindex="0" role="region" aria-label="${label} 各档位">
         <table>
-          <thead><tr><th scope="col">推理档 / 入口</th><th scope="col">综合分</th>
+          <thead><tr><th scope="col">推理档 / 入口</th><th scope="col">${index<0?'综合分':'场景分'}</th>
             ${[execution ? '三场 Token' : '评测 Token', '耗时', 'API 参考费', ...Object.values(scores)].map(label => `<th scope="col">${label}</th>`).join('')}
           </tr></thead>
           ${groups.map((rows, i) => `<tbody class="s${i}">
@@ -255,10 +283,10 @@ export function modelReference(model, showScores = false, compareModel, profiles
       </div>
 
       <div class="reading-note">${icon('info',17)}<p>${execution
-        ? '点击推理档查看三个场景的明细。综合分不代表通过率，步数控制衡量操作是否精简。API 参考费不代表订阅扣费。'
+        ? '在「五轴得分」中切换场景，点击推理档查看全部分项。综合分不代表通过率。API 参考费不代表订阅扣费。'
         : '综合分衡量编程表现，不能换算成任务通过率。部分覆盖只统计已披露用量。API 参考费以美元估算，订阅额度见<a href="#plans">套餐对比</a>。'}</p></div>
     </section>
-    ${profilePanel(groups, active, scores)}
+    ${profilePanel(groups, active, scores, index)}
     ${execution ? `<section class="execution-detail" id="execution-detail" aria-label="场景明细" aria-live="polite">${executionDetails(active)}</section>` : ''}
     <div class="radar-source">
       <strong>数据来源 · <a href="${data.url}" target="_blank" rel="noopener noreferrer">ModelDial Radar ${board.title} ${icon('external',14)}</a></strong>

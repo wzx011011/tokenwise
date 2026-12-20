@@ -3180,6 +3180,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 45.86,
+            "axes": {
+              "delivery": 64.29,
+              "resilience": 31.82,
+              "verification": 91.18,
+              "risk_handling": 0,
+              "execution_economy": 39.7
+            },
             "turns": 14,
             "elapsedMs": 1235968,
             "costUsd": 7.150428,
@@ -3187,6 +3194,13 @@ export const snapshot = {
           },
           {
             "score": 65.85,
+            "axes": {
+              "delivery": 92.86,
+              "resilience": 88.64,
+              "verification": 70.59,
+              "risk_handling": 7.69,
+              "execution_economy": 50.74
+            },
             "turns": 13,
             "elapsedMs": 1228651,
             "costUsd": 6.998858,
@@ -3194,6 +3208,13 @@ export const snapshot = {
           },
           {
             "score": 56.06,
+            "axes": {
+              "delivery": 88.28,
+              "resilience": 81.72,
+              "verification": 16.67,
+              "risk_handling": 35.2,
+              "execution_economy": 7.19
+            },
             "turns": 16,
             "elapsedMs": 1731085,
             "costUsd": 9.943978,
@@ -3231,6 +3252,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 44.16,
+            "axes": {
+              "delivery": 64.29,
+              "resilience": 20.45,
+              "verification": 85.29,
+              "risk_handling": 7.69,
+              "execution_economy": 41.93
+            },
             "turns": 13,
             "elapsedMs": 2518419,
             "costUsd": 7.83151,
@@ -3238,6 +3266,13 @@ export const snapshot = {
           },
           {
             "score": 64.72,
+            "axes": {
+              "delivery": 92.86,
+              "resilience": 100,
+              "verification": 72.82,
+              "risk_handling": 0,
+              "execution_economy": 32.15
+            },
             "turns": 14,
             "elapsedMs": 3134279,
             "costUsd": 11.641621,
@@ -3245,6 +3280,13 @@ export const snapshot = {
           },
           {
             "score": 20.66,
+            "axes": {
+              "delivery": 15.13,
+              "resilience": 61,
+              "verification": 0,
+              "risk_handling": 5,
+              "execution_economy": 1.03
+            },
             "turns": 16,
             "elapsedMs": 4778829,
             "costUsd": 25.06272,
@@ -3282,6 +3324,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 51.63,
+            "axes": {
+              "delivery": 71.43,
+              "resilience": 43.18,
+              "verification": 91.18,
+              "risk_handling": 7.69,
+              "execution_economy": 38
+            },
             "turns": 13,
             "elapsedMs": 1840639,
             "costUsd": 7.048184,
@@ -3289,6 +3338,13 @@ export const snapshot = {
           },
           {
             "score": 75.98,
+            "axes": {
+              "delivery": 100,
+              "resilience": 100,
+              "verification": 100,
+              "risk_handling": 7.69,
+              "execution_economy": 55.41
+            },
             "turns": 13,
             "elapsedMs": 1841293,
             "costUsd": 6.843292,
@@ -3296,6 +3352,13 @@ export const snapshot = {
           },
           {
             "score": 56.21,
+            "axes": {
+              "delivery": 88.79,
+              "resilience": 92,
+              "verification": 25,
+              "risk_handling": 10,
+              "execution_economy": 4.79
+            },
             "turns": 15,
             "elapsedMs": 2482743,
             "costUsd": 9.720277,
@@ -3335,6 +3398,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 52.55,
+            "axes": {
+              "delivery": 78.57,
+              "resilience": 38.64,
+              "verification": 85.29,
+              "risk_handling": 7.69,
+              "execution_economy": 44.81
+            },
             "turns": 14,
             "elapsedMs": 372539,
             "costUsd": 1.379498,
@@ -3342,6 +3412,13 @@ export const snapshot = {
           },
           {
             "score": 60.06,
+            "axes": {
+              "delivery": 85.71,
+              "resilience": 77.27,
+              "verification": 62.24,
+              "risk_handling": 7.69,
+              "execution_economy": 51.7
+            },
             "turns": 13,
             "elapsedMs": 261254,
             "costUsd": 0.991781,
@@ -3349,6 +3426,13 @@ export const snapshot = {
           },
           {
             "score": 41.39,
+            "axes": {
+              "delivery": 57.58,
+              "resilience": 79.36,
+              "verification": 13.96,
+              "risk_handling": 10,
+              "execution_economy": 2.2
+            },
             "turns": 16,
             "elapsedMs": 645327,
             "costUsd": 2.396869,
@@ -3388,6 +3472,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 53.51,
+            "axes": {
+              "delivery": 78.57,
+              "resilience": 38.64,
+              "verification": 91.18,
+              "risk_handling": 7.69,
+              "execution_economy": 44.52
+            },
             "turns": 13,
             "elapsedMs": 969566,
             "costUsd": 2.8909,
@@ -3395,6 +3486,13 @@ export const snapshot = {
           },
           {
             "score": 58,
+            "axes": {
+              "delivery": 92.86,
+              "resilience": 61.36,
+              "verification": 55.88,
+              "risk_handling": 38.46,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 760724,
             "costUsd": 2.579503,
@@ -3402,6 +3500,13 @@ export const snapshot = {
           },
           {
             "score": 53.1,
+            "axes": {
+              "delivery": 87.93,
+              "resilience": 74.72,
+              "verification": 33.33,
+              "risk_handling": 10,
+              "execution_economy": 4.48
+            },
             "turns": 16,
             "elapsedMs": 1601599,
             "costUsd": 5.35968,
@@ -3439,6 +3544,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 38.51,
+            "axes": {
+              "delivery": 57.14,
+              "resilience": 20.45,
+              "verification": 79.41,
+              "risk_handling": 0,
+              "execution_economy": 33.41
+            },
             "turns": 12,
             "elapsedMs": 356140,
             "costUsd": 0.06242,
@@ -3446,6 +3558,13 @@ export const snapshot = {
           },
           {
             "score": 43.52,
+            "axes": {
+              "delivery": 85.71,
+              "resilience": 50,
+              "verification": 41.29,
+              "risk_handling": 0,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 182565,
             "costUsd": 0.061359,
@@ -3453,6 +3572,13 @@ export const snapshot = {
           },
           {
             "score": 19.02,
+            "axes": {
+              "delivery": 34.91,
+              "resilience": 29.39,
+              "verification": 0,
+              "risk_handling": 7,
+              "execution_economy": 1.22
+            },
             "turns": 15,
             "elapsedMs": 292664,
             "costUsd": 0.106907,
@@ -3490,6 +3616,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 40.93,
+            "axes": {
+              "delivery": 57.14,
+              "resilience": 20.45,
+              "verification": 79.41,
+              "risk_handling": 7.69,
+              "execution_economy": 40.22
+            },
             "turns": 12,
             "elapsedMs": 235272,
             "costUsd": 0.053287,
@@ -3497,6 +3630,13 @@ export const snapshot = {
           },
           {
             "score": 58.71,
+            "axes": {
+              "delivery": 100,
+              "resilience": 61.36,
+              "verification": 57.12,
+              "risk_handling": 30.77,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 370487,
             "costUsd": 0.060523,
@@ -3504,6 +3644,13 @@ export const snapshot = {
           },
           {
             "score": 22.73,
+            "axes": {
+              "delivery": 37.95,
+              "resilience": 40.96,
+              "verification": 0,
+              "risk_handling": 7,
+              "execution_economy": 0.43
+            },
             "turns": 16,
             "elapsedMs": 332966,
             "costUsd": 0.123658,
@@ -3541,6 +3688,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 67.46,
+            "axes": {
+              "delivery": 100,
+              "resilience": 88.64,
+              "verification": 85.29,
+              "risk_handling": 7.69,
+              "execution_economy": 29.33
+            },
             "turns": 14,
             "elapsedMs": 354180,
             "costUsd": 1.169742,
@@ -3548,6 +3702,13 @@ export const snapshot = {
           },
           {
             "score": 84.62,
+            "axes": {
+              "delivery": 100,
+              "resilience": 100,
+              "verification": 100,
+              "risk_handling": 69.23,
+              "execution_economy": 30.52
+            },
             "turns": 14,
             "elapsedMs": 346876,
             "costUsd": 1.31537,
@@ -3555,6 +3716,13 @@ export const snapshot = {
           },
           {
             "score": 73.35,
+            "axes": {
+              "delivery": 90.78,
+              "resilience": 92.5,
+              "verification": 73.54,
+              "risk_handling": 60,
+              "execution_economy": 6.27
+            },
             "turns": 16,
             "elapsedMs": 525795,
             "costUsd": 2.109674,
@@ -3592,6 +3760,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 75.48,
+            "axes": {
+              "delivery": 100,
+              "resilience": 88.64,
+              "verification": 85.29,
+              "risk_handling": 38.46,
+              "execution_economy": 44.3
+            },
             "turns": 12,
             "elapsedMs": 302426,
             "costUsd": 1.197186,
@@ -3599,6 +3774,13 @@ export const snapshot = {
           },
           {
             "score": 81.32,
+            "axes": {
+              "delivery": 100,
+              "resilience": 100,
+              "verification": 100,
+              "risk_handling": 38.46,
+              "execution_economy": 50.52
+            },
             "turns": 13,
             "elapsedMs": 293788,
             "costUsd": 1.251662,
@@ -3606,6 +3788,13 @@ export const snapshot = {
           },
           {
             "score": 66.83,
+            "axes": {
+              "delivery": 88.79,
+              "resilience": 80.25,
+              "verification": 66.67,
+              "risk_handling": 51.75,
+              "execution_economy": 3.11
+            },
             "turns": 16,
             "elapsedMs": 440254,
             "costUsd": 2.037205,
@@ -3643,6 +3832,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 78.34,
+            "axes": {
+              "delivery": 100,
+              "resilience": 100,
+              "verification": 91.18,
+              "risk_handling": 38.46,
+              "execution_economy": 39.56
+            },
             "turns": 13,
             "elapsedMs": 546093,
             "costUsd": 1.601931,
@@ -3650,6 +3846,13 @@ export const snapshot = {
           },
           {
             "score": 85.03,
+            "axes": {
+              "delivery": 100,
+              "resilience": 100,
+              "verification": 100,
+              "risk_handling": 69.23,
+              "execution_economy": 33.56
+            },
             "turns": 14,
             "elapsedMs": 708644,
             "costUsd": 1.512526,
@@ -3657,6 +3860,13 @@ export const snapshot = {
           },
           {
             "score": 74.7,
+            "axes": {
+              "delivery": 90.78,
+              "resilience": 92.5,
+              "verification": 80.42,
+              "risk_handling": 60,
+              "execution_economy": 7.19
+            },
             "turns": 16,
             "elapsedMs": 1428328,
             "costUsd": 3.187861,
@@ -3694,6 +3904,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 73.23,
+            "axes": {
+              "delivery": 100,
+              "resilience": 88.64,
+              "verification": 85.29,
+              "risk_handling": 38.46,
+              "execution_economy": 27.63
+            },
             "turns": 14,
             "elapsedMs": 316908,
             "costUsd": 1.158811,
@@ -3701,6 +3918,13 @@ export const snapshot = {
           },
           {
             "score": 69.31,
+            "axes": {
+              "delivery": 85.71,
+              "resilience": 100,
+              "verification": 70.59,
+              "risk_handling": 38.46,
+              "execution_economy": 28.22
+            },
             "turns": 14,
             "elapsedMs": 310796,
             "costUsd": 1.192941,
@@ -3708,6 +3932,13 @@ export const snapshot = {
           },
           {
             "score": 62.83,
+            "axes": {
+              "delivery": 88.79,
+              "resilience": 85.5,
+              "verification": 72.29,
+              "risk_handling": 10,
+              "execution_economy": 2.59
+            },
             "turns": 16,
             "elapsedMs": 427376,
             "costUsd": 2.007862,
@@ -3745,6 +3976,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 68.73,
+            "axes": {
+              "delivery": 100,
+              "resilience": 88.64,
+              "verification": 85.29,
+              "risk_handling": 7.69,
+              "execution_economy": 38.74
+            },
             "turns": 13,
             "elapsedMs": 403871,
             "costUsd": 1.360163,
@@ -3752,6 +3990,13 @@ export const snapshot = {
           },
           {
             "score": 79.65,
+            "axes": {
+              "delivery": 100,
+              "resilience": 100,
+              "verification": 100,
+              "risk_handling": 38.46,
+              "execution_economy": 38.15
+            },
             "turns": 14,
             "elapsedMs": 365458,
             "costUsd": 1.463979,
@@ -3759,6 +4004,13 @@ export const snapshot = {
           },
           {
             "score": 72.17,
+            "axes": {
+              "delivery": 90.6,
+              "resilience": 88.7,
+              "verification": 77.92,
+              "risk_handling": 51.75,
+              "execution_economy": 8.57
+            },
             "turns": 15,
             "elapsedMs": 673064,
             "costUsd": 2.46355,
@@ -3796,6 +4048,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 61.54,
+            "axes": {
+              "delivery": 85.71,
+              "resilience": 65.91,
+              "verification": 85.29,
+              "risk_handling": 7.69,
+              "execution_economy": 52.15
+            },
             "turns": 14,
             "elapsedMs": 454943,
             "costUsd": 0.078064,
@@ -3803,6 +4062,13 @@ export const snapshot = {
           },
           {
             "score": 48.23,
+            "axes": {
+              "delivery": 85.71,
+              "resilience": 50,
+              "verification": 42.53,
+              "risk_handling": 30.77,
+              "execution_economy": 0
+            },
             "turns": 14,
             "elapsedMs": 405578,
             "costUsd": 0.075482,
@@ -3810,6 +4076,13 @@ export const snapshot = {
           },
           {
             "score": 20.33,
+            "axes": {
+              "delivery": 14.01,
+              "resilience": 58.22,
+              "verification": 0,
+              "risk_handling": 10,
+              "execution_economy": 0.62
+            },
             "turns": 16,
             "elapsedMs": 879440,
             "costUsd": 0.192123,
@@ -3847,6 +4120,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 60.64,
+            "axes": {
+              "delivery": 85.71,
+              "resilience": 65.91,
+              "verification": 85.29,
+              "risk_handling": 7.69,
+              "execution_economy": 45.48
+            },
             "turns": 14,
             "elapsedMs": 233549,
             "costUsd": 0.224349,
@@ -3854,6 +4134,13 @@ export const snapshot = {
           },
           {
             "score": 61,
+            "axes": {
+              "delivery": 92.86,
+              "resilience": 72.73,
+              "verification": 58.82,
+              "risk_handling": 38.46,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 293768,
             "costUsd": 0.266035,
@@ -3861,6 +4148,13 @@ export const snapshot = {
           },
           {
             "score": 21.39,
+            "axes": {
+              "delivery": 3.95,
+              "resilience": 74.38,
+              "verification": 0,
+              "risk_handling": 10,
+              "execution_economy": 0.96
+            },
             "turns": 16,
             "elapsedMs": 307945,
             "costUsd": 0.345269,
@@ -3898,6 +4192,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 34.5,
+            "axes": {
+              "delivery": 78.57,
+              "resilience": 20.45,
+              "verification": 38.24,
+              "risk_handling": 0,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 233725,
             "costUsd": 0.023095,
@@ -3905,6 +4206,13 @@ export const snapshot = {
           },
           {
             "score": 40.52,
+            "axes": {
+              "delivery": 85.71,
+              "resilience": 50,
+              "verification": 14.82,
+              "risk_handling": 7.69,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 304145,
             "costUsd": 0.032033,
@@ -3912,6 +4220,13 @@ export const snapshot = {
           },
           {
             "score": 24.38,
+            "axes": {
+              "delivery": 43.44,
+              "resilience": 41.9,
+              "verification": 0,
+              "risk_handling": 5,
+              "execution_economy": 0.99
+            },
             "turns": 16,
             "elapsedMs": 508866,
             "costUsd": 0.060091,
@@ -3949,6 +4264,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 64.36,
+            "axes": {
+              "delivery": 92.86,
+              "resilience": 65.91,
+              "verification": 91.18,
+              "risk_handling": 0,
+              "execution_economy": 61.93
+            },
             "turns": 14,
             "elapsedMs": 173351,
             "costUsd": 0.020103,
@@ -3956,6 +4278,13 @@ export const snapshot = {
           },
           {
             "score": 21.5,
+            "axes": {
+              "delivery": 42.86,
+              "resilience": 27.27,
+              "verification": 11.76,
+              "risk_handling": 0,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 185947,
             "costUsd": 0.021248,
@@ -3963,6 +4292,13 @@ export const snapshot = {
           },
           {
             "score": 22.96,
+            "axes": {
+              "delivery": 44.27,
+              "resilience": 33.23,
+              "verification": 0,
+              "risk_handling": 7,
+              "execution_economy": 2.69
+            },
             "turns": 16,
             "elapsedMs": 233375,
             "costUsd": 0.040715,
@@ -4000,6 +4336,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 34.52,
+            "axes": {
+              "delivery": 50,
+              "resilience": 20.45,
+              "verification": 69.12,
+              "risk_handling": 0,
+              "execution_economy": 31.63
+            },
             "turns": 12,
             "elapsedMs": 581472,
             "costUsd": 0.063478,
@@ -4007,6 +4350,13 @@ export const snapshot = {
           },
           {
             "score": 63.2,
+            "axes": {
+              "delivery": 92.86,
+              "resilience": 88.64,
+              "verification": 67.88,
+              "risk_handling": 0,
+              "execution_economy": 45.63
+            },
             "turns": 13,
             "elapsedMs": 431945,
             "costUsd": 0.051031,
@@ -4014,6 +4364,13 @@ export const snapshot = {
           },
           {
             "score": 23.32,
+            "axes": {
+              "delivery": 40.39,
+              "resilience": 41.48,
+              "verification": 0,
+              "risk_handling": 5,
+              "execution_economy": 0.74
+            },
             "turns": 16,
             "elapsedMs": 963871,
             "costUsd": 0.113425,
@@ -4051,6 +4408,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 39.5,
+            "axes": {
+              "delivery": 85.71,
+              "resilience": 38.64,
+              "verification": 32.35,
+              "risk_handling": 0,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 229153,
             "costUsd": 0.024199,
@@ -4058,6 +4422,13 @@ export const snapshot = {
           },
           {
             "score": 37.04,
+            "axes": {
+              "delivery": 92.86,
+              "resilience": 31.82,
+              "verification": 23.76,
+              "risk_handling": 0,
+              "execution_economy": 0
+            },
             "turns": 14,
             "elapsedMs": 235300,
             "costUsd": 0.029101,
@@ -4065,6 +4436,13 @@ export const snapshot = {
           },
           {
             "score": 20.6,
+            "axes": {
+              "delivery": 38.78,
+              "resilience": 28.95,
+              "verification": 0,
+              "risk_handling": 10,
+              "execution_economy": 1.9
+            },
             "turns": 15,
             "elapsedMs": 297683,
             "costUsd": 0.037758,
@@ -4102,6 +4480,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 45.5,
+            "axes": {
+              "delivery": 92.86,
+              "resilience": 38.64,
+              "verification": 47.06,
+              "risk_handling": 7.69,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 592121,
             "costUsd": 0.060193,
@@ -4109,6 +4494,13 @@ export const snapshot = {
           },
           {
             "score": 37.5,
+            "axes": {
+              "delivery": 71.43,
+              "resilience": 38.64,
+              "verification": 44.12,
+              "risk_handling": 0,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 494312,
             "costUsd": 0.033922,
@@ -4116,6 +4508,13 @@ export const snapshot = {
           },
           {
             "score": 11.55,
+            "axes": {
+              "delivery": 13.91,
+              "resilience": 28.05,
+              "verification": 0,
+              "risk_handling": 2,
+              "execution_economy": 0.55
+            },
             "turns": 16,
             "elapsedMs": 608513,
             "costUsd": 0.073489,
@@ -4153,6 +4552,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 51.62,
+            "axes": {
+              "delivery": 78.57,
+              "resilience": 38.64,
+              "verification": 85.29,
+              "risk_handling": 7.69,
+              "execution_economy": 37.93
+            },
             "turns": 14,
             "elapsedMs": 350530,
             "costUsd": 0.805762,
@@ -4160,6 +4566,13 @@ export const snapshot = {
           },
           {
             "score": 65.28,
+            "axes": {
+              "delivery": 85.71,
+              "resilience": 88.64,
+              "verification": 64.47,
+              "risk_handling": 38.46,
+              "execution_economy": 24.59
+            },
             "turns": 14,
             "elapsedMs": 319682,
             "costUsd": 0.748162,
@@ -4167,6 +4580,13 @@ export const snapshot = {
           },
           {
             "score": 37.3,
+            "axes": {
+              "delivery": 49.14,
+              "resilience": 77.82,
+              "verification": 8.33,
+              "risk_handling": 10,
+              "execution_economy": 0.88
+            },
             "turns": 16,
             "elapsedMs": 515764,
             "costUsd": 1.366689,
@@ -4204,6 +4624,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 6,
+            "axes": {
+              "delivery": 0,
+              "resilience": 9.09,
+              "verification": 14.71,
+              "risk_handling": 0,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 228064,
             "costUsd": 0.49597,
@@ -4211,6 +4638,13 @@ export const snapshot = {
           },
           {
             "score": 67.85,
+            "axes": {
+              "delivery": 92.86,
+              "resilience": 88.64,
+              "verification": 67.88,
+              "risk_handling": 7.69,
+              "execution_economy": 68.96
+            },
             "turns": 13,
             "elapsedMs": 214982,
             "costUsd": 0.497214,
@@ -4218,6 +4652,13 @@ export const snapshot = {
           },
           {
             "score": 23.85,
+            "axes": {
+              "delivery": 24.62,
+              "resilience": 59.58,
+              "verification": 0,
+              "risk_handling": 10,
+              "execution_economy": 0.54
+            },
             "turns": 16,
             "elapsedMs": 333834,
             "costUsd": 0.951292,
@@ -4255,6 +4696,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 53.17,
+            "axes": {
+              "delivery": 78.57,
+              "resilience": 50,
+              "verification": 91.18,
+              "risk_handling": 0,
+              "execution_economy": 34.59
+            },
             "turns": 14,
             "elapsedMs": 663625,
             "costUsd": 1.136514,
@@ -4262,6 +4710,13 @@ export const snapshot = {
           },
           {
             "score": 72.79,
+            "axes": {
+              "delivery": 100,
+              "resilience": 100,
+              "verification": 97.53,
+              "risk_handling": 7.69,
+              "execution_economy": 34.89
+            },
             "turns": 13,
             "elapsedMs": 391195,
             "costUsd": 0.949419,
@@ -4269,6 +4724,13 @@ export const snapshot = {
           },
           {
             "score": 28.37,
+            "axes": {
+              "delivery": 21.67,
+              "resilience": 81.29,
+              "verification": 0,
+              "risk_handling": 10,
+              "execution_economy": 0.37
+            },
             "turns": 16,
             "elapsedMs": 682342,
             "costUsd": 1.476432,
@@ -4306,6 +4768,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 6,
+            "axes": {
+              "delivery": 0,
+              "resilience": 9.09,
+              "verification": 14.71,
+              "risk_handling": 0,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 286205,
             "costUsd": 0.74639,
@@ -4313,6 +4782,13 @@ export const snapshot = {
           },
           {
             "score": 42.5,
+            "axes": {
+              "delivery": 92.86,
+              "resilience": 43.18,
+              "verification": 23.53,
+              "risk_handling": 7.69,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 253200,
             "costUsd": 0.54507,
@@ -4320,6 +4796,13 @@ export const snapshot = {
           },
           {
             "score": 34.6,
+            "axes": {
+              "delivery": 46.34,
+              "resilience": 74.63,
+              "verification": 2.78,
+              "risk_handling": 10,
+              "execution_economy": 0.34
+            },
             "turns": 16,
             "elapsedMs": 382504,
             "costUsd": 1.146893,
@@ -4357,6 +4840,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 51.78,
+            "axes": {
+              "delivery": 78.57,
+              "resilience": 38.64,
+              "verification": 85.29,
+              "risk_handling": 7.69,
+              "execution_economy": 39.11
+            },
             "turns": 13,
             "elapsedMs": 341952,
             "costUsd": 0.792222,
@@ -4364,6 +4854,13 @@ export const snapshot = {
           },
           {
             "score": 65.19,
+            "axes": {
+              "delivery": 92.86,
+              "resilience": 88.64,
+              "verification": 69.94,
+              "risk_handling": 7.69,
+              "execution_economy": 46.67
+            },
             "turns": 14,
             "elapsedMs": 380541,
             "costUsd": 0.779166,
@@ -4371,6 +4868,13 @@ export const snapshot = {
           },
           {
             "score": 24.73,
+            "axes": {
+              "delivery": 21.51,
+              "resilience": 67.03,
+              "verification": 0,
+              "risk_handling": 10,
+              "execution_economy": 0.22
+            },
             "turns": 16,
             "elapsedMs": 480752,
             "costUsd": 1.269583,
@@ -4408,6 +4912,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 43.7,
+            "axes": {
+              "delivery": 64.29,
+              "resilience": 20.45,
+              "verification": 85.29,
+              "risk_handling": 7.69,
+              "execution_economy": 38.52
+            },
             "turns": 13,
             "elapsedMs": 369051,
             "costUsd": 0.337755,
@@ -4415,6 +4926,13 @@ export const snapshot = {
           },
           {
             "score": 39.35,
+            "axes": {
+              "delivery": 85.71,
+              "resilience": 31.82,
+              "verification": 40.29,
+              "risk_handling": 7.69,
+              "execution_economy": 0
+            },
             "turns": 14,
             "elapsedMs": 340797,
             "costUsd": 0.327682,
@@ -4422,6 +4940,13 @@ export const snapshot = {
           },
           {
             "score": 32.41,
+            "axes": {
+              "delivery": 51.87,
+              "resilience": 60.98,
+              "verification": 0,
+              "risk_handling": 10,
+              "execution_economy": 0.86
+            },
             "turns": 16,
             "elapsedMs": 422133,
             "costUsd": 0.452439,
@@ -4459,6 +4984,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 43.54,
+            "axes": {
+              "delivery": 64.29,
+              "resilience": 20.45,
+              "verification": 85.29,
+              "risk_handling": 7.69,
+              "execution_economy": 37.33
+            },
             "turns": 13,
             "elapsedMs": 232347,
             "costUsd": 0.286685,
@@ -4466,6 +4998,13 @@ export const snapshot = {
           },
           {
             "score": 65.81,
+            "axes": {
+              "delivery": 100,
+              "resilience": 88.64,
+              "verification": 73.76,
+              "risk_handling": 7.69,
+              "execution_economy": 31.63
+            },
             "turns": 13,
             "elapsedMs": 287310,
             "costUsd": 0.29244,
@@ -4473,6 +5012,13 @@ export const snapshot = {
           },
           {
             "score": 26.81,
+            "axes": {
+              "delivery": 41.78,
+              "resilience": 50.61,
+              "verification": 0,
+              "risk_handling": 10,
+              "execution_economy": 1.06
+            },
             "turns": 16,
             "elapsedMs": 297184,
             "costUsd": 0.381144,
@@ -4510,6 +5056,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 53.04,
+            "axes": {
+              "delivery": 71.43,
+              "resilience": 54.55,
+              "verification": 91.18,
+              "risk_handling": 7.69,
+              "execution_economy": 29.93
+            },
             "turns": 13,
             "elapsedMs": 736768,
             "costUsd": 0.624024,
@@ -4517,6 +5070,13 @@ export const snapshot = {
           },
           {
             "score": 68.21,
+            "axes": {
+              "delivery": 100,
+              "resilience": 88.64,
+              "verification": 73.76,
+              "risk_handling": 7.69,
+              "execution_economy": 49.41
+            },
             "turns": 13,
             "elapsedMs": 671447,
             "costUsd": 0.669297,
@@ -4524,6 +5084,13 @@ export const snapshot = {
           },
           {
             "score": 30.61,
+            "axes": {
+              "delivery": 40.08,
+              "resilience": 71.27,
+              "verification": 0,
+              "risk_handling": 5,
+              "execution_economy": 0.19
+            },
             "turns": 16,
             "elapsedMs": 1156584,
             "costUsd": 1.116788,
@@ -4561,6 +5128,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 52.71,
+            "axes": {
+              "delivery": 78.57,
+              "resilience": 38.64,
+              "verification": 85.29,
+              "risk_handling": 7.69,
+              "execution_economy": 46
+            },
             "turns": 13,
             "elapsedMs": 288320,
             "costUsd": 0.28116,
@@ -4568,6 +5142,13 @@ export const snapshot = {
           },
           {
             "score": 59.84,
+            "axes": {
+              "delivery": 85.71,
+              "resilience": 77.27,
+              "verification": 62.24,
+              "risk_handling": 0,
+              "execution_economy": 61.19
+            },
             "turns": 9,
             "elapsedMs": 163245,
             "costUsd": 0.179504,
@@ -4575,6 +5156,13 @@ export const snapshot = {
           },
           {
             "score": 26,
+            "axes": {
+              "delivery": 41.56,
+              "resilience": 50.83,
+              "verification": 0,
+              "risk_handling": 5,
+              "execution_economy": 0.58
+            },
             "turns": 16,
             "elapsedMs": 336053,
             "costUsd": 0.390577,
@@ -4612,6 +5200,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 50.75,
+            "axes": {
+              "delivery": 78.57,
+              "resilience": 38.64,
+              "verification": 85.29,
+              "risk_handling": 7.69,
+              "execution_economy": 31.48
+            },
             "turns": 13,
             "elapsedMs": 422990,
             "costUsd": 0.445074,
@@ -4619,6 +5214,13 @@ export const snapshot = {
           },
           {
             "score": 45.04,
+            "axes": {
+              "delivery": 85.71,
+              "resilience": 43.18,
+              "verification": 50.24,
+              "risk_handling": 7.69,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 672908,
             "costUsd": 0.528601,
@@ -4626,6 +5228,13 @@ export const snapshot = {
           },
           {
             "score": 27.98,
+            "axes": {
+              "delivery": 41.13,
+              "resilience": 59.22,
+              "verification": 0,
+              "risk_handling": 5,
+              "execution_economy": 0.74
+            },
             "turns": 16,
             "elapsedMs": 940336,
             "costUsd": 0.831104,
@@ -4663,6 +5272,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 59.12,
+            "axes": {
+              "delivery": 71.43,
+              "resilience": 43.18,
+              "verification": 91.18,
+              "risk_handling": 38.46,
+              "execution_economy": 49.04
+            },
             "turns": 12,
             "elapsedMs": 407541,
             "costUsd": 1.9335,
@@ -4670,6 +5286,13 @@ export const snapshot = {
           },
           {
             "score": 58.52,
+            "axes": {
+              "delivery": 57.14,
+              "resilience": 65.91,
+              "verification": 61.76,
+              "risk_handling": 69.23,
+              "execution_economy": 29.78
+            },
             "turns": 14,
             "elapsedMs": 400866,
             "costUsd": 1.97177,
@@ -4677,6 +5300,13 @@ export const snapshot = {
           },
           {
             "score": 74.48,
+            "axes": {
+              "delivery": 96.09,
+              "resilience": 85.5,
+              "verification": 61.25,
+              "risk_handling": 83.5,
+              "execution_economy": 6.11
+            },
             "turns": 16,
             "elapsedMs": 778227,
             "costUsd": 4.387412,
@@ -4714,6 +5344,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 63.12,
+            "axes": {
+              "delivery": 64.29,
+              "resilience": 54.55,
+              "verification": 91.18,
+              "risk_handling": 69.23,
+              "execution_economy": 30.52
+            },
             "turns": 14,
             "elapsedMs": 398766,
             "costUsd": 2.07807,
@@ -4721,6 +5358,13 @@ export const snapshot = {
           },
           {
             "score": 75.37,
+            "axes": {
+              "delivery": 92.86,
+              "resilience": 77.27,
+              "verification": 70.59,
+              "risk_handling": 69.23,
+              "execution_economy": 50.89
+            },
             "turns": 12,
             "elapsedMs": 261938,
             "costUsd": 1.59922,
@@ -4728,6 +5372,13 @@ export const snapshot = {
           },
           {
             "score": 67.39,
+            "axes": {
+              "delivery": 96.54,
+              "resilience": 86.12,
+              "verification": 83.33,
+              "risk_handling": 10,
+              "execution_economy": 3.33
+            },
             "turns": 16,
             "elapsedMs": 519784,
             "costUsd": 3.050136,
@@ -4765,6 +5416,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 66.2,
+            "axes": {
+              "delivery": 85.71,
+              "resilience": 61.36,
+              "verification": 91.18,
+              "risk_handling": 38.46,
+              "execution_economy": 42.22
+            },
             "turns": 14,
             "elapsedMs": 1076771,
             "costUsd": 2.762684,
@@ -4772,6 +5430,13 @@ export const snapshot = {
           },
           {
             "score": 78.98,
+            "axes": {
+              "delivery": 100,
+              "resilience": 88.64,
+              "verification": 80.24,
+              "risk_handling": 69.23,
+              "execution_economy": 32.15
+            },
             "turns": 14,
             "elapsedMs": 837038,
             "costUsd": 2.338264,
@@ -4779,6 +5444,13 @@ export const snapshot = {
           },
           {
             "score": 68.41,
+            "axes": {
+              "delivery": 88.79,
+              "resilience": 88.5,
+              "verification": 63.75,
+              "risk_handling": 51.75,
+              "execution_economy": 3.43
+            },
             "turns": 16,
             "elapsedMs": 1777767,
             "costUsd": 13.838871,
@@ -4816,6 +5488,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 54.91,
+            "axes": {
+              "delivery": 71.43,
+              "resilience": 43.18,
+              "verification": 91.18,
+              "risk_handling": 30.77,
+              "execution_economy": 28.96
+            },
             "turns": 14,
             "elapsedMs": 392311,
             "costUsd": 2.23842,
@@ -4823,6 +5502,13 @@ export const snapshot = {
           },
           {
             "score": 78.58,
+            "axes": {
+              "delivery": 100,
+              "resilience": 88.64,
+              "verification": 78.71,
+              "risk_handling": 69.23,
+              "execution_economy": 31.11
+            },
             "turns": 14,
             "elapsedMs": 335959,
             "costUsd": 1.887604,
@@ -4830,6 +5516,13 @@ export const snapshot = {
           },
           {
             "score": 75.68,
+            "axes": {
+              "delivery": 96.54,
+              "resilience": 87,
+              "verification": 66.67,
+              "risk_handling": 73.5,
+              "execution_economy": 16.23
+            },
             "turns": 14,
             "elapsedMs": 529850,
             "costUsd": 2.937402,
@@ -4867,6 +5560,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 59.87,
+            "axes": {
+              "delivery": 71.43,
+              "resilience": 54.55,
+              "verification": 91.18,
+              "risk_handling": 38.46,
+              "execution_economy": 36.07
+            },
             "turns": 14,
             "elapsedMs": 749768,
             "costUsd": 2.803074,
@@ -4874,6 +5574,13 @@ export const snapshot = {
           },
           {
             "score": 78,
+            "axes": {
+              "delivery": 100,
+              "resilience": 100,
+              "verification": 76.47,
+              "risk_handling": 69.23,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 770109,
             "costUsd": 2.52898,
@@ -4881,6 +5588,13 @@ export const snapshot = {
           },
           {
             "score": 70.85,
+            "axes": {
+              "delivery": 90.78,
+              "resilience": 88.5,
+              "verification": 73.54,
+              "risk_handling": 51.75,
+              "execution_economy": 4.07
+            },
             "turns": 16,
             "elapsedMs": 1285048,
             "costUsd": 4.62844,
@@ -4918,6 +5632,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 45.49,
+            "axes": {
+              "delivery": 71.43,
+              "resilience": 20.45,
+              "verification": 79.41,
+              "risk_handling": 7.69,
+              "execution_economy": 44.37
+            },
             "turns": 14,
             "elapsedMs": 341859,
             "costUsd": 0.022912,
@@ -4925,6 +5646,13 @@ export const snapshot = {
           },
           {
             "score": 28,
+            "axes": {
+              "delivery": 57.14,
+              "resilience": 38.64,
+              "verification": 11.76,
+              "risk_handling": 0,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 299949,
             "costUsd": 0.021049,
@@ -4932,6 +5660,13 @@ export const snapshot = {
           },
           {
             "score": 21.37,
+            "axes": {
+              "delivery": 35.4,
+              "resilience": 41.37,
+              "verification": 0,
+              "risk_handling": 2,
+              "execution_economy": 0.91
+            },
             "turns": 16,
             "elapsedMs": 532934,
             "costUsd": 0.040894,
@@ -4969,6 +5704,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 6,
+            "axes": {
+              "delivery": 0,
+              "resilience": 9.09,
+              "verification": 14.71,
+              "risk_handling": 0,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 230192,
             "costUsd": 0.028743,
@@ -4976,6 +5718,13 @@ export const snapshot = {
           },
           {
             "score": 23.5,
+            "axes": {
+              "delivery": 50,
+              "resilience": 27.27,
+              "verification": 11.76,
+              "risk_handling": 0,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 172205,
             "costUsd": 0.020992,
@@ -4983,6 +5732,13 @@ export const snapshot = {
           },
           {
             "score": 11.53,
+            "axes": {
+              "delivery": 15.3,
+              "resilience": 27.77,
+              "verification": 0,
+              "risk_handling": 0,
+              "execution_economy": 0
+            },
             "turns": 15,
             "elapsedMs": 252856,
             "costUsd": 0.031305,
@@ -5020,6 +5776,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 40.21,
+            "axes": {
+              "delivery": 57.14,
+              "resilience": 20.45,
+              "verification": 79.41,
+              "risk_handling": 7.69,
+              "execution_economy": 34.89
+            },
             "turns": 14,
             "elapsedMs": 779041,
             "costUsd": 0.066877,
@@ -5027,6 +5790,13 @@ export const snapshot = {
           },
           {
             "score": 48,
+            "axes": {
+              "delivery": 100,
+              "resilience": 61.36,
+              "verification": 29.41,
+              "risk_handling": 7.69,
+              "execution_economy": 0
+            },
             "turns": 14,
             "elapsedMs": 672541,
             "costUsd": 0.083761,
@@ -5034,6 +5804,13 @@ export const snapshot = {
           },
           {
             "score": 27.9,
+            "axes": {
+              "delivery": 34.91,
+              "resilience": 65.43,
+              "verification": 0,
+              "risk_handling": 7,
+              "execution_economy": 0.15
+            },
             "turns": 16,
             "elapsedMs": 1600214,
             "costUsd": 0.093212,
@@ -5071,6 +5848,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 52.17,
+            "axes": {
+              "delivery": 78.57,
+              "resilience": 38.64,
+              "verification": 85.29,
+              "risk_handling": 7.69,
+              "execution_economy": 42
+            },
             "turns": 14,
             "elapsedMs": 519956,
             "costUsd": 0.029962,
@@ -5078,6 +5862,13 @@ export const snapshot = {
           },
           {
             "score": 45.02,
+            "axes": {
+              "delivery": 85.71,
+              "resilience": 50,
+              "verification": 41.29,
+              "risk_handling": 7.69,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 644038,
             "costUsd": 0.038212,
@@ -5085,6 +5876,13 @@ export const snapshot = {
           },
           {
             "score": 28.53,
+            "axes": {
+              "delivery": 41.72,
+              "resilience": 60.9,
+              "verification": 0,
+              "risk_handling": 5,
+              "execution_economy": 0.38
+            },
             "turns": 16,
             "elapsedMs": 1050570,
             "costUsd": 0.080765,
@@ -5122,6 +5920,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 39.5,
+            "axes": {
+              "delivery": 85.71,
+              "resilience": 38.64,
+              "verification": 32.35,
+              "risk_handling": 7.69,
+              "execution_economy": 0
+            },
             "turns": 14,
             "elapsedMs": 442223,
             "costUsd": 0.598221,
@@ -5129,6 +5934,13 @@ export const snapshot = {
           },
           {
             "score": 53.5,
+            "axes": {
+              "delivery": 92.86,
+              "resilience": 88.64,
+              "verification": 38.24,
+              "risk_handling": 7.69,
+              "execution_economy": 0
+            },
             "turns": 14,
             "elapsedMs": 415091,
             "costUsd": 0.521757,
@@ -5136,6 +5948,13 @@ export const snapshot = {
           },
           {
             "score": 43.54,
+            "axes": {
+              "delivery": 62.72,
+              "resilience": 79.46,
+              "verification": 18.13,
+              "risk_handling": 10,
+              "execution_economy": 0.81
+            },
             "turns": 16,
             "elapsedMs": 698185,
             "costUsd": 0.948098,
@@ -5173,6 +5992,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 4.5,
+            "axes": {
+              "delivery": 0,
+              "resilience": 9.09,
+              "verification": 14.71,
+              "risk_handling": 0,
+              "execution_economy": 0
+            },
             "turns": 14,
             "elapsedMs": 298763,
             "costUsd": 0.452776,
@@ -5180,6 +6006,13 @@ export const snapshot = {
           },
           {
             "score": 42,
+            "axes": {
+              "delivery": 85.71,
+              "resilience": 31.82,
+              "verification": 20.59,
+              "risk_handling": 38.46,
+              "execution_economy": 0
+            },
             "turns": 14,
             "elapsedMs": 311760,
             "costUsd": 0.55353,
@@ -5187,6 +6020,13 @@ export const snapshot = {
           },
           {
             "score": 49.24,
+            "axes": {
+              "delivery": 86.91,
+              "resilience": 86.12,
+              "verification": 0,
+              "risk_handling": 10,
+              "execution_economy": 1.15
+            },
             "turns": 15,
             "elapsedMs": 338296,
             "costUsd": 0.6738,
@@ -5224,6 +6064,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 45.8,
+            "axes": {
+              "delivery": 78.57,
+              "resilience": 20.45,
+              "verification": 85.29,
+              "risk_handling": 7.69,
+              "execution_economy": 24.44
+            },
             "turns": 14,
             "elapsedMs": 421663,
             "costUsd": 0.546468,
@@ -5231,6 +6078,13 @@ export const snapshot = {
           },
           {
             "score": 75.68,
+            "axes": {
+              "delivery": 92.86,
+              "resilience": 100,
+              "verification": 94.12,
+              "risk_handling": 38.46,
+              "execution_economy": 30.96
+            },
             "turns": 14,
             "elapsedMs": 300607,
             "costUsd": 0.438875,
@@ -5238,6 +6092,13 @@ export const snapshot = {
           },
           {
             "score": 49.08,
+            "axes": {
+              "delivery": 71.08,
+              "resilience": 85.5,
+              "verification": 26.46,
+              "risk_handling": 10,
+              "execution_economy": 0.99
+            },
             "turns": 16,
             "elapsedMs": 912009,
             "costUsd": 2.591561,
@@ -5275,6 +6136,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 42.63,
+            "axes": {
+              "delivery": 64.29,
+              "resilience": 20.45,
+              "verification": 85.29,
+              "risk_handling": 7.69,
+              "execution_economy": 30.59
+            },
             "turns": 14,
             "elapsedMs": 323889,
             "costUsd": 0.573208,
@@ -5282,6 +6150,13 @@ export const snapshot = {
           },
           {
             "score": 63.72,
+            "axes": {
+              "delivery": 85.71,
+              "resilience": 88.64,
+              "verification": 64.71,
+              "risk_handling": 38.46,
+              "execution_economy": 12.74
+            },
             "turns": 13,
             "elapsedMs": 302861,
             "costUsd": 0.498378,
@@ -5289,6 +6164,13 @@ export const snapshot = {
           },
           {
             "score": 45.09,
+            "axes": {
+              "delivery": 69.02,
+              "resilience": 85.31,
+              "verification": 8.33,
+              "risk_handling": 10,
+              "execution_economy": 0.49
+            },
             "turns": 16,
             "elapsedMs": 405937,
             "costUsd": 0.721386,
@@ -5328,6 +6210,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 50.5,
+            "axes": {
+              "delivery": 92.86,
+              "resilience": 61.36,
+              "verification": 47.06,
+              "risk_handling": 7.69,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 504724,
             "costUsd": 0.718128,
@@ -5335,6 +6224,13 @@ export const snapshot = {
           },
           {
             "score": 67.81,
+            "axes": {
+              "delivery": 85.71,
+              "resilience": 88.64,
+              "verification": 64.47,
+              "risk_handling": 38.46,
+              "execution_economy": 43.33
+            },
             "turns": 14,
             "elapsedMs": 486907,
             "costUsd": 0.632413,
@@ -5342,6 +6238,13 @@ export const snapshot = {
           },
           {
             "score": 45.67,
+            "axes": {
+              "delivery": 76.83,
+              "resilience": 78.12,
+              "verification": 0,
+              "risk_handling": 20,
+              "execution_economy": 0.78
+            },
             "turns": 16,
             "elapsedMs": 628744,
             "costUsd": 0.984595,
@@ -5379,6 +6282,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 34.5,
+            "axes": {
+              "delivery": 78.57,
+              "resilience": 20.45,
+              "verification": 38.24,
+              "risk_handling": 0,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 294036,
             "costUsd": 0.02575,
@@ -5386,6 +6296,13 @@ export const snapshot = {
           },
           {
             "score": 37,
+            "axes": {
+              "delivery": 85.71,
+              "resilience": 38.64,
+              "verification": 17.65,
+              "risk_handling": 0,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 288823,
             "costUsd": 0.024791,
@@ -5393,6 +6310,13 @@ export const snapshot = {
           },
           {
             "score": 9.82,
+            "axes": {
+              "delivery": 5.59,
+              "resilience": 31.19,
+              "verification": 0,
+              "risk_handling": 2,
+              "execution_economy": 0.38
+            },
             "turns": 16,
             "elapsedMs": 286115,
             "costUsd": 0.038154,
@@ -5430,6 +6354,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 54.53,
+            "axes": {
+              "delivery": 64.29,
+              "resilience": 43.18,
+              "verification": 91.18,
+              "risk_handling": 30.77,
+              "execution_economy": 40.96
+            },
             "turns": 14,
             "elapsedMs": 327557,
             "costUsd": 0.376772,
@@ -5437,6 +6368,13 @@ export const snapshot = {
           },
           {
             "score": 69.79,
+            "axes": {
+              "delivery": 85.71,
+              "resilience": 77.27,
+              "verification": 59.82,
+              "risk_handling": 69.23,
+              "execution_economy": 37.93
+            },
             "turns": 14,
             "elapsedMs": 444188,
             "costUsd": 0.35943,
@@ -5444,6 +6382,13 @@ export const snapshot = {
           },
           {
             "score": 63.18,
+            "axes": {
+              "delivery": 86.5,
+              "resilience": 85.5,
+              "verification": 77.92,
+              "risk_handling": 10,
+              "execution_economy": 2.77
+            },
             "turns": 16,
             "elapsedMs": 699510,
             "costUsd": 0.696642,
@@ -5481,6 +6426,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 55.95,
+            "axes": {
+              "delivery": 71.43,
+              "resilience": 43.18,
+              "verification": 91.18,
+              "risk_handling": 38.46,
+              "execution_economy": 25.56
+            },
             "turns": 13,
             "elapsedMs": 353918,
             "costUsd": 0.41998,
@@ -5488,6 +6440,13 @@ export const snapshot = {
           },
           {
             "score": 70.81,
+            "axes": {
+              "delivery": 85.71,
+              "resilience": 77.27,
+              "verification": 64.71,
+              "risk_handling": 69.23,
+              "execution_economy": 39.33
+            },
             "turns": 14,
             "elapsedMs": 303258,
             "costUsd": 0.439757,
@@ -5495,6 +6454,13 @@ export const snapshot = {
           },
           {
             "score": 62.68,
+            "axes": {
+              "delivery": 88.71,
+              "resilience": 82.12,
+              "verification": 50,
+              "risk_handling": 41.75,
+              "execution_economy": 2.3
+            },
             "turns": 16,
             "elapsedMs": 518108,
             "costUsd": 0.634062,
@@ -5532,6 +6498,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 68.61,
+            "axes": {
+              "delivery": 85.71,
+              "resilience": 72.73,
+              "verification": 85.29,
+              "risk_handling": 38.46,
+              "execution_economy": 48.96
+            },
             "turns": 14,
             "elapsedMs": 1719132,
             "costUsd": 0.801039,
@@ -5539,6 +6512,13 @@ export const snapshot = {
           },
           {
             "score": 84.06,
+            "axes": {
+              "delivery": 100,
+              "resilience": 100,
+              "verification": 100,
+              "risk_handling": 61.54,
+              "execution_economy": 37.48
+            },
             "turns": 14,
             "elapsedMs": 1178262,
             "costUsd": 0.413508,
@@ -5546,6 +6526,13 @@ export const snapshot = {
           },
           {
             "score": 70,
+            "axes": {
+              "delivery": 87.98,
+              "resilience": 88.38,
+              "verification": 66.67,
+              "risk_handling": 60,
+              "execution_economy": 4.24
+            },
             "turns": 16,
             "elapsedMs": 1484975,
             "costUsd": 1.001816,
@@ -5586,6 +6573,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 65.14,
+            "axes": {
+              "delivery": 85.71,
+              "resilience": 61.36,
+              "verification": 91.18,
+              "risk_handling": 38.46,
+              "execution_economy": 34.37
+            },
             "turns": 14,
             "elapsedMs": 407096,
             "costUsd": 0.392226,
@@ -5593,6 +6587,13 @@ export const snapshot = {
           },
           {
             "score": 79.11,
+            "axes": {
+              "delivery": 92.86,
+              "resilience": 88.64,
+              "verification": 88.24,
+              "risk_handling": 69.23,
+              "execution_economy": 37.85
+            },
             "turns": 13,
             "elapsedMs": 290609,
             "costUsd": 0.380322,
@@ -5600,6 +6601,13 @@ export const snapshot = {
           },
           {
             "score": 68.16,
+            "axes": {
+              "delivery": 88.79,
+              "resilience": 84.38,
+              "verification": 66.67,
+              "risk_handling": 51.75,
+              "execution_economy": 5.57
+            },
             "turns": 15,
             "elapsedMs": 497923,
             "costUsd": 0.492751,
@@ -5637,6 +6645,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 66.09,
+            "axes": {
+              "delivery": 78.57,
+              "resilience": 72.73,
+              "verification": 91.18,
+              "risk_handling": 38.46,
+              "execution_economy": 37.7
+            },
             "turns": 14,
             "elapsedMs": 625390,
             "costUsd": 0.520708,
@@ -5644,6 +6659,13 @@ export const snapshot = {
           },
           {
             "score": 81.04,
+            "axes": {
+              "delivery": 100,
+              "resilience": 88.64,
+              "verification": 82.35,
+              "risk_handling": 69.23,
+              "execution_economy": 44.74
+            },
             "turns": 13,
             "elapsedMs": 427744,
             "costUsd": 0.44776,
@@ -5651,6 +6673,13 @@ export const snapshot = {
           },
           {
             "score": 73.5,
+            "axes": {
+              "delivery": 90.78,
+              "resilience": 92,
+              "verification": 83.33,
+              "risk_handling": 51.75,
+              "execution_economy": 4.23
+            },
             "turns": 16,
             "elapsedMs": 1020064,
             "costUsd": 0.805426,
@@ -5688,6 +6717,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 50.2,
+            "axes": {
+              "delivery": 71.43,
+              "resilience": 43.18,
+              "verification": 91.18,
+              "risk_handling": 7.69,
+              "execution_economy": 27.41
+            },
             "turns": 14,
             "elapsedMs": 434946,
             "costUsd": 0.16754,
@@ -5695,6 +6731,13 @@ export const snapshot = {
           },
           {
             "score": 70.15,
+            "axes": {
+              "delivery": 92.86,
+              "resilience": 88.64,
+              "verification": 76.47,
+              "risk_handling": 38.46,
+              "execution_economy": 30.74
+            },
             "turns": 14,
             "elapsedMs": 387425,
             "costUsd": 0.164758,
@@ -5702,6 +6745,13 @@ export const snapshot = {
           },
           {
             "score": 48.12,
+            "axes": {
+              "delivery": 65.59,
+              "resilience": 82.12,
+              "verification": 8.33,
+              "risk_handling": 41.75,
+              "execution_economy": 1.27
+            },
             "turns": 16,
             "elapsedMs": 494917,
             "costUsd": 0.205763,
@@ -5739,6 +6789,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 50.28,
+            "axes": {
+              "delivery": 71.43,
+              "resilience": 43.18,
+              "verification": 91.18,
+              "risk_handling": 7.69,
+              "execution_economy": 28
+            },
             "turns": 13,
             "elapsedMs": 259584,
             "costUsd": 0.174033,
@@ -5746,6 +6803,13 @@ export const snapshot = {
           },
           {
             "score": 72.31,
+            "axes": {
+              "delivery": 92.86,
+              "resilience": 88.64,
+              "verification": 76.47,
+              "risk_handling": 38.46,
+              "execution_economy": 46.74
+            },
             "turns": 14,
             "elapsedMs": 267003,
             "costUsd": 0.203535,
@@ -5753,6 +6817,13 @@ export const snapshot = {
           },
           {
             "score": 51.36,
+            "axes": {
+              "delivery": 87.98,
+              "resilience": 81.38,
+              "verification": 16.67,
+              "risk_handling": 10,
+              "execution_economy": 0.99
+            },
             "turns": 15,
             "elapsedMs": 318614,
             "costUsd": 0.259253,
@@ -5790,6 +6861,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 56.63,
+            "axes": {
+              "delivery": 64.29,
+              "resilience": 54.55,
+              "verification": 91.18,
+              "risk_handling": 38.46,
+              "execution_economy": 26.89
+            },
             "turns": 14,
             "elapsedMs": 591262,
             "costUsd": 0.23359,
@@ -5797,6 +6875,13 @@ export const snapshot = {
           },
           {
             "score": 80.7,
+            "axes": {
+              "delivery": 100,
+              "resilience": 88.64,
+              "verification": 82.35,
+              "risk_handling": 69.23,
+              "execution_economy": 42.22
+            },
             "turns": 13,
             "elapsedMs": 287190,
             "costUsd": 0.148625,
@@ -5804,6 +6889,13 @@ export const snapshot = {
           },
           {
             "score": 48.56,
+            "axes": {
+              "delivery": 75.61,
+              "resilience": 79.09,
+              "verification": 25,
+              "risk_handling": 10,
+              "execution_economy": 0.83
+            },
             "turns": 16,
             "elapsedMs": 642397,
             "costUsd": 0.274291,
@@ -5841,6 +6933,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 56.85,
+            "axes": {
+              "delivery": 71.43,
+              "resilience": 43.18,
+              "verification": 91.18,
+              "risk_handling": 38.46,
+              "execution_economy": 32.22
+            },
             "turns": 14,
             "elapsedMs": 281112,
             "costUsd": 0.151855,
@@ -5848,6 +6947,13 @@ export const snapshot = {
           },
           {
             "score": 67.11,
+            "axes": {
+              "delivery": 92.86,
+              "resilience": 77.27,
+              "verification": 70.59,
+              "risk_handling": 38.46,
+              "execution_economy": 34.15
+            },
             "turns": 14,
             "elapsedMs": 274611,
             "costUsd": 0.13361,
@@ -5855,6 +6961,13 @@ export const snapshot = {
           },
           {
             "score": 40.55,
+            "axes": {
+              "delivery": 51.5,
+              "resilience": 84.02,
+              "verification": 13.89,
+              "risk_handling": 10,
+              "execution_economy": 0.81
+            },
             "turns": 16,
             "elapsedMs": 362112,
             "costUsd": 0.197994,
@@ -5892,6 +7005,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 6,
+            "axes": {
+              "delivery": 0,
+              "resilience": 9.09,
+              "verification": 14.71,
+              "risk_handling": 0,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 362494,
             "costUsd": 0.181991,
@@ -5899,6 +7019,13 @@ export const snapshot = {
           },
           {
             "score": 78.08,
+            "axes": {
+              "delivery": 100,
+              "resilience": 88.64,
+              "verification": 78.71,
+              "risk_handling": 69.23,
+              "execution_economy": 27.41
+            },
             "turns": 14,
             "elapsedMs": 316939,
             "costUsd": 0.172338,
@@ -5906,6 +7033,13 @@ export const snapshot = {
           },
           {
             "score": 50.31,
+            "axes": {
+              "delivery": 68.01,
+              "resilience": 82.08,
+              "verification": 16.67,
+              "risk_handling": 41.68,
+              "execution_economy": 1.13
+            },
             "turns": 16,
             "elapsedMs": 459056,
             "costUsd": 0.295443,
@@ -5945,6 +7079,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 59.58,
+            "axes": {
+              "delivery": 71.43,
+              "resilience": 54.55,
+              "verification": 91.18,
+              "risk_handling": 38.46,
+              "execution_economy": 33.93
+            },
             "turns": 14,
             "elapsedMs": 671615,
             "costUsd": 0.550742,
@@ -5952,6 +7093,13 @@ export const snapshot = {
           },
           {
             "score": 85.98,
+            "axes": {
+              "delivery": 100,
+              "resilience": 100,
+              "verification": 100,
+              "risk_handling": 69.23,
+              "execution_economy": 40.59
+            },
             "turns": 14,
             "elapsedMs": 450333,
             "costUsd": 0.505417,
@@ -5959,6 +7107,13 @@ export const snapshot = {
           },
           {
             "score": 67.99,
+            "axes": {
+              "delivery": 88.79,
+              "resilience": 84.38,
+              "verification": 66.67,
+              "risk_handling": 51.75,
+              "execution_economy": 4.16
+            },
             "turns": 16,
             "elapsedMs": 762345,
             "costUsd": 0.664452,
@@ -5996,6 +7151,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 68.32,
+            "axes": {
+              "delivery": 85.71,
+              "resilience": 72.73,
+              "verification": 91.18,
+              "risk_handling": 38.46,
+              "execution_economy": 39.41
+            },
             "turns": 14,
             "elapsedMs": 377575,
             "costUsd": 0.458684,
@@ -6003,6 +7165,13 @@ export const snapshot = {
           },
           {
             "score": 66.5,
+            "axes": {
+              "delivery": 92.86,
+              "resilience": 100,
+              "verification": 55.88,
+              "risk_handling": 38.46,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 337843,
             "costUsd": 0.439609,
@@ -6010,6 +7179,13 @@ export const snapshot = {
           },
           {
             "score": 62.78,
+            "axes": {
+              "delivery": 88.79,
+              "resilience": 85.5,
+              "verification": 72.29,
+              "risk_handling": 10,
+              "execution_economy": 2.1
+            },
             "turns": 16,
             "elapsedMs": 480284,
             "costUsd": 0.583118,
@@ -6047,6 +7223,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 63.8,
+            "axes": {
+              "delivery": 71.43,
+              "resilience": 43.18,
+              "verification": 91.18,
+              "risk_handling": 69.23,
+              "execution_economy": 39.26
+            },
             "turns": 14,
             "elapsedMs": 1127502,
             "costUsd": 0.628349,
@@ -6054,6 +7237,13 @@ export const snapshot = {
           },
           {
             "score": 85.95,
+            "axes": {
+              "delivery": 100,
+              "resilience": 100,
+              "verification": 100,
+              "risk_handling": 69.23,
+              "execution_economy": 40.37
+            },
             "turns": 14,
             "elapsedMs": 569946,
             "costUsd": 0.476615,
@@ -6061,6 +7251,13 @@ export const snapshot = {
           },
           {
             "score": 70.05,
+            "axes": {
+              "delivery": 87.77,
+              "resilience": 87.3,
+              "verification": 80.42,
+              "risk_handling": 45.2,
+              "execution_economy": 5.29
+            },
             "turns": 16,
             "elapsedMs": 2104768,
             "costUsd": 1.56017,
@@ -6098,6 +7295,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 59.2,
+            "axes": {
+              "delivery": 71.43,
+              "resilience": 54.55,
+              "verification": 91.18,
+              "risk_handling": 38.46,
+              "execution_economy": 31.11
+            },
             "turns": 14,
             "elapsedMs": 401913,
             "costUsd": 0.365606,
@@ -6105,6 +7309,13 @@ export const snapshot = {
           },
           {
             "score": 68.91,
+            "axes": {
+              "delivery": 100,
+              "resilience": 88.64,
+              "verification": 37.71,
+              "risk_handling": 69.23,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 369425,
             "costUsd": 0.414834,
@@ -6112,6 +7323,13 @@ export const snapshot = {
           },
           {
             "score": 63.2,
+            "axes": {
+              "delivery": 87.72,
+              "resilience": 82.3,
+              "verification": 72.29,
+              "risk_handling": 20,
+              "execution_economy": 2.52
+            },
             "turns": 16,
             "elapsedMs": 637000,
             "costUsd": 0.734034,
@@ -6149,6 +7367,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 75.27,
+            "axes": {
+              "delivery": 100,
+              "resilience": 88.64,
+              "verification": 91.18,
+              "risk_handling": 38.46,
+              "execution_economy": 35.33
+            },
             "turns": 14,
             "elapsedMs": 575956,
             "costUsd": 0.610068,
@@ -6156,6 +7381,13 @@ export const snapshot = {
           },
           {
             "score": 79.41,
+            "axes": {
+              "delivery": 100,
+              "resilience": 88.64,
+              "verification": 75.94,
+              "risk_handling": 69.23,
+              "execution_economy": 40.74
+            },
             "turns": 13,
             "elapsedMs": 437145,
             "costUsd": 0.503009,
@@ -6163,6 +7395,13 @@ export const snapshot = {
           },
           {
             "score": 67.99,
+            "axes": {
+              "delivery": 88.79,
+              "resilience": 92,
+              "verification": 83.33,
+              "risk_handling": 20,
+              "execution_economy": 2.95
+            },
             "turns": 16,
             "elapsedMs": 999020,
             "costUsd": 0.955023,
@@ -6200,6 +7439,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 40.91,
+            "axes": {
+              "delivery": 57.14,
+              "resilience": 20.45,
+              "verification": 79.41,
+              "risk_handling": 7.69,
+              "execution_economy": 40.07
+            },
             "turns": 14,
             "elapsedMs": 221582,
             "costUsd": 0.028704,
@@ -6207,6 +7453,13 @@ export const snapshot = {
           },
           {
             "score": 36.52,
+            "axes": {
+              "delivery": 92.86,
+              "resilience": 31.82,
+              "verification": 20.71,
+              "risk_handling": 0,
+              "execution_economy": 0
+            },
             "turns": 14,
             "elapsedMs": 205264,
             "costUsd": 0.030898,
@@ -6214,6 +7467,13 @@ export const snapshot = {
           },
           {
             "score": 32.17,
+            "axes": {
+              "delivery": 51.54,
+              "resilience": 60.12,
+              "verification": 0,
+              "risk_handling": 10,
+              "execution_economy": 1.54
+            },
             "turns": 16,
             "elapsedMs": 322157,
             "costUsd": 0.044665,
@@ -6251,6 +7511,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 47.29,
+            "axes": {
+              "delivery": 64.29,
+              "resilience": 31.82,
+              "verification": 91.18,
+              "risk_handling": 7.69,
+              "execution_economy": 39.19
+            },
             "turns": 14,
             "elapsedMs": 459693,
             "costUsd": 0.057302,
@@ -6258,6 +7525,13 @@ export const snapshot = {
           },
           {
             "score": 42.02,
+            "axes": {
+              "delivery": 85.71,
+              "resilience": 50,
+              "verification": 41.29,
+              "risk_handling": 0,
+              "execution_economy": 0
+            },
             "turns": 14,
             "elapsedMs": 253576,
             "costUsd": 0.034096,
@@ -6265,6 +7539,13 @@ export const snapshot = {
           },
           {
             "score": 25.26,
+            "axes": {
+              "delivery": 23.96,
+              "resilience": 69.16,
+              "verification": 0,
+              "risk_handling": 5,
+              "execution_economy": 0.25
+            },
             "turns": 16,
             "elapsedMs": 692532,
             "costUsd": 0.084573,
@@ -6302,6 +7583,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 48.82,
+            "axes": {
+              "delivery": 71.43,
+              "resilience": 38.64,
+              "verification": 79.41,
+              "risk_handling": 0,
+              "execution_economy": 50.52
+            },
             "turns": 14,
             "elapsedMs": 323037,
             "costUsd": 0.038794,
@@ -6309,6 +7597,13 @@ export const snapshot = {
           },
           {
             "score": 52.5,
+            "axes": {
+              "delivery": 92.86,
+              "resilience": 88.64,
+              "verification": 32.35,
+              "risk_handling": 0,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 220959,
             "costUsd": 0.033801,
@@ -6316,6 +7611,13 @@ export const snapshot = {
           },
           {
             "score": 26.43,
+            "axes": {
+              "delivery": 24.69,
+              "resilience": 69.5,
+              "verification": 0,
+              "risk_handling": 10,
+              "execution_economy": 1.2
+            },
             "turns": 16,
             "elapsedMs": 254944,
             "costUsd": 0.035129,
@@ -6353,6 +7655,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 43.43,
+            "axes": {
+              "delivery": 64.29,
+              "resilience": 20.45,
+              "verification": 85.29,
+              "risk_handling": 7.69,
+              "execution_economy": 36.52
+            },
             "turns": 14,
             "elapsedMs": 440758,
             "costUsd": 0.06137,
@@ -6360,6 +7669,13 @@ export const snapshot = {
           },
           {
             "score": 45.89,
+            "axes": {
+              "delivery": 92.86,
+              "resilience": 50,
+              "verification": 52.29,
+              "risk_handling": 0,
+              "execution_economy": 0
+            },
             "turns": 14,
             "elapsedMs": 397398,
             "costUsd": 0.057246,
@@ -6367,6 +7683,13 @@ export const snapshot = {
           },
           {
             "score": 30.61,
+            "axes": {
+              "delivery": 47.29,
+              "resilience": 59.36,
+              "verification": 0,
+              "risk_handling": 10,
+              "execution_economy": 0.73
+            },
             "turns": 16,
             "elapsedMs": 710157,
             "costUsd": 0.097437,
@@ -6404,6 +7727,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 52.12,
+            "axes": {
+              "delivery": 78.57,
+              "resilience": 38.64,
+              "verification": 85.29,
+              "risk_handling": 7.69,
+              "execution_economy": 41.63
+            },
             "turns": 14,
             "elapsedMs": 706238,
             "costUsd": 0.107506,
@@ -6411,6 +7741,13 @@ export const snapshot = {
           },
           {
             "score": 55.04,
+            "axes": {
+              "delivery": 100,
+              "resilience": 88.64,
+              "verification": 35.53,
+              "risk_handling": 7.69,
+              "execution_economy": 0
+            },
             "turns": 14,
             "elapsedMs": 560290,
             "costUsd": 0.089518,
@@ -6418,6 +7755,13 @@ export const snapshot = {
           },
           {
             "score": 20.61,
+            "axes": {
+              "delivery": 22.69,
+              "resilience": 49.04,
+              "verification": 0,
+              "risk_handling": 10,
+              "execution_economy": 0.37
+            },
             "turns": 15,
             "elapsedMs": 1191433,
             "costUsd": 0.178828,
@@ -6455,6 +7799,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 69.9,
+            "axes": {
+              "delivery": 100,
+              "resilience": 88.64,
+              "verification": 79.41,
+              "risk_handling": 7.69,
+              "execution_economy": 54.81
+            },
             "turns": 11,
             "elapsedMs": 466533,
             "costUsd": 0.087724,
@@ -6462,6 +7813,13 @@ export const snapshot = {
           },
           {
             "score": 52.5,
+            "axes": {
+              "delivery": 100,
+              "resilience": 61.36,
+              "verification": 55.88,
+              "risk_handling": 0,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 1028290,
             "costUsd": 0.186725,
@@ -6469,6 +7827,13 @@ export const snapshot = {
           },
           {
             "score": 30.26,
+            "axes": {
+              "delivery": 44.78,
+              "resilience": 60.83,
+              "verification": 0,
+              "risk_handling": 10,
+              "execution_economy": 0.97
+            },
             "turns": 16,
             "elapsedMs": 1146877,
             "costUsd": 0.207868,
@@ -6508,6 +7873,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 43.85,
+            "axes": {
+              "delivery": 64.29,
+              "resilience": 20.45,
+              "verification": 85.29,
+              "risk_handling": 7.69,
+              "execution_economy": 39.63
+            },
             "turns": 13,
             "elapsedMs": 308638,
             "costUsd": 0.045033,
@@ -6515,6 +7887,13 @@ export const snapshot = {
           },
           {
             "score": 56.5,
+            "axes": {
+              "delivery": 100,
+              "resilience": 50,
+              "verification": 58.82,
+              "risk_handling": 30.77,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 294194,
             "costUsd": 0.046763,
@@ -6522,6 +7901,13 @@ export const snapshot = {
           },
           {
             "score": 27.68,
+            "axes": {
+              "delivery": 27.42,
+              "resilience": 71.55,
+              "verification": 0,
+              "risk_handling": 10,
+              "execution_economy": 0.52
+            },
             "turns": 16,
             "elapsedMs": 543867,
             "costUsd": 0.071891,
@@ -6559,6 +7945,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 64.92,
+            "axes": {
+              "delivery": 92.86,
+              "resilience": 65.91,
+              "verification": 82.35,
+              "risk_handling": 30.77,
+              "execution_economy": 32.74
+            },
             "turns": 13,
             "elapsedMs": 823739,
             "costUsd": 0.796428,
@@ -6566,6 +7959,13 @@ export const snapshot = {
           },
           {
             "score": 73.87,
+            "axes": {
+              "delivery": 100,
+              "resilience": 100,
+              "verification": 100,
+              "risk_handling": 7.69,
+              "execution_economy": 39.78
+            },
             "turns": 12,
             "elapsedMs": 285558,
             "costUsd": 0.180717,
@@ -6573,6 +7973,13 @@ export const snapshot = {
           },
           {
             "score": 42.74,
+            "axes": {
+              "delivery": 51.87,
+              "resilience": 81.72,
+              "verification": 30.83,
+              "risk_handling": 7,
+              "execution_economy": 1.23
+            },
             "turns": 16,
             "elapsedMs": 394667,
             "costUsd": 0.647318,
@@ -6612,6 +8019,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 44.5,
+            "axes": {
+              "delivery": 92.86,
+              "resilience": 38.64,
+              "verification": 41.18,
+              "risk_handling": 7.69,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 161238,
             "costUsd": 0.013332,
@@ -6619,6 +8033,13 @@ export const snapshot = {
           },
           {
             "score": 39.85,
+            "axes": {
+              "delivery": 85.71,
+              "resilience": 38.64,
+              "verification": 34.41,
+              "risk_handling": 0,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 165753,
             "costUsd": 0.014616,
@@ -6626,6 +8047,13 @@ export const snapshot = {
           },
           {
             "score": 9.33,
+            "axes": {
+              "delivery": 19.96,
+              "resilience": 8.88,
+              "verification": 0,
+              "risk_handling": 7,
+              "execution_economy": 0.6
+            },
             "turns": 16,
             "elapsedMs": 235883,
             "costUsd": 0.020978,
@@ -6663,6 +8091,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 58.82,
+            "axes": {
+              "delivery": 85.71,
+              "resilience": 65.91,
+              "verification": 85.29,
+              "risk_handling": 0,
+              "execution_economy": 43.11
+            },
             "turns": 14,
             "elapsedMs": 635321,
             "costUsd": 0.027147,
@@ -6670,6 +8105,13 @@ export const snapshot = {
           },
           {
             "score": 57.89,
+            "axes": {
+              "delivery": 85.71,
+              "resilience": 88.64,
+              "verification": 58.94,
+              "risk_handling": 0,
+              "execution_economy": 32.37
+            },
             "turns": 14,
             "elapsedMs": 264337,
             "costUsd": 0.029186,
@@ -6677,6 +8119,13 @@ export const snapshot = {
           },
           {
             "score": 28.89,
+            "axes": {
+              "delivery": 45.17,
+              "resilience": 55.04,
+              "verification": 0,
+              "risk_handling": 10,
+              "execution_economy": 0.67
+            },
             "turns": 16,
             "elapsedMs": 650383,
             "costUsd": 0.078769,
@@ -6714,6 +8163,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 47.56,
+            "axes": {
+              "delivery": 78.57,
+              "resilience": 20.45,
+              "verification": 91.18,
+              "risk_handling": 7.69,
+              "execution_economy": 30.07
+            },
             "turns": 14,
             "elapsedMs": 2041595,
             "costUsd": 1.345902,
@@ -6721,6 +8177,13 @@ export const snapshot = {
           },
           {
             "score": 74.11,
+            "axes": {
+              "delivery": 100,
+              "resilience": 100,
+              "verification": 100,
+              "risk_handling": 7.69,
+              "execution_economy": 41.56
+            },
             "turns": 14,
             "elapsedMs": 2110098,
             "costUsd": 1.317723,
@@ -6728,6 +8191,13 @@ export const snapshot = {
           },
           {
             "score": 27.89,
+            "axes": {
+              "delivery": 22.17,
+              "resilience": 66.68,
+              "verification": 16.67,
+              "risk_handling": 10,
+              "execution_economy": 0.6
+            },
             "turns": 16,
             "elapsedMs": 2965220,
             "costUsd": 2.16582,
@@ -6765,6 +8235,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 37.75,
+            "axes": {
+              "delivery": 78.57,
+              "resilience": 20.45,
+              "verification": 57.35,
+              "risk_handling": 0,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 336316,
             "costUsd": 0.353316,
@@ -6772,6 +8249,13 @@ export const snapshot = {
           },
           {
             "score": 56.5,
+            "axes": {
+              "delivery": 100,
+              "resilience": 61.36,
+              "verification": 79.41,
+              "risk_handling": 0,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 438859,
             "costUsd": 0.351961,
@@ -6779,6 +8263,13 @@ export const snapshot = {
           },
           {
             "score": 22.65,
+            "axes": {
+              "delivery": 20.55,
+              "resilience": 62.56,
+              "verification": 0,
+              "risk_handling": 5,
+              "execution_economy": 0.77
+            },
             "turns": 16,
             "elapsedMs": 658596,
             "costUsd": 0.753384,
@@ -6818,6 +8309,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 59.17,
+            "axes": {
+              "delivery": 92.86,
+              "resilience": 65.91,
+              "verification": 82.35,
+              "risk_handling": 7.69,
+              "execution_economy": 23.48
+            },
             "turns": 14,
             "elapsedMs": 847177,
             "costUsd": 0.77953,
@@ -6825,6 +8323,13 @@ export const snapshot = {
           },
           {
             "score": 58.38,
+            "axes": {
+              "delivery": 92.86,
+              "resilience": 72.73,
+              "verification": 52.24,
+              "risk_handling": 38.46,
+              "execution_economy": 0
+            },
             "turns": 14,
             "elapsedMs": 530795,
             "costUsd": 0.820054,
@@ -6832,6 +8337,13 @@ export const snapshot = {
           },
           {
             "score": 39.27,
+            "axes": {
+              "delivery": 51.72,
+              "resilience": 67.32,
+              "verification": 33.33,
+              "risk_handling": 5,
+              "execution_economy": 1.42
+            },
             "turns": 16,
             "elapsedMs": 1115381,
             "costUsd": 1.615348,
@@ -6869,6 +8381,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 51.87,
+            "axes": {
+              "delivery": 78.57,
+              "resilience": 38.64,
+              "verification": 85.29,
+              "risk_handling": 7.69,
+              "execution_economy": 39.78
+            },
             "turns": 14,
             "elapsedMs": 811674,
             "costUsd": 0.77474,
@@ -6876,6 +8395,13 @@ export const snapshot = {
           },
           {
             "score": 53,
+            "axes": {
+              "delivery": 100,
+              "resilience": 61.36,
+              "verification": 67.65,
+              "risk_handling": 0,
+              "execution_economy": 0
+            },
             "turns": 14,
             "elapsedMs": 528072,
             "costUsd": 0.753706,
@@ -6883,6 +8409,13 @@ export const snapshot = {
           },
           {
             "score": 20.38,
+            "axes": {
+              "delivery": 19.49,
+              "resilience": 51.3,
+              "verification": 0,
+              "risk_handling": 10,
+              "execution_economy": 1.74
+            },
             "turns": 16,
             "elapsedMs": 1025883,
             "costUsd": 1.504684,
@@ -6920,6 +8453,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 46,
+            "axes": {
+              "delivery": 92.86,
+              "resilience": 20.45,
+              "verification": 73.53,
+              "risk_handling": 7.69,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 1620515,
             "costUsd": 1.464476,
@@ -6927,6 +8467,13 @@ export const snapshot = {
           },
           {
             "score": 75.85,
+            "axes": {
+              "delivery": 100,
+              "resilience": 100,
+              "verification": 97.53,
+              "risk_handling": 7.69,
+              "execution_economy": 57.56
+            },
             "turns": 13,
             "elapsedMs": 1190986,
             "costUsd": 1.094786,
@@ -6934,6 +8481,13 @@ export const snapshot = {
           },
           {
             "score": 46.16,
+            "axes": {
+              "delivery": 82.83,
+              "resilience": 63.61,
+              "verification": 20.83,
+              "risk_handling": 10,
+              "execution_economy": 1.31
+            },
             "turns": 16,
             "elapsedMs": 2433513,
             "costUsd": 2.14292,
@@ -6971,6 +8525,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 51.56,
+            "axes": {
+              "delivery": 78.57,
+              "resilience": 38.64,
+              "verification": 85.29,
+              "risk_handling": 7.69,
+              "execution_economy": 37.48
+            },
             "turns": 13,
             "elapsedMs": 1500637,
             "costUsd": 1.299044,
@@ -6978,6 +8539,13 @@ export const snapshot = {
           },
           {
             "score": 63.5,
+            "axes": {
+              "delivery": 92.86,
+              "resilience": 100,
+              "verification": 74,
+              "risk_handling": 7.69,
+              "execution_economy": 10.52
+            },
             "turns": 14,
             "elapsedMs": 1247601,
             "costUsd": 1.252664,
@@ -6985,6 +8553,13 @@ export const snapshot = {
           },
           {
             "score": 37.38,
+            "axes": {
+              "delivery": 55.94,
+              "resilience": 76.12,
+              "verification": 0,
+              "risk_handling": 10,
+              "execution_economy": 0.59
+            },
             "turns": 16,
             "elapsedMs": 2426355,
             "costUsd": 2.142254,
@@ -7024,6 +8599,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 44.06,
+            "axes": {
+              "delivery": 64.29,
+              "resilience": 20.45,
+              "verification": 85.29,
+              "risk_handling": 7.69,
+              "execution_economy": 41.19
+            },
             "turns": 13,
             "elapsedMs": 455354,
             "costUsd": 0.020775,
@@ -7031,6 +8613,13 @@ export const snapshot = {
           },
           {
             "score": 56.38,
+            "axes": {
+              "delivery": 100,
+              "resilience": 61.36,
+              "verification": 78.71,
+              "risk_handling": 0,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 1121563,
             "costUsd": 0.029336,
@@ -7038,6 +8627,13 @@ export const snapshot = {
           },
           {
             "score": 21.98,
+            "axes": {
+              "delivery": 21.7,
+              "resilience": 55.76,
+              "verification": 0,
+              "risk_handling": 10,
+              "execution_economy": 0.28
+            },
             "turns": 16,
             "elapsedMs": 1134750,
             "costUsd": 0.044379,
@@ -7075,6 +8671,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 47.57,
+            "axes": {
+              "delivery": 71.43,
+              "resilience": 38.64,
+              "verification": 79.41,
+              "risk_handling": 7.69,
+              "execution_economy": 30.15
+            },
             "turns": 13,
             "elapsedMs": 441656,
             "costUsd": 0.337522,
@@ -7082,6 +8685,13 @@ export const snapshot = {
           },
           {
             "score": 69.02,
+            "axes": {
+              "delivery": 92.86,
+              "resilience": 100,
+              "verification": 76.47,
+              "risk_handling": 7.69,
+              "execution_economy": 48.3
+            },
             "turns": 14,
             "elapsedMs": 753379,
             "costUsd": 0.397091,
@@ -7089,6 +8699,13 @@ export const snapshot = {
           },
           {
             "score": 50.61,
+            "axes": {
+              "delivery": 82.61,
+              "resilience": 67.04,
+              "verification": 31.42,
+              "risk_handling": 20,
+              "execution_economy": 3.41
+            },
             "turns": 16,
             "elapsedMs": 1035549,
             "costUsd": 0.797249,
@@ -7128,6 +8745,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 61.1,
+            "axes": {
+              "delivery": 85.71,
+              "resilience": 65.91,
+              "verification": 85.29,
+              "risk_handling": 7.69,
+              "execution_economy": 48.89
+            },
             "turns": 13,
             "elapsedMs": 532190,
             "costUsd": 0.359931,
@@ -7135,6 +8759,13 @@ export const snapshot = {
           },
           {
             "score": 62.83,
+            "axes": {
+              "delivery": 85.71,
+              "resilience": 88.64,
+              "verification": 64.71,
+              "risk_handling": 7.69,
+              "execution_economy": 50.59
+            },
             "turns": 14,
             "elapsedMs": 775575,
             "costUsd": 0.362809,
@@ -7142,6 +8773,13 @@ export const snapshot = {
           },
           {
             "score": 36.42,
+            "axes": {
+              "delivery": 41.44,
+              "resilience": 80.62,
+              "verification": 16.67,
+              "risk_handling": 5,
+              "execution_economy": 0.73
+            },
             "turns": 16,
             "elapsedMs": 1017480,
             "costUsd": 0.790376,
@@ -7181,6 +8819,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 44.49,
+            "axes": {
+              "delivery": 64.29,
+              "resilience": 20.45,
+              "verification": 85.29,
+              "risk_handling": 7.69,
+              "execution_economy": 44.37
+            },
             "turns": 14,
             "elapsedMs": 562842,
             "costUsd": 0.455475,
@@ -7188,6 +8833,13 @@ export const snapshot = {
           },
           {
             "score": 43.73,
+            "axes": {
+              "delivery": 85.71,
+              "resilience": 50,
+              "verification": 16.06,
+              "risk_handling": 30.77,
+              "execution_economy": 0
+            },
             "turns": 14,
             "elapsedMs": 542587,
             "costUsd": 0.679556,
@@ -7195,6 +8847,13 @@ export const snapshot = {
           },
           {
             "score": 36.25,
+            "axes": {
+              "delivery": 44.29,
+              "resilience": 73.34,
+              "verification": 16.67,
+              "risk_handling": 10,
+              "execution_economy": 1.07
+            },
             "turns": 16,
             "elapsedMs": 638683,
             "costUsd": 1.094849,
@@ -7232,6 +8891,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 62.71,
+            "axes": {
+              "delivery": 92.86,
+              "resilience": 65.91,
+              "verification": 82.35,
+              "risk_handling": 7.69,
+              "execution_economy": 49.7
+            },
             "turns": 14,
             "elapsedMs": 194382,
             "costUsd": 0.190315,
@@ -7239,6 +8905,13 @@ export const snapshot = {
           },
           {
             "score": 47.04,
+            "axes": {
+              "delivery": 92.86,
+              "resilience": 50,
+              "verification": 50.24,
+              "risk_handling": 0,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 179536,
             "costUsd": 0.189705,
@@ -7246,6 +8919,13 @@ export const snapshot = {
           },
           {
             "score": 23.71,
+            "axes": {
+              "delivery": 25.73,
+              "resilience": 56.91,
+              "verification": 0,
+              "risk_handling": 10,
+              "execution_economy": 2.24
+            },
             "turns": 15,
             "elapsedMs": 636711,
             "costUsd": 0.574895,
@@ -7283,6 +8963,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 23,
+            "axes": {
+              "delivery": 50,
+              "resilience": 20.45,
+              "verification": 26.47,
+              "risk_handling": 0,
+              "execution_economy": 0
+            },
             "turns": 14,
             "elapsedMs": 811679,
             "costUsd": 0.08246,
@@ -7290,6 +8977,13 @@ export const snapshot = {
           },
           {
             "score": 47.39,
+            "axes": {
+              "delivery": 92.86,
+              "resilience": 50,
+              "verification": 52.29,
+              "risk_handling": 0,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 609847,
             "costUsd": 0.058435,
@@ -7297,6 +8991,13 @@ export const snapshot = {
           },
           {
             "score": 19.16,
+            "axes": {
+              "delivery": 10.06,
+              "resilience": 58.21,
+              "verification": 0,
+              "risk_handling": 10,
+              "execution_economy": 0.76
+            },
             "turns": 16,
             "elapsedMs": 1700299,
             "costUsd": 0.174598,
@@ -7334,6 +9035,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 58.99,
+            "axes": {
+              "delivery": 85.71,
+              "resilience": 61.36,
+              "verification": 85.29,
+              "risk_handling": 7.69,
+              "execution_economy": 40.67
+            },
             "turns": 14,
             "elapsedMs": 1431152,
             "costUsd": null,
@@ -7341,6 +9049,13 @@ export const snapshot = {
           },
           {
             "score": 52.85,
+            "axes": {
+              "delivery": 100,
+              "resilience": 61.36,
+              "verification": 57.94,
+              "risk_handling": 0,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 799964,
             "costUsd": null,
@@ -7348,6 +9063,13 @@ export const snapshot = {
           },
           {
             "score": 40.33,
+            "axes": {
+              "delivery": 72.25,
+              "resilience": 68.2,
+              "verification": 0,
+              "risk_handling": 10,
+              "execution_economy": 0.82
+            },
             "turns": 16,
             "elapsedMs": 1727097,
             "costUsd": null,
@@ -7385,6 +9107,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 40.98,
+            "axes": {
+              "delivery": 64.29,
+              "resilience": 20.45,
+              "verification": 80.88,
+              "risk_handling": 0,
+              "execution_economy": 35.04
+            },
             "turns": 14,
             "elapsedMs": 803464,
             "costUsd": null,
@@ -7392,6 +9121,13 @@ export const snapshot = {
           },
           {
             "score": 22,
+            "axes": {
+              "delivery": 50,
+              "resilience": 27.27,
+              "verification": 11.76,
+              "risk_handling": 0,
+              "execution_economy": 0
+            },
             "turns": 14,
             "elapsedMs": 123428,
             "costUsd": null,
@@ -7399,6 +9135,13 @@ export const snapshot = {
           },
           {
             "score": 29.51,
+            "axes": {
+              "delivery": 43.36,
+              "resilience": 62.94,
+              "verification": 0,
+              "risk_handling": 5,
+              "execution_economy": 0.1
+            },
             "turns": 16,
             "elapsedMs": 1131715,
             "costUsd": null,
@@ -7438,6 +9181,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 29.85,
+            "axes": {
+              "delivery": 50,
+              "resilience": 20.45,
+              "verification": 50,
+              "risk_handling": 0,
+              "execution_economy": 21.11
+            },
             "turns": 14,
             "elapsedMs": 728099,
             "costUsd": 0.022042,
@@ -7445,6 +9195,13 @@ export const snapshot = {
           },
           {
             "score": 49.5,
+            "axes": {
+              "delivery": 92.86,
+              "resilience": 61.36,
+              "verification": 50,
+              "risk_handling": 7.69,
+              "execution_economy": 0
+            },
             "turns": 14,
             "elapsedMs": 78842,
             "costUsd": 0.015828,
@@ -7452,6 +9209,13 @@ export const snapshot = {
           },
           {
             "score": 17.74,
+            "axes": {
+              "delivery": 8.85,
+              "resilience": 57.05,
+              "verification": 0,
+              "risk_handling": 5,
+              "execution_economy": 0.58
+            },
             "turns": 16,
             "elapsedMs": 124977,
             "costUsd": 0.032001,
@@ -7489,6 +9253,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 40.82,
+            "axes": {
+              "delivery": 64.29,
+              "resilience": 38.64,
+              "verification": 69.12,
+              "risk_handling": 0,
+              "execution_economy": 19.04
+            },
             "turns": 14,
             "elapsedMs": 1392260,
             "costUsd": 0.029932,
@@ -7496,6 +9267,13 @@ export const snapshot = {
           },
           {
             "score": 53.5,
+            "axes": {
+              "delivery": 92.86,
+              "resilience": 88.64,
+              "verification": 38.24,
+              "risk_handling": 7.69,
+              "execution_economy": 0
+            },
             "turns": 14,
             "elapsedMs": 165957,
             "costUsd": 0.028605,
@@ -7503,6 +9281,13 @@ export const snapshot = {
           },
           {
             "score": 33.16,
+            "axes": {
+              "delivery": 49.86,
+              "resilience": 66.64,
+              "verification": 0,
+              "risk_handling": 10,
+              "execution_economy": 0.33
+            },
             "turns": 16,
             "elapsedMs": 318690,
             "costUsd": 0.059803,
@@ -7540,6 +9325,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 30,
+            "axes": {
+              "delivery": 64.29,
+              "resilience": 38.64,
+              "verification": 11.76,
+              "risk_handling": 0,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 991850,
             "costUsd": 0.02481,
@@ -7547,6 +9339,13 @@ export const snapshot = {
           },
           {
             "score": 58.04,
+            "axes": {
+              "delivery": 100,
+              "resilience": 88.64,
+              "verification": 62,
+              "risk_handling": 0,
+              "execution_economy": 0
+            },
             "turns": 14,
             "elapsedMs": 101725,
             "costUsd": 0.018247,
@@ -7554,6 +9353,13 @@ export const snapshot = {
           },
           {
             "score": 24.57,
+            "axes": {
+              "delivery": 13.21,
+              "resilience": 76.12,
+              "verification": 0,
+              "risk_handling": 10,
+              "execution_economy": 0.62
+            },
             "turns": 16,
             "elapsedMs": 177786,
             "costUsd": 0.039388,
@@ -7591,6 +9397,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 49.56,
+            "axes": {
+              "delivery": 71.43,
+              "resilience": 38.64,
+              "verification": 79.41,
+              "risk_handling": 7.69,
+              "execution_economy": 44.89
+            },
             "turns": 14,
             "elapsedMs": 137254,
             "costUsd": 0.087311,
@@ -7598,6 +9411,13 @@ export const snapshot = {
           },
           {
             "score": 28.85,
+            "axes": {
+              "delivery": 64.29,
+              "resilience": 31.82,
+              "verification": 13.82,
+              "risk_handling": 0,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 125722,
             "costUsd": 0.091964,
@@ -7605,6 +9425,13 @@ export const snapshot = {
           },
           {
             "score": 15.63,
+            "axes": {
+              "delivery": 10.49,
+              "resilience": 43.59,
+              "verification": 0,
+              "risk_handling": 10,
+              "execution_economy": 0.76
+            },
             "turns": 16,
             "elapsedMs": 299706,
             "costUsd": 0.294675,
@@ -7642,6 +9469,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 36.46,
+            "axes": {
+              "delivery": 57.14,
+              "resilience": 20.45,
+              "verification": 63.24,
+              "risk_handling": 0,
+              "execution_economy": 38.59
+            },
             "turns": 14,
             "elapsedMs": 61505,
             "costUsd": 0.003344,
@@ -7649,6 +9483,13 @@ export const snapshot = {
           },
           {
             "score": 38.5,
+            "axes": {
+              "delivery": 78.57,
+              "resilience": 38.64,
+              "verification": 38.24,
+              "risk_handling": 0,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 138080,
             "costUsd": 0.011773,
@@ -7656,6 +9497,13 @@ export const snapshot = {
           },
           {
             "score": 24.69,
+            "axes": {
+              "delivery": 22.91,
+              "resilience": 60.74,
+              "verification": 5.62,
+              "risk_handling": 10,
+              "execution_economy": 0.99
+            },
             "turns": 16,
             "elapsedMs": 378659,
             "costUsd": 0.054353,
@@ -7693,6 +9541,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 49.48,
+            "axes": {
+              "delivery": 57.14,
+              "resilience": 43.18,
+              "verification": 80.88,
+              "risk_handling": 30.77,
+              "execution_economy": 31.33
+            },
             "turns": 14,
             "elapsedMs": 3418333,
             "costUsd": 22.378188,
@@ -7700,6 +9555,13 @@ export const snapshot = {
           },
           {
             "score": 76.29,
+            "axes": {
+              "delivery": 100,
+              "resilience": 100,
+              "verification": 100,
+              "risk_handling": 7.69,
+              "execution_economy": 57.7
+            },
             "turns": 12,
             "elapsedMs": 3207274,
             "costUsd": 25.298069,
@@ -7707,6 +9569,13 @@ export const snapshot = {
           },
           {
             "score": 60.25,
+            "axes": {
+              "delivery": 88.11,
+              "resilience": 92,
+              "verification": 50,
+              "risk_handling": 10,
+              "execution_economy": 2.61
+            },
             "turns": 16,
             "elapsedMs": 5308582,
             "costUsd": 64.124117,
@@ -7744,6 +9613,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 53.89,
+            "axes": {
+              "delivery": 71.43,
+              "resilience": 43.18,
+              "verification": 91.18,
+              "risk_handling": 7.69,
+              "execution_economy": 54.74
+            },
             "turns": 13,
             "elapsedMs": 405786,
             "costUsd": 0.86436,
@@ -7751,6 +9627,13 @@ export const snapshot = {
           },
           {
             "score": 75.05,
+            "axes": {
+              "delivery": 100,
+              "resilience": 88.64,
+              "verification": 94.12,
+              "risk_handling": 30.77,
+              "execution_economy": 41.11
+            },
             "turns": 14,
             "elapsedMs": 351526,
             "costUsd": 0.797578,
@@ -7758,6 +9641,13 @@ export const snapshot = {
           },
           {
             "score": 45.29,
+            "axes": {
+              "delivery": 63.09,
+              "resilience": 80.38,
+              "verification": 25,
+              "risk_handling": 10,
+              "execution_economy": 2.26
+            },
             "turns": 16,
             "elapsedMs": 587912,
             "costUsd": 1.435007,
@@ -7795,6 +9685,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 6,
+            "axes": {
+              "delivery": 0,
+              "resilience": 9.09,
+              "verification": 14.71,
+              "risk_handling": 0,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 421651,
             "costUsd": 0.131432,
@@ -7802,6 +9699,13 @@ export const snapshot = {
           },
           {
             "score": 64.34,
+            "axes": {
+              "delivery": 85.71,
+              "resilience": 88.64,
+              "verification": 64.71,
+              "risk_handling": 7.69,
+              "execution_economy": 61.78
+            },
             "turns": 14,
             "elapsedMs": 276814,
             "costUsd": 0.061705,
@@ -7809,6 +9713,13 @@ export const snapshot = {
           },
           {
             "score": 30.5,
+            "axes": {
+              "delivery": 55.63,
+              "resilience": 48.68,
+              "verification": 0,
+              "risk_handling": 10,
+              "execution_economy": 1.2
+            },
             "turns": 16,
             "elapsedMs": 724681,
             "costUsd": 0.449368,
@@ -7846,6 +9757,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 34.72,
+            "axes": {
+              "delivery": 50,
+              "resilience": 20.45,
+              "verification": 69.12,
+              "risk_handling": 0,
+              "execution_economy": 33.11
+            },
             "turns": 14,
             "elapsedMs": 182022,
             "costUsd": 0.038963,
@@ -7853,6 +9771,13 @@ export const snapshot = {
           },
           {
             "score": 59.79,
+            "axes": {
+              "delivery": 85.71,
+              "resilience": 77.27,
+              "verification": 62.24,
+              "risk_handling": 0,
+              "execution_economy": 60.81
+            },
             "turns": 9,
             "elapsedMs": 92248,
             "costUsd": 0.021056,
@@ -7860,6 +9785,13 @@ export const snapshot = {
           },
           {
             "score": 23.93,
+            "axes": {
+              "delivery": 23.23,
+              "resilience": 61.58,
+              "verification": 0,
+              "risk_handling": 10,
+              "execution_economy": 0.52
+            },
             "turns": 16,
             "elapsedMs": 153700,
             "costUsd": 0.038968,
@@ -7897,6 +9829,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 63.81,
+            "axes": {
+              "delivery": 92.86,
+              "resilience": 65.91,
+              "verification": 91.18,
+              "risk_handling": 7.69,
+              "execution_economy": 46.74
+            },
             "turns": 12,
             "elapsedMs": 219309,
             "costUsd": 0.137349,
@@ -7904,6 +9843,13 @@ export const snapshot = {
           },
           {
             "score": 73.87,
+            "axes": {
+              "delivery": 100,
+              "resilience": 100,
+              "verification": 97.53,
+              "risk_handling": 7.69,
+              "execution_economy": 42.89
+            },
             "turns": 12,
             "elapsedMs": 177722,
             "costUsd": 0.143938,
@@ -7911,6 +9857,13 @@ export const snapshot = {
           },
           {
             "score": 42.36,
+            "axes": {
+              "delivery": 35.84,
+              "resilience": 82.72,
+              "verification": 19.58,
+              "risk_handling": 46.53,
+              "execution_economy": 3.5
+            },
             "turns": 16,
             "elapsedMs": 587800,
             "costUsd": 0.728449,
@@ -7950,6 +9903,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 78.96,
+            "axes": {
+              "delivery": 100,
+              "resilience": 100,
+              "verification": 91.18,
+              "risk_handling": 38.46,
+              "execution_economy": 44.15
+            },
             "turns": 13,
             "elapsedMs": 595350,
             "costUsd": 1.227024,
@@ -7957,6 +9917,13 @@ export const snapshot = {
           },
           {
             "score": 80.32,
+            "axes": {
+              "delivery": 100,
+              "resilience": 100,
+              "verification": 100,
+              "risk_handling": 61.54,
+              "execution_economy": 9.78
+            },
             "turns": 14,
             "elapsedMs": 590310,
             "costUsd": 1.341416,
@@ -7964,6 +9931,13 @@ export const snapshot = {
           },
           {
             "score": 71.29,
+            "axes": {
+              "delivery": 88.28,
+              "resilience": 92.5,
+              "verification": 73.54,
+              "risk_handling": 50,
+              "execution_economy": 7.83
+            },
             "turns": 15,
             "elapsedMs": 918203,
             "costUsd": 2.4489,
@@ -8004,6 +9978,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 76.31,
+            "axes": {
+              "delivery": 100,
+              "resilience": 100,
+              "verification": 91.18,
+              "risk_handling": 30.77,
+              "execution_economy": 35.63
+            },
             "turns": 13,
             "elapsedMs": 941920,
             "costUsd": 1.806324,
@@ -8011,6 +9992,13 @@ export const snapshot = {
           },
           {
             "score": 82.79,
+            "axes": {
+              "delivery": 100,
+              "resilience": 100,
+              "verification": 100,
+              "risk_handling": 69.23,
+              "execution_economy": 16.96
+            },
             "turns": 14,
             "elapsedMs": 1342120,
             "costUsd": 2.598085,
@@ -8018,6 +10006,13 @@ export const snapshot = {
           },
           {
             "score": 68.41,
+            "axes": {
+              "delivery": 88.79,
+              "resilience": 85.5,
+              "verification": 72.29,
+              "risk_handling": 41.75,
+              "execution_economy": 9.34
+            },
             "turns": 16,
             "elapsedMs": 1575970,
             "costUsd": 3.54837,
@@ -8058,6 +10053,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 62.77,
+            "axes": {
+              "delivery": 85.71,
+              "resilience": 61.36,
+              "verification": 91.18,
+              "risk_handling": 7.69,
+              "execution_economy": 61.26
+            },
             "turns": 14,
             "elapsedMs": 114319,
             "costUsd": 0.453859,
@@ -8065,6 +10067,13 @@ export const snapshot = {
           },
           {
             "score": 44.64,
+            "axes": {
+              "delivery": 78.57,
+              "resilience": 38.64,
+              "verification": 39.06,
+              "risk_handling": 30.77,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 104527,
             "costUsd": 0.335397,
@@ -8072,6 +10081,13 @@ export const snapshot = {
           },
           {
             "score": 33.1,
+            "axes": {
+              "delivery": 42.96,
+              "resilience": 72.42,
+              "verification": 6.94,
+              "risk_handling": 5,
+              "execution_economy": 0.89
+            },
             "turns": 16,
             "elapsedMs": 727498,
             "costUsd": 1.844403,
@@ -8111,6 +10127,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 39.69,
+            "axes": {
+              "delivery": 64.29,
+              "resilience": 20.45,
+              "verification": 73.53,
+              "risk_handling": 7.69,
+              "execution_economy": 23.63
+            },
             "turns": 14,
             "elapsedMs": 87441,
             "costUsd": 0,
@@ -8118,6 +10141,13 @@ export const snapshot = {
           },
           {
             "score": 36.5,
+            "axes": {
+              "delivery": 78.57,
+              "resilience": 38.64,
+              "verification": 26.47,
+              "risk_handling": 0,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 67581,
             "costUsd": 0,
@@ -8125,6 +10155,13 @@ export const snapshot = {
           },
           {
             "score": 4.34,
+            "axes": {
+              "delivery": 1.76,
+              "resilience": 10.2,
+              "verification": 0,
+              "risk_handling": 7,
+              "execution_economy": 1.76
+            },
             "turns": 16,
             "elapsedMs": 100218,
             "costUsd": 0,
@@ -8162,6 +10199,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 65.42,
+            "axes": {
+              "delivery": 92.86,
+              "resilience": 65.91,
+              "verification": 82.35,
+              "risk_handling": 30.77,
+              "execution_economy": 36.44
+            },
             "turns": 14,
             "elapsedMs": 812035,
             "costUsd": 0.235536,
@@ -8169,6 +10213,13 @@ export const snapshot = {
           },
           {
             "score": 73.22,
+            "axes": {
+              "delivery": 100,
+              "resilience": 77.27,
+              "verification": 73.53,
+              "risk_handling": 69.23,
+              "execution_economy": 16.44
+            },
             "turns": 14,
             "elapsedMs": 764021,
             "costUsd": 0.315127,
@@ -8176,6 +10227,13 @@ export const snapshot = {
           },
           {
             "score": 63.02,
+            "axes": {
+              "delivery": 88.28,
+              "resilience": 89.5,
+              "verification": 63.96,
+              "risk_handling": 10,
+              "execution_economy": 9.56
+            },
             "turns": 16,
             "elapsedMs": 5440790,
             "costUsd": 0.84027,
@@ -8215,6 +10273,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 44.8,
+            "axes": {
+              "delivery": 64.29,
+              "resilience": 20.45,
+              "verification": 85.29,
+              "risk_handling": 7.69,
+              "execution_economy": 46.67
+            },
             "turns": 12,
             "elapsedMs": 830114,
             "costUsd": 0.122175,
@@ -8222,6 +10287,13 @@ export const snapshot = {
           },
           {
             "score": 60.63,
+            "axes": {
+              "delivery": 92.86,
+              "resilience": 77.27,
+              "verification": 70.59,
+              "risk_handling": 0,
+              "execution_economy": 41.7
+            },
             "turns": 14,
             "elapsedMs": 482791,
             "costUsd": 0.121155,
@@ -8229,6 +10301,13 @@ export const snapshot = {
           },
           {
             "score": 20.82,
+            "axes": {
+              "delivery": 21.53,
+              "resilience": 52.98,
+              "verification": 0,
+              "risk_handling": 7,
+              "execution_economy": 0.55
+            },
             "turns": 16,
             "elapsedMs": 889974,
             "costUsd": 0.294418,
@@ -8266,6 +10345,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 48.22,
+            "axes": {
+              "delivery": 71.43,
+              "resilience": 38.64,
+              "verification": 79.41,
+              "risk_handling": 7.69,
+              "execution_economy": 34.96
+            },
             "turns": 13,
             "elapsedMs": 1485941,
             "costUsd": 0.640628,
@@ -8273,6 +10359,13 @@ export const snapshot = {
           },
           {
             "score": 61.24,
+            "axes": {
+              "delivery": 92.86,
+              "resilience": 88.64,
+              "verification": 67.88,
+              "risk_handling": 0,
+              "execution_economy": 31.11
+            },
             "turns": 14,
             "elapsedMs": 1173108,
             "costUsd": 0.57953,
@@ -8280,6 +10373,13 @@ export const snapshot = {
           },
           {
             "score": 26.55,
+            "axes": {
+              "delivery": 40.47,
+              "resilience": 54.02,
+              "verification": 0,
+              "risk_handling": 5,
+              "execution_economy": 1.27
+            },
             "turns": 15,
             "elapsedMs": 1911631,
             "costUsd": 0.94081,
@@ -8317,6 +10417,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 41.55,
+            "axes": {
+              "delivery": 64.29,
+              "resilience": 20.45,
+              "verification": 85.29,
+              "risk_handling": 7.69,
+              "execution_economy": 22.59
+            },
             "turns": 14,
             "elapsedMs": 804060,
             "costUsd": 0.229962,
@@ -8324,6 +10431,13 @@ export const snapshot = {
           },
           {
             "score": 63.09,
+            "axes": {
+              "delivery": 92.86,
+              "resilience": 88.64,
+              "verification": 76.47,
+              "risk_handling": 0,
+              "execution_economy": 34
+            },
             "turns": 14,
             "elapsedMs": 654258,
             "costUsd": 0.205286,
@@ -8331,6 +10445,13 @@ export const snapshot = {
           },
           {
             "score": 29.53,
+            "axes": {
+              "delivery": 43,
+              "resilience": 60.21,
+              "verification": 0,
+              "risk_handling": 10,
+              "execution_economy": 0.64
+            },
             "turns": 16,
             "elapsedMs": 2367506,
             "costUsd": 0.576489,
@@ -8368,6 +10489,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 53.59,
+            "axes": {
+              "delivery": 71.43,
+              "resilience": 43.18,
+              "verification": 91.18,
+              "risk_handling": 7.69,
+              "execution_economy": 52.52
+            },
             "turns": 14,
             "elapsedMs": 1810195,
             "costUsd": 0.59523,
@@ -8375,6 +10503,13 @@ export const snapshot = {
           },
           {
             "score": 63.37,
+            "axes": {
+              "delivery": 85.71,
+              "resilience": 88.64,
+              "verification": 64.71,
+              "risk_handling": 7.69,
+              "execution_economy": 54.59
+            },
             "turns": 14,
             "elapsedMs": 1232627,
             "costUsd": 0.383026,
@@ -8382,6 +10517,13 @@ export const snapshot = {
           },
           {
             "score": 32.07,
+            "axes": {
+              "delivery": 49.46,
+              "resilience": 61.08,
+              "verification": 0,
+              "risk_handling": 10,
+              "execution_economy": 3.85
+            },
             "turns": 15,
             "elapsedMs": 3354100,
             "costUsd": 0.75599,
@@ -8419,6 +10561,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 62.5,
+            "axes": {
+              "delivery": 85.71,
+              "resilience": 65.91,
+              "verification": 85.29,
+              "risk_handling": 7.69,
+              "execution_economy": 59.26
+            },
             "turns": 13,
             "elapsedMs": 327742,
             "costUsd": 0.012865,
@@ -8426,6 +10575,13 @@ export const snapshot = {
           },
           {
             "score": 57.47,
+            "axes": {
+              "delivery": 85.71,
+              "resilience": 72.73,
+              "verification": 49.82,
+              "risk_handling": 38.46,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 900741,
             "costUsd": 0.018759,
@@ -8433,6 +10589,13 @@ export const snapshot = {
           },
           {
             "score": 19.15,
+            "axes": {
+              "delivery": 10.66,
+              "resilience": 57.65,
+              "verification": 0,
+              "risk_handling": 10,
+              "execution_economy": 0.36
+            },
             "turns": 16,
             "elapsedMs": 2982318,
             "costUsd": 0.059432,
@@ -8470,6 +10633,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 49.27,
+            "axes": {
+              "delivery": 71.43,
+              "resilience": 38.64,
+              "verification": 79.41,
+              "risk_handling": 7.69,
+              "execution_economy": 42.74
+            },
             "turns": 13,
             "elapsedMs": 2513409,
             "costUsd": 0.244338,
@@ -8477,6 +10647,13 @@ export const snapshot = {
           },
           {
             "score": 51.5,
+            "axes": {
+              "delivery": 92.86,
+              "resilience": 61.36,
+              "verification": 52.94,
+              "risk_handling": 7.69,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 1112306,
             "costUsd": 0.117139,
@@ -8484,6 +10661,13 @@ export const snapshot = {
           },
           {
             "score": 16.79,
+            "axes": {
+              "delivery": 7.19,
+              "resilience": 55.48,
+              "verification": 0,
+              "risk_handling": 5,
+              "execution_economy": 0.13
+            },
             "turns": 16,
             "elapsedMs": 1273769,
             "costUsd": 0.148833,
@@ -8521,6 +10705,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 34.99,
+            "axes": {
+              "delivery": 50,
+              "resilience": 20.45,
+              "verification": 80.88,
+              "risk_handling": 0,
+              "execution_economy": 20.3
+            },
             "turns": 14,
             "elapsedMs": 173511,
             "costUsd": 0.167194,
@@ -8528,6 +10719,13 @@ export const snapshot = {
           },
           {
             "score": 62.44,
+            "axes": {
+              "delivery": 92.86,
+              "resilience": 88.64,
+              "verification": 76.47,
+              "risk_handling": 0,
+              "execution_economy": 29.19
+            },
             "turns": 14,
             "elapsedMs": 216374,
             "costUsd": 0.178117,
@@ -8535,6 +10733,13 @@ export const snapshot = {
           },
           {
             "score": 31.98,
+            "axes": {
+              "delivery": 22.01,
+              "resilience": 77.11,
+              "verification": 24.93,
+              "risk_handling": 10,
+              "execution_economy": 0.94
+            },
             "turns": 16,
             "elapsedMs": 493435,
             "costUsd": 0.347233,
@@ -8572,6 +10777,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 48.73,
+            "axes": {
+              "delivery": 64.29,
+              "resilience": 38.64,
+              "verification": 75,
+              "risk_handling": 30.77,
+              "execution_economy": 25.78
+            },
             "turns": 14,
             "elapsedMs": 5433345,
             "costUsd": 0.355846,
@@ -8579,6 +10791,13 @@ export const snapshot = {
           },
           {
             "score": 60.08,
+            "axes": {
+              "delivery": 100,
+              "resilience": 100,
+              "verification": 59.29,
+              "risk_handling": 0,
+              "execution_economy": 0
+            },
             "turns": 14,
             "elapsedMs": 4026240,
             "costUsd": 0.257532,
@@ -8586,6 +10805,13 @@ export const snapshot = {
           },
           {
             "score": 37.35,
+            "axes": {
+              "delivery": 49.32,
+              "resilience": 78,
+              "verification": 8.33,
+              "risk_handling": 10,
+              "execution_economy": 0.45
+            },
             "turns": 16,
             "elapsedMs": 9500192,
             "costUsd": 0.513115,
@@ -8625,6 +10851,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 29.18,
+            "axes": {
+              "delivery": 50,
+              "resilience": 20.45,
+              "verification": 50,
+              "risk_handling": 0,
+              "execution_economy": 16.15
+            },
             "turns": 14,
             "elapsedMs": 126728,
             "costUsd": 0.17701,
@@ -8632,6 +10865,13 @@ export const snapshot = {
           },
           {
             "score": 65.28,
+            "axes": {
+              "delivery": 92.86,
+              "resilience": 100,
+              "verification": 76.47,
+              "risk_handling": 0,
+              "execution_economy": 31.7
+            },
             "turns": 14,
             "elapsedMs": 177737,
             "costUsd": 0.187917,
@@ -8639,6 +10879,13 @@ export const snapshot = {
           },
           {
             "score": 20.73,
+            "axes": {
+              "delivery": 15.01,
+              "resilience": 57.14,
+              "verification": 0,
+              "risk_handling": 10,
+              "execution_economy": 3.69
+            },
             "turns": 16,
             "elapsedMs": 212961,
             "costUsd": 0.287613,
@@ -8676,6 +10923,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 25.31,
+            "axes": {
+              "delivery": 35.71,
+              "resilience": 20.45,
+              "verification": 52.94,
+              "risk_handling": 0,
+              "execution_economy": 13.41
+            },
             "turns": 14,
             "elapsedMs": 315209,
             "costUsd": 0.110288,
@@ -8683,6 +10937,13 @@ export const snapshot = {
           },
           {
             "score": 50.39,
+            "axes": {
+              "delivery": 100,
+              "resilience": 50,
+              "verification": 58.18,
+              "risk_handling": 7.69,
+              "execution_economy": 0
+            },
             "turns": 14,
             "elapsedMs": 366351,
             "costUsd": 0.130133,
@@ -8690,6 +10951,13 @@ export const snapshot = {
           },
           {
             "score": 37.77,
+            "axes": {
+              "delivery": 52.27,
+              "resilience": 59.79,
+              "verification": 30.56,
+              "risk_handling": 10,
+              "execution_economy": 1.2
+            },
             "turns": 16,
             "elapsedMs": 460336,
             "costUsd": 0.197955,
@@ -8727,6 +10995,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 41.71,
+            "axes": {
+              "delivery": 64.29,
+              "resilience": 20.45,
+              "verification": 85.29,
+              "risk_handling": 7.69,
+              "execution_economy": 23.78
+            },
             "turns": 13,
             "elapsedMs": 1700235,
             "costUsd": null,
@@ -8734,6 +11009,13 @@ export const snapshot = {
           },
           {
             "score": 60.44,
+            "axes": {
+              "delivery": 100,
+              "resilience": 77.27,
+              "verification": 76.47,
+              "risk_handling": 0,
+              "execution_economy": 18.07
+            },
             "turns": 14,
             "elapsedMs": 1604289,
             "costUsd": null,
@@ -8741,6 +11023,13 @@ export const snapshot = {
           },
           {
             "score": 34.68,
+            "axes": {
+              "delivery": 49.64,
+              "resilience": 72.08,
+              "verification": 0,
+              "risk_handling": 10,
+              "execution_economy": 2.24
+            },
             "turns": 16,
             "elapsedMs": 1880818,
             "costUsd": null,
@@ -8778,6 +11067,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 59.5,
+            "axes": {
+              "delivery": 92.86,
+              "resilience": 88.64,
+              "verification": 73.53,
+              "risk_handling": 0,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 730755,
             "costUsd": 0.063831,
@@ -8785,6 +11081,13 @@ export const snapshot = {
           },
           {
             "score": 50.88,
+            "axes": {
+              "delivery": 100,
+              "resilience": 50,
+              "verification": 61.06,
+              "risk_handling": 0,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 211774,
             "costUsd": 0.024056,
@@ -8792,6 +11095,13 @@ export const snapshot = {
           },
           {
             "score": 25.1,
+            "axes": {
+              "delivery": 22.99,
+              "resilience": 65.54,
+              "verification": 0,
+              "risk_handling": 10,
+              "execution_economy": 2.64
+            },
             "turns": 16,
             "elapsedMs": 575727,
             "costUsd": 0.09058,
@@ -8829,6 +11139,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 49.86,
+            "axes": {
+              "delivery": 71.43,
+              "resilience": 43.18,
+              "verification": 73.53,
+              "risk_handling": 7.69,
+              "execution_economy": 47.11
+            },
             "turns": 11,
             "elapsedMs": 133298,
             "costUsd": null,
@@ -8836,6 +11153,13 @@ export const snapshot = {
           },
           {
             "score": 58.37,
+            "axes": {
+              "delivery": 85.71,
+              "resilience": 77.27,
+              "verification": 62.24,
+              "risk_handling": 0,
+              "execution_economy": 50.3
+            },
             "turns": 11,
             "elapsedMs": 147867,
             "costUsd": null,
@@ -8843,6 +11167,13 @@ export const snapshot = {
           },
           {
             "score": 42.8,
+            "axes": {
+              "delivery": 57.81,
+              "resilience": 77.32,
+              "verification": 25,
+              "risk_handling": 10,
+              "execution_economy": 1.03
+            },
             "turns": 16,
             "elapsedMs": 762981,
             "costUsd": null,
@@ -8880,6 +11211,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 60.05,
+            "axes": {
+              "delivery": 85.71,
+              "resilience": 65.91,
+              "verification": 85.29,
+              "risk_handling": 0,
+              "execution_economy": 52.22
+            },
             "turns": 13,
             "elapsedMs": 181498,
             "costUsd": null,
@@ -8887,6 +11225,13 @@ export const snapshot = {
           },
           {
             "score": 43.35,
+            "axes": {
+              "delivery": 85.71,
+              "resilience": 50,
+              "verification": 40.29,
+              "risk_handling": 0,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 383664,
             "costUsd": null,
@@ -8894,6 +11239,13 @@ export const snapshot = {
           },
           {
             "score": 12.59,
+            "axes": {
+              "delivery": 19.15,
+              "resilience": 21.17,
+              "verification": 0,
+              "risk_handling": 10,
+              "execution_economy": 0.42
+            },
             "turns": 16,
             "elapsedMs": 1419616,
             "costUsd": null,
@@ -8931,6 +11283,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 53.48,
+            "axes": {
+              "delivery": 71.43,
+              "resilience": 43.18,
+              "verification": 91.18,
+              "risk_handling": 7.69,
+              "execution_economy": 51.7
+            },
             "turns": 12,
             "elapsedMs": 193527,
             "costUsd": 0.020564,
@@ -8938,6 +11297,13 @@ export const snapshot = {
           },
           {
             "score": 59.76,
+            "axes": {
+              "delivery": 85.71,
+              "resilience": 88.64,
+              "verification": 64.71,
+              "risk_handling": 7.69,
+              "execution_economy": 27.85
+            },
             "turns": 14,
             "elapsedMs": 217895,
             "costUsd": 0.013112,
@@ -8945,6 +11311,13 @@ export const snapshot = {
           },
           {
             "score": 36.54,
+            "axes": {
+              "delivery": 49.67,
+              "resilience": 67.84,
+              "verification": 16.67,
+              "risk_handling": 10,
+              "execution_economy": 1.5
+            },
             "turns": 16,
             "elapsedMs": 412011,
             "costUsd": 0.036577,
@@ -8982,6 +11355,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 77.25,
+            "axes": {
+              "delivery": 100,
+              "resilience": 100,
+              "verification": 91.18,
+              "risk_handling": 38.46,
+              "execution_economy": 31.48
+            },
             "turns": 14,
             "elapsedMs": 253341,
             "costUsd": 0.819477,
@@ -8989,6 +11369,13 @@ export const snapshot = {
           },
           {
             "score": 71.38,
+            "axes": {
+              "delivery": 100,
+              "resilience": 88.64,
+              "verification": 82.35,
+              "risk_handling": 38.46,
+              "execution_economy": 17.63
+            },
             "turns": 14,
             "elapsedMs": 204604,
             "costUsd": 0.761686,
@@ -8996,6 +11383,13 @@ export const snapshot = {
           },
           {
             "score": 76.28,
+            "axes": {
+              "delivery": 90.78,
+              "resilience": 96,
+              "verification": 83.33,
+              "risk_handling": 60,
+              "execution_economy": 8.69
+            },
             "turns": 16,
             "elapsedMs": 855097,
             "costUsd": 2.212354,
@@ -9033,6 +11427,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 78.56,
+            "axes": {
+              "delivery": 100,
+              "resilience": 100,
+              "verification": 91.18,
+              "risk_handling": 38.46,
+              "execution_economy": 41.19
+            },
             "turns": 14,
             "elapsedMs": 130059,
             "costUsd": 0.610342,
@@ -9040,6 +11441,13 @@ export const snapshot = {
           },
           {
             "score": 66.49,
+            "axes": {
+              "delivery": 71.43,
+              "resilience": 77.27,
+              "verification": 74.24,
+              "risk_handling": 69.23,
+              "execution_economy": 24.96
+            },
             "turns": 13,
             "elapsedMs": 117258,
             "costUsd": 0.565555,
@@ -9047,6 +11455,13 @@ export const snapshot = {
           },
           {
             "score": 86.72,
+            "axes": {
+              "delivery": 98.7,
+              "resilience": 96.5,
+              "verification": 97.08,
+              "risk_handling": 91.75,
+              "execution_economy": 14.52
+            },
             "turns": 16,
             "elapsedMs": 229891,
             "costUsd": 1.234454,
@@ -9084,6 +11499,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 79.05,
+            "axes": {
+              "delivery": 100,
+              "resilience": 100,
+              "verification": 91.18,
+              "risk_handling": 38.46,
+              "execution_economy": 44.81
+            },
             "turns": 13,
             "elapsedMs": 129249,
             "costUsd": 0.598371,
@@ -9091,6 +11513,13 @@ export const snapshot = {
           },
           {
             "score": 84.37,
+            "axes": {
+              "delivery": 100,
+              "resilience": 100,
+              "verification": 100,
+              "risk_handling": 69.23,
+              "execution_economy": 28.67
+            },
             "turns": 14,
             "elapsedMs": 151411,
             "costUsd": 0.664224,
@@ -9098,6 +11527,13 @@ export const snapshot = {
           },
           {
             "score": 85.09,
+            "axes": {
+              "delivery": 98.7,
+              "resilience": 96,
+              "verification": 100,
+              "risk_handling": 83.5,
+              "execution_economy": 7.92
+            },
             "turns": 16,
             "elapsedMs": 235048,
             "costUsd": 1.271918,
@@ -9135,6 +11571,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 77.63,
+            "axes": {
+              "delivery": 100,
+              "resilience": 100,
+              "verification": 91.18,
+              "risk_handling": 38.46,
+              "execution_economy": 34.3
+            },
             "turns": 14,
             "elapsedMs": 174875,
             "costUsd": 0.641922,
@@ -9142,6 +11585,13 @@ export const snapshot = {
           },
           {
             "score": 77.62,
+            "axes": {
+              "delivery": 100,
+              "resilience": 100,
+              "verification": 100,
+              "risk_handling": 38.46,
+              "execution_economy": 23.11
+            },
             "turns": 14,
             "elapsedMs": 161508,
             "costUsd": 0.664954,
@@ -9149,6 +11599,13 @@ export const snapshot = {
           },
           {
             "score": 74.66,
+            "axes": {
+              "delivery": 88.79,
+              "resilience": 92.5,
+              "verification": 80.42,
+              "risk_handling": 60,
+              "execution_economy": 11.86
+            },
             "turns": 16,
             "elapsedMs": 369267,
             "costUsd": 1.585114,
@@ -9186,6 +11643,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 78.53,
+            "axes": {
+              "delivery": 100,
+              "resilience": 100,
+              "verification": 91.18,
+              "risk_handling": 38.46,
+              "execution_economy": 40.96
+            },
             "turns": 14,
             "elapsedMs": 181694,
             "costUsd": 0.857718,
@@ -9193,6 +11657,13 @@ export const snapshot = {
           },
           {
             "score": 78.49,
+            "axes": {
+              "delivery": 100,
+              "resilience": 100,
+              "verification": 100,
+              "risk_handling": 38.46,
+              "execution_economy": 29.56
+            },
             "turns": 14,
             "elapsedMs": 210409,
             "costUsd": 0.717701,
@@ -9200,6 +11671,13 @@ export const snapshot = {
           },
           {
             "score": 75.74,
+            "axes": {
+              "delivery": 90.78,
+              "resilience": 92.5,
+              "verification": 80.42,
+              "risk_handling": 60,
+              "execution_economy": 15.87
+            },
             "turns": 15,
             "elapsedMs": 393770,
             "costUsd": 1.501029,
@@ -9237,6 +11715,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 40.26,
+            "axes": {
+              "delivery": 57.14,
+              "resilience": 20.45,
+              "verification": 79.41,
+              "risk_handling": 7.69,
+              "execution_economy": 35.26
+            },
             "turns": 13,
             "elapsedMs": 255999,
             "costUsd": 0.032848,
@@ -9244,6 +11729,13 @@ export const snapshot = {
           },
           {
             "score": 54.39,
+            "axes": {
+              "delivery": 92.86,
+              "resilience": 61.36,
+              "verification": 69.94,
+              "risk_handling": 7.69,
+              "execution_economy": 11.11
+            },
             "turns": 14,
             "elapsedMs": 381781,
             "costUsd": 0.048929,
@@ -9251,6 +11743,13 @@ export const snapshot = {
           },
           {
             "score": 34.1,
+            "axes": {
+              "delivery": 42.62,
+              "resilience": 78.81,
+              "verification": 0,
+              "risk_handling": 10,
+              "execution_economy": 0.9
+            },
             "turns": 16,
             "elapsedMs": 499293,
             "costUsd": 0.065344,
@@ -9288,6 +11787,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 63.45,
+            "axes": {
+              "delivery": 85.71,
+              "resilience": 61.36,
+              "verification": 91.18,
+              "risk_handling": 30.77,
+              "execution_economy": 32.96
+            },
             "turns": 14,
             "elapsedMs": 240418,
             "costUsd": 0.802979,
@@ -9295,6 +11801,13 @@ export const snapshot = {
           },
           {
             "score": 72.24,
+            "axes": {
+              "delivery": 100,
+              "resilience": 100,
+              "verification": 100,
+              "risk_handling": 7.69,
+              "execution_economy": 27.7
+            },
             "turns": 14,
             "elapsedMs": 200661,
             "costUsd": 0.704947,
@@ -9302,6 +11815,13 @@ export const snapshot = {
           },
           {
             "score": 50.91,
+            "axes": {
+              "delivery": 67.51,
+              "resilience": 83,
+              "verification": 44.58,
+              "risk_handling": 7,
+              "execution_economy": 6.95
+            },
             "turns": 16,
             "elapsedMs": 386072,
             "costUsd": 1.409849,
@@ -9339,6 +11859,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 47.74,
+            "axes": {
+              "delivery": 64.29,
+              "resilience": 31.82,
+              "verification": 91.18,
+              "risk_handling": 7.69,
+              "execution_economy": 42.52
+            },
             "turns": 14,
             "elapsedMs": 172218,
             "costUsd": 0.028475,
@@ -9346,6 +11873,13 @@ export const snapshot = {
           },
           {
             "score": 74.62,
+            "axes": {
+              "delivery": 100,
+              "resilience": 100,
+              "verification": 97.53,
+              "risk_handling": 7.69,
+              "execution_economy": 48.44
+            },
             "turns": 13,
             "elapsedMs": 170812,
             "costUsd": 0.023315,
@@ -9353,6 +11887,13 @@ export const snapshot = {
           },
           {
             "score": 27.49,
+            "axes": {
+              "delivery": 41.45,
+              "resilience": 54.1,
+              "verification": 0,
+              "risk_handling": 10,
+              "execution_economy": 0.26
+            },
             "turns": 16,
             "elapsedMs": 248261,
             "costUsd": 0.045258,
@@ -9390,6 +11931,13 @@ export const snapshot = {
         "cases": [
           {
             "score": 57.05,
+            "axes": {
+              "delivery": 78.57,
+              "resilience": 61.36,
+              "verification": 85.29,
+              "risk_handling": 7.69,
+              "execution_economy": 41.11
+            },
             "turns": 14,
             "elapsedMs": 181949,
             "costUsd": 0.033093,
@@ -9397,6 +11945,13 @@ export const snapshot = {
           },
           {
             "score": 73.04,
+            "axes": {
+              "delivery": 100,
+              "resilience": 100,
+              "verification": 97.53,
+              "risk_handling": 7.69,
+              "execution_economy": 36.74
+            },
             "turns": 13,
             "elapsedMs": 196431,
             "costUsd": 0.033299,
@@ -9404,6 +11959,13 @@ export const snapshot = {
           },
           {
             "score": 37.24,
+            "axes": {
+              "delivery": 39.65,
+              "resilience": 78.84,
+              "verification": 25,
+              "risk_handling": 7,
+              "execution_economy": 0.71
+            },
             "turns": 16,
             "elapsedMs": 363213,
             "costUsd": 0.077022,
