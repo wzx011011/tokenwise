@@ -1,6 +1,6 @@
-import { icon } from './visuals.js?v=28471d298834';
-import { snapshot } from './modeldial-data.js?v=28471d298834';
-import { escape } from './official-view.js?v=28471d298834';
+import { icon } from './visuals.js?v=e22aad21b929';
+import { snapshot } from './modeldial-data.js?v=e22aad21b929';
+import { escape } from './official-view.js?v=e22aad21b929';
 
 function makeBoard(data, title, preferred, scores) {
   const models = new Map(data.rows.map(row => [row.model, row.name]));

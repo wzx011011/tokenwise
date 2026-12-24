@@ -97,7 +97,7 @@ export const catalog = [
         "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan"
       ]
     ],
-    "priceVerifiedOn": "2026-12-20"
+    "priceVerifiedOn": "2026-12-24"
   },
   {
     "verifiedOn": "2026-12-19",
@@ -151,7 +151,7 @@ export const catalog = [
         "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan"
       ]
     ],
-    "priceVerifiedOn": "2026-12-20"
+    "priceVerifiedOn": "2026-12-24"
   },
   {
     "verifiedOn": "2026-12-19",
@@ -205,7 +205,7 @@ export const catalog = [
         "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan"
       ]
     ],
-    "priceVerifiedOn": "2026-12-20"
+    "priceVerifiedOn": "2026-12-24"
   },
   {
     "verifiedOn": "2026-12-19",
@@ -259,7 +259,7 @@ export const catalog = [
         "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan"
       ]
     ],
-    "priceVerifiedOn": "2026-12-20"
+    "priceVerifiedOn": "2026-12-24"
   },
   {
     "verifiedOn": "2026-12-19",
@@ -311,7 +311,7 @@ export const catalog = [
         "https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans"
       ]
     ],
-    "priceVerifiedOn": "2026-12-20"
+    "priceVerifiedOn": "2026-12-24"
   },
   {
     "verifiedOn": "2026-12-19",
@@ -364,7 +364,7 @@ export const catalog = [
         "https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans"
       ]
     ],
-    "priceVerifiedOn": "2026-12-20"
+    "priceVerifiedOn": "2026-12-24"
   },
   {
     "verifiedOn": "2026-12-19",
@@ -417,7 +417,7 @@ export const catalog = [
         "https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans"
       ]
     ],
-    "priceVerifiedOn": "2026-12-20"
+    "priceVerifiedOn": "2026-12-24"
   },
   {
     "verifiedOn": "2026-12-19",
@@ -472,8 +472,8 @@ export const catalog = [
         "https://blog.github.com/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/"
       ]
     ],
-    "priceVerifiedOn": "2026-12-20",
-    "quotaAmountVerifiedOn": "2026-12-20"
+    "priceVerifiedOn": "2026-12-24",
+    "quotaAmountVerifiedOn": "2026-12-24"
   },
   {
     "verifiedOn": "2026-12-19",
@@ -535,8 +535,8 @@ export const catalog = [
         "https://blog.github.com/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/"
       ]
     ],
-    "priceVerifiedOn": "2026-12-20",
-    "quotaAmountVerifiedOn": "2026-12-20"
+    "priceVerifiedOn": "2026-12-24",
+    "quotaAmountVerifiedOn": "2026-12-24"
   },
   {
     "verifiedOn": "2026-12-19",
@@ -594,8 +594,8 @@ export const catalog = [
         "https://docs.github.com/en/copilot/reference/ai-models/supported-models"
       ]
     ],
-    "priceVerifiedOn": "2026-12-20",
-    "quotaAmountVerifiedOn": "2026-12-20"
+    "priceVerifiedOn": "2026-12-24",
+    "quotaAmountVerifiedOn": "2026-12-24"
   },
   {
     "verifiedOn": "2026-12-19",
@@ -637,7 +637,7 @@ export const catalog = [
         "https://support.google.com/gemini/answer/16275805?hl=en"
       ]
     ],
-    "priceVerifiedOn": "2026-12-20"
+    "priceVerifiedOn": "2026-12-24"
   },
   {
     "verifiedOn": "2026-12-19",
@@ -682,7 +682,7 @@ export const catalog = [
         "https://support.google.com/gemini/answer/16275805?hl=en"
       ]
     ],
-    "priceVerifiedOn": "2026-12-20"
+    "priceVerifiedOn": "2026-12-24"
   },
   {
     "verifiedOn": "2026-12-19",
@@ -728,7 +728,7 @@ export const catalog = [
         "https://support.google.com/gemini/answer/16275805?hl=en"
       ]
     ],
-    "priceVerifiedOn": "2026-12-20"
+    "priceVerifiedOn": "2026-12-24"
   },
   {
     "verifiedOn": "2026-12-19",
@@ -774,7 +774,7 @@ export const catalog = [
         "https://support.google.com/gemini/answer/16275805?hl=en"
       ]
     ],
-    "priceVerifiedOn": "2026-12-20"
+    "priceVerifiedOn": "2026-12-24"
   },
   {
     "verifiedOn": "2026-12-19",
@@ -817,9 +817,9 @@ export const catalog = [
         "https://www.kimi.com/help/kimi-api/api-troubleshooting"
       ]
     ],
-    "priceVerifiedOn": "2026-12-20",
-    "annualVerifiedOn": "2026-12-20",
-    "quotaAmountVerifiedOn": "2026-12-20"
+    "priceVerifiedOn": "2026-12-24",
+    "annualVerifiedOn": "2026-12-24",
+    "quotaAmountVerifiedOn": "2026-12-24"
   },
   {
     "verifiedOn": "2026-12-19",
@@ -870,9 +870,9 @@ export const catalog = [
         "https://www.kimi.com/help/kimi-api/api-troubleshooting"
       ]
     ],
-    "priceVerifiedOn": "2026-12-20",
-    "annualVerifiedOn": "2026-12-20",
-    "quotaAmountVerifiedOn": "2026-12-20"
+    "priceVerifiedOn": "2026-12-24",
+    "annualVerifiedOn": "2026-12-24",
+    "quotaAmountVerifiedOn": "2026-12-24"
   },
   {
     "verifiedOn": "2026-12-19",
@@ -924,9 +924,9 @@ export const catalog = [
         "https://www.kimi.com/help/kimi-api/api-troubleshooting"
       ]
     ],
-    "priceVerifiedOn": "2026-12-20",
-    "annualVerifiedOn": "2026-12-20",
-    "quotaAmountVerifiedOn": "2026-12-20"
+    "priceVerifiedOn": "2026-12-24",
+    "annualVerifiedOn": "2026-12-24",
+    "quotaAmountVerifiedOn": "2026-12-24"
   },
   {
     "verifiedOn": "2026-12-19",
@@ -978,9 +978,9 @@ export const catalog = [
         "https://www.kimi.com/help/kimi-api/api-troubleshooting"
       ]
     ],
-    "priceVerifiedOn": "2026-12-20",
-    "annualVerifiedOn": "2026-12-20",
-    "quotaAmountVerifiedOn": "2026-12-20"
+    "priceVerifiedOn": "2026-12-24",
+    "annualVerifiedOn": "2026-12-24",
+    "quotaAmountVerifiedOn": "2026-12-24"
   },
   {
     "verifiedOn": "2026-12-19",
@@ -1032,9 +1032,9 @@ export const catalog = [
         "https://www.kimi.com/help/kimi-api/api-troubleshooting"
       ]
     ],
-    "priceVerifiedOn": "2026-12-20",
-    "annualVerifiedOn": "2026-12-20",
-    "quotaAmountVerifiedOn": "2026-12-20"
+    "priceVerifiedOn": "2026-12-24",
+    "annualVerifiedOn": "2026-12-24",
+    "quotaAmountVerifiedOn": "2026-12-24"
   },
   {
     "verifiedOn": "2026-12-19",
@@ -1081,8 +1081,8 @@ export const catalog = [
         "https://help.aliyun.com/zh/model-studio/coding-plan-faq"
       ]
     ],
-    "priceVerifiedOn": "2026-12-20",
-    "quotaAmountVerifiedOn": "2026-12-20"
+    "priceVerifiedOn": "2026-12-24",
+    "quotaAmountVerifiedOn": "2026-12-24"
   },
   {
     "verifiedOn": "2026-12-19",
@@ -1132,8 +1132,8 @@ export const catalog = [
         "https://help.aliyun.com/zh/model-studio/token-plan-permissions-and-usage"
       ]
     ],
-    "priceVerifiedOn": "2026-12-20",
-    "quotaAmountVerifiedOn": "2026-12-20"
+    "priceVerifiedOn": "2026-12-24",
+    "quotaAmountVerifiedOn": "2026-12-24"
   },
   {
     "verifiedOn": "2026-12-19",
@@ -1183,8 +1183,8 @@ export const catalog = [
         "https://help.aliyun.com/zh/model-studio/token-plan-permissions-and-usage"
       ]
     ],
-    "priceVerifiedOn": "2026-12-20",
-    "quotaAmountVerifiedOn": "2026-12-20"
+    "priceVerifiedOn": "2026-12-24",
+    "quotaAmountVerifiedOn": "2026-12-24"
   },
   {
     "verifiedOn": "2026-12-19",
@@ -1234,8 +1234,8 @@ export const catalog = [
         "https://help.aliyun.com/zh/model-studio/token-plan-permissions-and-usage"
       ]
     ],
-    "priceVerifiedOn": "2026-12-20",
-    "quotaAmountVerifiedOn": "2026-12-20"
+    "priceVerifiedOn": "2026-12-24",
+    "quotaAmountVerifiedOn": "2026-12-24"
   },
   {
     "verifiedOn": "2026-12-19",
@@ -1285,8 +1285,8 @@ export const catalog = [
         "https://help.aliyun.com/zh/model-studio/token-plan-permissions-and-usage"
       ]
     ],
-    "priceVerifiedOn": "2026-12-20",
-    "quotaAmountVerifiedOn": "2026-12-20"
+    "priceVerifiedOn": "2026-12-24",
+    "quotaAmountVerifiedOn": "2026-12-24"
   },
   {
     "verifiedOn": "2026-12-19",
@@ -1338,8 +1338,8 @@ export const catalog = [
         "https://cloud.tencent.com/document/product/1823/130060"
       ]
     ],
-    "priceVerifiedOn": "2026-12-20",
-    "quotaAmountVerifiedOn": "2026-12-20"
+    "priceVerifiedOn": "2026-12-24",
+    "quotaAmountVerifiedOn": "2026-12-24"
   },
   {
     "verifiedOn": "2026-12-19",
@@ -1391,8 +1391,8 @@ export const catalog = [
         "https://cloud.tencent.com/document/product/1823/130060"
       ]
     ],
-    "priceVerifiedOn": "2026-12-20",
-    "quotaAmountVerifiedOn": "2026-12-20"
+    "priceVerifiedOn": "2026-12-24",
+    "quotaAmountVerifiedOn": "2026-12-24"
   },
   {
     "verifiedOn": "2026-12-19",
@@ -1444,8 +1444,8 @@ export const catalog = [
         "https://cloud.tencent.com/document/product/1823/130060"
       ]
     ],
-    "priceVerifiedOn": "2026-12-20",
-    "quotaAmountVerifiedOn": "2026-12-20"
+    "priceVerifiedOn": "2026-12-24",
+    "quotaAmountVerifiedOn": "2026-12-24"
   },
   {
     "verifiedOn": "2026-12-19",
@@ -1497,8 +1497,8 @@ export const catalog = [
         "https://cloud.tencent.com/document/product/1823/130060"
       ]
     ],
-    "priceVerifiedOn": "2026-12-20",
-    "quotaAmountVerifiedOn": "2026-12-20"
+    "priceVerifiedOn": "2026-12-24",
+    "quotaAmountVerifiedOn": "2026-12-24"
   },
   {
     "verifiedOn": "2026-12-19",
@@ -1539,8 +1539,8 @@ export const catalog = [
         "https://cloud.tencent.com/document/product/1823/130060"
       ]
     ],
-    "priceVerifiedOn": "2026-12-20",
-    "quotaAmountVerifiedOn": "2026-12-20"
+    "priceVerifiedOn": "2026-12-24",
+    "quotaAmountVerifiedOn": "2026-12-24"
   },
   {
     "verifiedOn": "2026-12-19",
@@ -1581,8 +1581,8 @@ export const catalog = [
         "https://cloud.tencent.com/document/product/1823/130060"
       ]
     ],
-    "priceVerifiedOn": "2026-12-20",
-    "quotaAmountVerifiedOn": "2026-12-20"
+    "priceVerifiedOn": "2026-12-24",
+    "quotaAmountVerifiedOn": "2026-12-24"
   },
   {
     "verifiedOn": "2026-12-19",
@@ -1623,8 +1623,8 @@ export const catalog = [
         "https://cloud.tencent.com/document/product/1823/130060"
       ]
     ],
-    "priceVerifiedOn": "2026-12-20",
-    "quotaAmountVerifiedOn": "2026-12-20"
+    "priceVerifiedOn": "2026-12-24",
+    "quotaAmountVerifiedOn": "2026-12-24"
   },
   {
     "verifiedOn": "2026-12-19",
@@ -1665,7 +1665,7 @@ export const catalog = [
         "https://cloud.tencent.com/document/product/1823/130060"
       ]
     ],
-    "priceVerifiedOn": "2026-12-20",
-    "quotaAmountVerifiedOn": "2026-12-20"
+    "priceVerifiedOn": "2026-12-24",
+    "quotaAmountVerifiedOn": "2026-12-24"
   }
 ];

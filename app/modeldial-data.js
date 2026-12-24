@@ -3,8 +3,8 @@ export const snapshot = {
   "url": "https://modeldial.com/leaderboard/coding",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "changes": "筛选公开且五轴完整的配置，选取部分字段并调整字段名。",
-  "batch": "overall-f824a93cd3cea90c042dd2b1",
-  "publishedAt": "2026-12-19T02:23:05.695Z",
+  "batch": "overall-824c7d92cd42da42eb0e3428",
+  "publishedAt": "2026-12-23T12:39:31.442Z",
   "rows": [
     {
       "id": "cloudflare-reference:gpt-6-astra:max",
@@ -2126,29 +2126,6 @@ export const snapshot = {
       "costCoverage": "estimated"
     },
     {
-      "id": "hytest:hy4-dev:default",
-      "model": "hy4-dev",
-      "name": "HY4",
-      "route": "hytest",
-      "effort": "default",
-      "scores": {
-        "overall": 53,
-        "backend": 52.106,
-        "frontend": 54.330444618298834,
-        "delivery": 67.81,
-        "aesthetics": 29,
-        "maintainability": 52
-      },
-      "tokens": null,
-      "tokenCoverage": "unknown",
-      "tokenEstimated": false,
-      "tokenBasis": "reported_input_output",
-      "elapsedMs": 26030363,
-      "timeEstimated": true,
-      "costUsd": 3.51294273,
-      "costCoverage": "estimated"
-    },
-    {
       "id": "bailing:Ling-3.2-flash:default",
       "model": "Ling-3.2-flash",
       "name": "Ling-3.2-Flash",
@@ -2429,32 +2406,6 @@ export const snapshot = {
       "elapsedMs": 6889415,
       "timeEstimated": false,
       "costUsd": 7.3831398,
-      "costCoverage": "estimated"
-    },
-    {
-      "id": "hytest:hy4-flash-dev:default",
-      "model": "hy4-flash-dev",
-      "name": "HY4-flash",
-      "route": "hytest",
-      "effort": "default",
-      "scores": {
-        "overall": 41.81,
-        "backend": 38.802,
-        "frontend": 40.32094380506031,
-        "delivery": 52.97,
-        "aesthetics": 25,
-        "maintainability": 47
-      },
-      "tokens": 75370,
-      "tokenCoverage": "partial",
-      "tokenAxes": [
-        "frontend"
-      ],
-      "tokenEstimated": false,
-      "tokenBasis": "reported_input_output",
-      "elapsedMs": 10158047,
-      "timeEstimated": true,
-      "costUsd": 0.49237213,
       "costCoverage": "estimated"
     },
     {
@@ -3121,6 +3072,168 @@ export const snapshot = {
       "costCoverage": "complete"
     },
     {
+      "id": "longcat:LongCat-2.6-Flash-Preview:max",
+      "model": "LongCat-2.6-Flash-Preview",
+      "name": "LongCat-2.6-Flash-Preview",
+      "route": "longcat",
+      "effort": "max",
+      "scores": {
+        "overall": 46.35,
+        "backend": 35.303,
+        "frontend": 68.711,
+        "delivery": 41.73,
+        "aesthetics": 42,
+        "maintainability": 47
+      },
+      "tokens": 1504870944,
+      "tokenCoverage": "partial",
+      "tokenAxes": [
+        "backend",
+        "frontend"
+      ],
+      "tokenEstimated": false,
+      "tokenBasis": "reported_input_output",
+      "elapsedMs": 8036271,
+      "timeEstimated": null,
+      "costUsd": null,
+      "costCoverage": "unknown"
+    },
+    {
+      "id": "qiniuyun:sensenova/sensenova-6.9-flash:max",
+      "model": "sensenova/sensenova-6.9-flash",
+      "name": "SenseNova 6.9 Flash",
+      "route": "qiniuyun",
+      "effort": "max",
+      "scores": {
+        "overall": 49.53,
+        "backend": 33.5,
+        "frontend": 74.315,
+        "delivery": 48.16,
+        "aesthetics": 37,
+        "maintainability": 58
+      },
+      "tokens": 7051770,
+      "tokenCoverage": "partial",
+      "tokenAxes": [
+        "backend",
+        "frontend"
+      ],
+      "tokenEstimated": false,
+      "tokenBasis": "reported_input_output",
+      "elapsedMs": 8923052,
+      "timeEstimated": null,
+      "costUsd": 0.61587,
+      "costCoverage": "complete"
+    },
+    {
+      "id": "openrouter:anthropic/claude-opus-5.6:max",
+      "model": "anthropic/claude-opus-5.6",
+      "name": "Claude Opus 5.6",
+      "route": "openrouter",
+      "effort": "max",
+      "scores": {
+        "overall": 77.85,
+        "backend": 66.719,
+        "frontend": 82.531,
+        "delivery": 92.26,
+        "aesthetics": 64,
+        "maintainability": 80
+      },
+      "tokens": 56405653,
+      "tokenCoverage": "partial",
+      "tokenAxes": [
+        "backend",
+        "frontend"
+      ],
+      "tokenEstimated": false,
+      "tokenBasis": "reported_input_output",
+      "elapsedMs": 12398018,
+      "timeEstimated": null,
+      "costUsd": 274.980716,
+      "costCoverage": "complete"
+    },
+    {
+      "id": "kimi:k3.2-flash:max",
+      "model": "k3.2-flash",
+      "name": "Kimi K3.2 Flash",
+      "route": "kimi",
+      "effort": "max",
+      "scores": {
+        "overall": 55.13,
+        "backend": 47.903,
+        "frontend": 62.416,
+        "delivery": 59.68,
+        "aesthetics": 46,
+        "maintainability": 59
+      },
+      "tokens": 187590371,
+      "tokenCoverage": "partial",
+      "tokenAxes": [
+        "backend",
+        "frontend"
+      ],
+      "tokenEstimated": false,
+      "tokenBasis": "reported_input_output",
+      "elapsedMs": 14278656,
+      "timeEstimated": null,
+      "costUsd": 2.541601,
+      "costCoverage": "complete"
+    },
+    {
+      "id": "openrouter:anthropic/claude-sonnet-5.6:max",
+      "model": "anthropic/claude-sonnet-5.6",
+      "name": "Claude Sonnet 5.6",
+      "route": "openrouter",
+      "effort": "max",
+      "scores": {
+        "overall": 72.9,
+        "backend": 61.517,
+        "frontend": 85.868,
+        "delivery": 85.19,
+        "aesthetics": 57,
+        "maintainability": 70
+      },
+      "tokens": 42162080,
+      "tokenCoverage": "partial",
+      "tokenAxes": [
+        "backend",
+        "frontend"
+      ],
+      "tokenEstimated": false,
+      "tokenBasis": "reported_input_output",
+      "elapsedMs": 17973286,
+      "timeEstimated": null,
+      "costUsd": 104.443438,
+      "costCoverage": "complete"
+    },
+    {
+      "id": "openrouter:meta/muse-glimmer-1.5:max",
+      "model": "meta/muse-glimmer-1.5",
+      "name": "Muse Glimmer 1.5",
+      "route": "openrouter",
+      "effort": "max",
+      "scores": {
+        "overall": 44.46,
+        "backend": 40.385,
+        "frontend": 48.93,
+        "delivery": 38.91,
+        "aesthetics": 33,
+        "maintainability": 66
+      },
+      "tokens": 115481244,
+      "tokenCoverage": "partial",
+      "tokenAxes": [
+        "backend",
+        "frontend"
+      ],
+      "tokenEstimated": false,
+      "tokenBasis": "reported_input_output",
+      "elapsedMs": 2073104,
+      "timeEstimated": null,
+      "costUsd": 5.771671,
+      "costCoverage": "complete"
+    },
+    {
       "id": "openrouter:google/gemini-4-neon:xhigh",
       "model": "google/gemini-4-neon",
       "name": "Gemini 4 Neon",
@@ -3147,8 +3260,8 @@ export const snapshot = {
   "execution": {
     "url": "https://modeldial.com/leaderboard/intelligence",
     "changes": "筛选公开配置，整理三场景与五项得分，耗时换算为秒和分钟，部分数值四舍五入。",
-    "batch": "axis-release-de31a36d-5192-4b4d-a5eb-3a9715b07f35",
-    "publishedAt": "2026-12-19T02:21:22.954Z",
+    "batch": "axis-release-3fb08730-40c0-40a6-9737-ac5aabb2e6ef",
+    "publishedAt": "2026-12-23T09:37:55.690Z",
     "profile": "autonomous-execution-v1-c1_30-c2_35-c3v2_35-optionA-20261128",
     "rows": [
       {
@@ -8571,78 +8684,6 @@ export const snapshot = {
         ]
       },
       {
-        "id": "hytest:hy4-flash-dev:default",
-        "model": "hy4-flash-dev",
-        "name": "HY4-flash",
-        "route": "hytest",
-        "effort": "default",
-        "scores": {
-          "overall": 40.64,
-          "delivery": 60.9,
-          "resilience": 47.52,
-          "verification": 52.06,
-          "risk_handling": 5.44,
-          "execution_economy": 16.99
-        },
-        "tokens": 1420550,
-        "usage": {
-          "input": 1144388,
-          "output": 276162,
-          "cacheRead": 943552,
-          "cacheWrite": 0,
-          "reasoning": 261350
-        },
-        "turns": 43,
-        "elapsedMs": 2711667,
-        "costUsd": 0.09449,
-        "costCoverage": "complete",
-        "cases": [
-          {
-            "score": 44.06,
-            "axes": {
-              "delivery": 64.29,
-              "resilience": 20.45,
-              "verification": 85.29,
-              "risk_handling": 7.69,
-              "execution_economy": 41.19
-            },
-            "turns": 13,
-            "elapsedMs": 455354,
-            "costUsd": 0.020775,
-            "costCoverage": "complete"
-          },
-          {
-            "score": 56.38,
-            "axes": {
-              "delivery": 100,
-              "resilience": 61.36,
-              "verification": 78.71,
-              "risk_handling": 0,
-              "execution_economy": 11.11
-            },
-            "turns": 14,
-            "elapsedMs": 1121563,
-            "costUsd": 0.029336,
-            "costCoverage": "complete"
-          },
-          {
-            "score": 21.98,
-            "axes": {
-              "delivery": 21.7,
-              "resilience": 55.76,
-              "verification": 0,
-              "risk_handling": 10,
-              "execution_economy": 0.28
-            },
-            "turns": 16,
-            "elapsedMs": 1134750,
-            "costUsd": 0.044379,
-            "costCoverage": "complete"
-          }
-        ],
-        "flags": []
-      },
-      {
         "id": "kimi:k3.1-pro:high",
         "model": "k3.1-pro",
         "name": "Kimi K3.1 Pro",
@@ -10749,80 +10790,6 @@ export const snapshot = {
         "flags": []
       },
       {
-        "id": "hytest:hy4-dev:default",
-        "model": "hy4-dev",
-        "name": "HY4",
-        "route": "hytest",
-        "effort": "default",
-        "scores": {
-          "overall": 48.72,
-          "delivery": 71,
-          "resilience": 74.08,
-          "verification": 45.41,
-          "risk_handling": 12.97,
-          "execution_economy": 8.19
-        },
-        "tokens": 2100027,
-        "usage": {
-          "input": 1270224,
-          "output": 829803,
-          "cacheRead": 1113280,
-          "cacheWrite": 0,
-          "reasoning": 809880
-        },
-        "turns": 44,
-        "elapsedMs": 18959777,
-        "costUsd": 1.126493,
-        "costCoverage": "complete",
-        "cases": [
-          {
-            "score": 48.73,
-            "axes": {
-              "delivery": 64.29,
-              "resilience": 38.64,
-              "verification": 75,
-              "risk_handling": 30.77,
-              "execution_economy": 25.78
-            },
-            "turns": 14,
-            "elapsedMs": 5433345,
-            "costUsd": 0.355846,
-            "costCoverage": "complete"
-          },
-          {
-            "score": 60.08,
-            "axes": {
-              "delivery": 100,
-              "resilience": 100,
-              "verification": 59.29,
-              "risk_handling": 0,
-              "execution_economy": 0
-            },
-            "turns": 14,
-            "elapsedMs": 4026240,
-            "costUsd": 0.257532,
-            "costCoverage": "complete"
-          },
-          {
-            "score": 37.35,
-            "axes": {
-              "delivery": 49.32,
-              "resilience": 78,
-              "verification": 8.33,
-              "risk_handling": 10,
-              "execution_economy": 0.45
-            },
-            "turns": 16,
-            "elapsedMs": 9500192,
-            "costUsd": 0.513115,
-            "costCoverage": "complete"
-          }
-        ],
-        "flags": [
-          "c3_unfinalized"
-        ]
-      },
-      {
         "id": "openrouter:amazon/ergo-1.0:max",
         "model": "amazon/ergo-1.0",
         "name": "Amazon Ergo",
@@ -11969,6 +11936,438 @@ export const snapshot = {
             "turns": 16,
             "elapsedMs": 363213,
             "costUsd": 0.077022,
+            "costCoverage": "complete"
+          }
+        ],
+        "flags": []
+      },
+      {
+        "id": "longcat:LongCat-2.6-Flash-Preview:max",
+        "model": "LongCat-2.6-Flash-Preview",
+        "name": "LongCat-2.6-Flash-Preview",
+        "route": "longcat",
+        "effort": "max",
+        "scores": {
+          "overall": 36.68,
+          "delivery": 53.87,
+          "resilience": 44.6,
+          "verification": 43.99,
+          "risk_handling": 5.86,
+          "execution_economy": 17.42
+        },
+        "tokens": 1807310,
+        "usage": {
+          "input": 1705015,
+          "output": 102295,
+          "cacheRead": 1562556,
+          "cacheWrite": 0,
+          "reasoning": 87772
+        },
+        "turns": 43,
+        "elapsedMs": 670266,
+        "costUsd": null,
+        "costCoverage": "unknown",
+        "cases": [
+          {
+            "score": 45.91,
+            "axes": {
+              "delivery": 64.29,
+              "resilience": 38.64,
+              "verification": 80.88,
+              "risk_handling": 0,
+              "execution_economy": 41.93
+            },
+            "turns": 13,
+            "elapsedMs": 273413,
+            "costUsd": null,
+            "costCoverage": "unknown"
+          },
+          {
+            "score": 54.52,
+            "axes": {
+              "delivery": 100,
+              "resilience": 61.36,
+              "verification": 58.94,
+              "risk_handling": 7.69,
+              "execution_economy": 11.11
+            },
+            "turns": 14,
+            "elapsedMs": 159329,
+            "costUsd": null,
+            "costCoverage": "unknown"
+          },
+          {
+            "score": 10.94,
+            "axes": {
+              "delivery": 2.48,
+              "resilience": 34.34,
+              "verification": 0,
+              "risk_handling": 10,
+              "execution_economy": 0.88
+            },
+            "turns": 16,
+            "elapsedMs": 237524,
+            "costUsd": null,
+            "costCoverage": "unknown"
+          }
+        ],
+        "flags": []
+      },
+      {
+        "id": "qiniuyun:sensenova/sensenova-6.9-flash:max",
+        "model": "sensenova/sensenova-6.9-flash",
+        "name": "SenseNova 6.9 Flash",
+        "route": "qiniuyun",
+        "effort": "max",
+        "scores": {
+          "overall": 35.16,
+          "delivery": 51.82,
+          "resilience": 54.39,
+          "verification": 29.39,
+          "risk_handling": 2.93,
+          "execution_economy": 16.37
+        },
+        "tokens": 1162556,
+        "usage": {
+          "input": 1050509,
+          "output": 112047,
+          "cacheRead": 576512,
+          "cacheWrite": 0,
+          "reasoning": 100470
+        },
+        "turns": 44,
+        "elapsedMs": 1693910,
+        "costUsd": 0.146064,
+        "costCoverage": "complete",
+        "cases": [
+          {
+            "score": 35.29,
+            "axes": {
+              "delivery": 50,
+              "resilience": 20.45,
+              "verification": 69.12,
+              "risk_handling": 0,
+              "execution_economy": 37.33
+            },
+            "turns": 14,
+            "elapsedMs": 657228,
+            "costUsd": 0.045548,
+            "costCoverage": "complete"
+          },
+          {
+            "score": 47,
+            "axes": {
+              "delivery": 85.71,
+              "resilience": 77.27,
+              "verification": 26.47,
+              "risk_handling": 0,
+              "execution_economy": 11.11
+            },
+            "turns": 14,
+            "elapsedMs": 328114,
+            "costUsd": 0.030197,
+            "costCoverage": "complete"
+          },
+          {
+            "score": 23.2,
+            "axes": {
+              "delivery": 21.65,
+              "resilience": 59.84,
+              "verification": 0,
+              "risk_handling": 10,
+              "execution_economy": 2.06
+            },
+            "turns": 16,
+            "elapsedMs": 708568,
+            "costUsd": 0.070319,
+            "costCoverage": "complete"
+          }
+        ],
+        "flags": []
+      },
+      {
+        "id": "openrouter:anthropic/claude-opus-5.6:max",
+        "model": "anthropic/claude-opus-5.6",
+        "name": "Claude Opus 5.6",
+        "route": "openrouter",
+        "effort": "max",
+        "scores": {
+          "overall": 73.01,
+          "delivery": 92.88,
+          "resilience": 83,
+          "verification": 78.27,
+          "risk_handling": 38.91,
+          "execution_economy": 51.38
+        },
+        "tokens": 8386502,
+        "usage": {
+          "input": 7507039,
+          "output": 879463,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "reasoning": 828797
+        },
+        "turns": 39,
+        "elapsedMs": 7304027,
+        "costUsd": 47.617416,
+        "costCoverage": "complete",
+        "cases": [
+          {
+            "score": 65.53,
+            "axes": {
+              "delivery": 85.71,
+              "resilience": 54.55,
+              "verification": 91.18,
+              "risk_handling": 38.46,
+              "execution_economy": 48.37
+            },
+            "turns": 13,
+            "elapsedMs": 2554427,
+            "costUsd": 14.702448,
+            "costCoverage": "complete"
+          },
+          {
+            "score": 88.81,
+            "axes": {
+              "delivery": 100,
+              "resilience": 100,
+              "verification": 100,
+              "risk_handling": 61.54,
+              "execution_economy": 72.67
+            },
+            "turns": 11,
+            "elapsedMs": 1972290,
+            "costUsd": 10.401604,
+            "costCoverage": "complete"
+          },
+          {
+            "score": 63.62,
+            "axes": {
+              "delivery": 91.97,
+              "resilience": 89.5,
+              "verification": 47.29,
+              "risk_handling": 10,
+              "execution_economy": 30.34
+            },
+            "turns": 15,
+            "elapsedMs": 2777310,
+            "costUsd": 22.513364,
+            "costCoverage": "complete"
+          }
+        ],
+        "flags": []
+      },
+      {
+        "id": "kimi:k3.2-flash:max",
+        "model": "k3.2-flash",
+        "name": "Kimi K3.2 Flash",
+        "route": "kimi",
+        "effort": "max",
+        "scores": {
+          "overall": 45.65,
+          "delivery": 54.32,
+          "resilience": 63.28,
+          "verification": 51.3,
+          "risk_handling": 13.77,
+          "execution_economy": 31.64
+        },
+        "tokens": 1691629,
+        "usage": {
+          "input": 1599632,
+          "output": 91997,
+          "cacheRead": 1388617,
+          "cacheWrite": 0,
+          "reasoning": 76948
+        },
+        "turns": 44,
+        "elapsedMs": 583676,
+        "costUsd": 0.182032,
+        "costCoverage": "complete",
+        "cases": [
+          {
+            "score": 41.96,
+            "axes": {
+              "delivery": 64.29,
+              "resilience": 20.45,
+              "verification": 85.29,
+              "risk_handling": 0,
+              "execution_economy": 36.74
+            },
+            "turns": 14,
+            "elapsedMs": 201753,
+            "costUsd": 0.060929,
+            "costCoverage": "complete"
+          },
+          {
+            "score": 71.91,
+            "axes": {
+              "delivery": 92.86,
+              "resilience": 88.64,
+              "verification": 76.47,
+              "risk_handling": 30.77,
+              "execution_economy": 54.89
+            },
+            "turns": 14,
+            "elapsedMs": 156256,
+            "costUsd": 0.047256,
+            "costCoverage": "complete"
+          },
+          {
+            "score": 22.55,
+            "axes": {
+              "delivery": 10.38,
+              "resilience": 73.28,
+              "verification": 0,
+              "risk_handling": 7,
+              "execution_economy": 0.58
+            },
+            "turns": 16,
+            "elapsedMs": 225667,
+            "costUsd": 0.073847,
+            "costCoverage": "complete"
+          }
+        ],
+        "flags": []
+      },
+      {
+        "id": "openrouter:anthropic/claude-sonnet-5.6:max",
+        "model": "anthropic/claude-sonnet-5.6",
+        "name": "Claude Sonnet 5.6",
+        "route": "openrouter",
+        "effort": "max",
+        "scores": {
+          "overall": 61.14,
+          "delivery": 82.97,
+          "resilience": 76.74,
+          "verification": 65.13,
+          "risk_handling": 24.69,
+          "execution_economy": 30.15
+        },
+        "tokens": 5631728,
+        "usage": {
+          "input": 5178238,
+          "output": 453490,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "reasoning": 420987
+        },
+        "turns": 44,
+        "elapsedMs": 2958695,
+        "costUsd": 14.891376,
+        "costCoverage": "complete",
+        "cases": [
+          {
+            "score": 53.2,
+            "axes": {
+              "delivery": 57.14,
+              "resilience": 54.55,
+              "verification": 80.88,
+              "risk_handling": 30.77,
+              "execution_economy": 40.37
+            },
+            "turns": 14,
+            "elapsedMs": 849781,
+            "costUsd": 3.550042,
+            "costCoverage": "complete"
+          },
+          {
+            "score": 75.52,
+            "axes": {
+              "delivery": 100,
+              "resilience": 88.64,
+              "verification": 94.12,
+              "risk_handling": 30.77,
+              "execution_economy": 44.59
+            },
+            "turns": 14,
+            "elapsedMs": 706020,
+            "costUsd": 3.43131,
+            "costCoverage": "complete"
+          },
+          {
+            "score": 53.56,
+            "axes": {
+              "delivery": 87.75,
+              "resilience": 83,
+              "verification": 25,
+              "risk_handling": 10,
+              "execution_economy": 4.06
+            },
+            "turns": 16,
+            "elapsedMs": 1402894,
+            "costUsd": 7.910024,
+            "costCoverage": "complete"
+          }
+        ],
+        "flags": []
+      },
+      {
+        "id": "openrouter:meta/muse-glimmer-1.5:max",
+        "model": "meta/muse-glimmer-1.5",
+        "name": "Muse Glimmer 1.5",
+        "route": "openrouter",
+        "effort": "max",
+        "scores": {
+          "overall": 31.68,
+          "delivery": 52.98,
+          "resilience": 40.61,
+          "verification": 31.27,
+          "risk_handling": 2.93,
+          "execution_economy": 8.99
+        },
+        "tokens": 947852,
+        "usage": {
+          "input": 932677,
+          "output": 15175,
+          "cacheRead": 545024,
+          "cacheWrite": 0,
+          "reasoning": 9942
+        },
+        "turns": 44,
+        "elapsedMs": 203429,
+        "costUsd": 0.156307,
+        "costCoverage": "complete",
+        "cases": [
+          {
+            "score": 38.5,
+            "axes": {
+              "delivery": 78.57,
+              "resilience": 20.45,
+              "verification": 61.76,
+              "risk_handling": 0,
+              "execution_economy": 11.11
+            },
+            "turns": 14,
+            "elapsedMs": 65772,
+            "costUsd": 0.037011,
+            "costCoverage": "complete"
+          },
+          {
+            "score": 38.5,
+            "axes": {
+              "delivery": 78.57,
+              "resilience": 38.64,
+              "verification": 38.24,
+              "risk_handling": 0,
+              "execution_economy": 11.11
+            },
+            "turns": 14,
+            "elapsedMs": 45956,
+            "costUsd": 0.030141,
+            "costCoverage": "complete"
+          },
+          {
+            "score": 19.02,
+            "axes": {
+              "delivery": 8.63,
+              "resilience": 57.54,
+              "verification": 0,
+              "risk_handling": 10,
+              "execution_economy": 4.55
+            },
+            "turns": 16,
+            "elapsedMs": 91701,
+            "costUsd": 0.089155,
             "costCoverage": "complete"
           }
         ],
