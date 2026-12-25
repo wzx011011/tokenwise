@@ -1,4 +1,4 @@
-import { brands } from './brands.js?v=e22aad21b929';
+import { brands } from './brands.js?v=5b92a2257827';
 
 const paths = {
   plans: 'M3 5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM3 9h18M9 9v12',
