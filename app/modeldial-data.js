@@ -3,8 +3,8 @@ export const snapshot = {
   "url": "https://modeldial.com/leaderboard/coding",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "changes": "筛选公开且五轴完整的配置，选取部分字段并调整字段名。",
-  "batch": "overall-824c7d92cd42da42eb0e3428",
-  "publishedAt": "2026-12-23T12:39:31.442Z",
+  "batch": "overall-6d127cf308181163c02225ed",
+  "publishedAt": "2026-12-26T09:05:16.626Z",
   "rows": [
     {
       "id": "cloudflare-reference:gpt-6-astra:max",
@@ -2126,6 +2126,29 @@ export const snapshot = {
       "costCoverage": "estimated"
     },
     {
+      "id": "hytest:hy4-dev:default",
+      "model": "hy4-dev",
+      "name": "HY4",
+      "route": "hytest",
+      "effort": "default",
+      "scores": {
+        "overall": 53,
+        "backend": 52.106,
+        "frontend": 54.330444618298834,
+        "delivery": 67.81,
+        "aesthetics": 29,
+        "maintainability": 52
+      },
+      "tokens": null,
+      "tokenCoverage": "unknown",
+      "tokenEstimated": false,
+      "tokenBasis": "reported_input_output",
+      "elapsedMs": 26030363,
+      "timeEstimated": true,
+      "costUsd": 3.51294273,
+      "costCoverage": "estimated"
+    },
+    {
       "id": "bailing:Ling-3.2-flash:default",
       "model": "Ling-3.2-flash",
       "name": "Ling-3.2-Flash",
@@ -2406,6 +2429,32 @@ export const snapshot = {
       "elapsedMs": 6889415,
       "timeEstimated": false,
       "costUsd": 7.3831398,
+      "costCoverage": "estimated"
+    },
+    {
+      "id": "hytest:hy4-flash-dev:default",
+      "model": "hy4-flash-dev",
+      "name": "HY4-flash",
+      "route": "hytest",
+      "effort": "default",
+      "scores": {
+        "overall": 41.81,
+        "backend": 38.802,
+        "frontend": 40.32094380506031,
+        "delivery": 52.97,
+        "aesthetics": 25,
+        "maintainability": 47
+      },
+      "tokens": 75370,
+      "tokenCoverage": "partial",
+      "tokenAxes": [
+        "frontend"
+      ],
+      "tokenEstimated": false,
+      "tokenBasis": "reported_input_output",
+      "elapsedMs": 10158047,
+      "timeEstimated": true,
+      "costUsd": 0.49237213,
       "costCoverage": "estimated"
     },
     {
@@ -3234,6 +3283,86 @@ export const snapshot = {
       "costCoverage": "complete"
     },
     {
+      "id": "openrouter:subquadratic/subq-savant-1.5:max",
+      "model": "subquadratic/subq-savant-1.5",
+      "name": "SubQ Savant 1.5",
+      "route": "openrouter",
+      "effort": "max",
+      "scores": {
+        "overall": 47.46,
+        "backend": 38.182,
+        "frontend": 51.04,
+        "delivery": 57.43,
+        "aesthetics": 36,
+        "maintainability": 53
+      },
+      "tokens": 388371616,
+      "tokenCoverage": "partial",
+      "tokenAxes": [
+        "backend",
+        "frontend"
+      ],
+      "tokenEstimated": false,
+      "tokenBasis": "reported_input_output",
+      "elapsedMs": 8688087,
+      "timeEstimated": null,
+      "costUsd": 2.384876,
+      "costCoverage": "complete"
+    },
+    {
+      "id": "mac-gateway:workbuddy/hy4flash-dev:high",
+      "model": "workbuddy/hy4flash-dev",
+      "name": "HY4.1-flash",
+      "route": "mac-gateway",
+      "effort": "high",
+      "scores": {
+        "overall": 47.32,
+        "backend": 39.442,
+        "frontend": 54.057,
+        "delivery": 68.19,
+        "aesthetics": 15,
+        "maintainability": 49
+      },
+      "tokens": 64310225,
+      "tokenCoverage": "partial",
+      "tokenAxes": [
+        "backend"
+      ],
+      "tokenEstimated": false,
+      "tokenBasis": "reported_input_output",
+      "elapsedMs": 3342605,
+      "timeEstimated": null,
+      "costUsd": 0.472598,
+      "costCoverage": "complete"
+    },
+    {
+      "id": "ant-ling:Ling-3.3-flash:max",
+      "model": "Ling-3.3-flash",
+      "name": "Ling-3.3-Flash",
+      "route": "ant-ling",
+      "effort": "max",
+      "scores": {
+        "overall": 48.9,
+        "backend": 42.5,
+        "frontend": 51.389,
+        "delivery": 74.18,
+        "aesthetics": 14,
+        "maintainability": 49
+      },
+      "tokens": 58778447,
+      "tokenCoverage": "partial",
+      "tokenAxes": [
+        "backend",
+        "frontend"
+      ],
+      "tokenEstimated": false,
+      "tokenBasis": "reported_input_output",
+      "elapsedMs": 3186749,
+      "timeEstimated": null,
+      "costUsd": 4.473329,
+      "costCoverage": "complete"
+    },
+    {
       "id": "openrouter:google/gemini-4-neon:xhigh",
       "model": "google/gemini-4-neon",
       "name": "Gemini 4 Neon",
@@ -3260,8 +3389,8 @@ export const snapshot = {
   "execution": {
     "url": "https://modeldial.com/leaderboard/intelligence",
     "changes": "筛选公开配置，整理三场景与五项得分，耗时换算为秒和分钟，部分数值四舍五入。",
-    "batch": "axis-release-3fb08730-40c0-40a6-9737-ac5aabb2e6ef",
-    "publishedAt": "2026-12-23T09:37:55.690Z",
+    "batch": "axis-release-b7e83ae5-537d-45f1-8c4f-383fa16b2398",
+    "publishedAt": "2026-12-26T09:03:18.205Z",
     "profile": "autonomous-execution-v1-c1_30-c2_35-c3v2_35-optionA-20261128",
     "rows": [
       {
@@ -8684,6 +8813,78 @@ export const snapshot = {
         ]
       },
       {
+        "id": "hytest:hy4-flash-dev:default",
+        "model": "hy4-flash-dev",
+        "name": "HY4-flash",
+        "route": "hytest",
+        "effort": "default",
+        "scores": {
+          "overall": 40.64,
+          "delivery": 60.9,
+          "resilience": 47.52,
+          "verification": 52.06,
+          "risk_handling": 5.44,
+          "execution_economy": 16.99
+        },
+        "tokens": 1420550,
+        "usage": {
+          "input": 1144388,
+          "output": 276162,
+          "cacheRead": 943552,
+          "cacheWrite": 0,
+          "reasoning": 261350
+        },
+        "turns": 43,
+        "elapsedMs": 2711667,
+        "costUsd": 0.09449,
+        "costCoverage": "complete",
+        "cases": [
+          {
+            "score": 44.06,
+            "axes": {
+              "delivery": 64.29,
+              "resilience": 20.45,
+              "verification": 85.29,
+              "risk_handling": 7.69,
+              "execution_economy": 41.19
+            },
+            "turns": 13,
+            "elapsedMs": 455354,
+            "costUsd": 0.020775,
+            "costCoverage": "complete"
+          },
+          {
+            "score": 56.38,
+            "axes": {
+              "delivery": 100,
+              "resilience": 61.36,
+              "verification": 78.71,
+              "risk_handling": 0,
+              "execution_economy": 11.11
+            },
+            "turns": 14,
+            "elapsedMs": 1121563,
+            "costUsd": 0.029336,
+            "costCoverage": "complete"
+          },
+          {
+            "score": 21.98,
+            "axes": {
+              "delivery": 21.7,
+              "resilience": 55.76,
+              "verification": 0,
+              "risk_handling": 10,
+              "execution_economy": 0.28
+            },
+            "turns": 16,
+            "elapsedMs": 1134750,
+            "costUsd": 0.044379,
+            "costCoverage": "complete"
+          }
+        ],
+        "flags": []
+      },
+      {
         "id": "kimi:k3.1-pro:high",
         "model": "k3.1-pro",
         "name": "Kimi K3.1 Pro",
@@ -10790,6 +10991,80 @@ export const snapshot = {
         "flags": []
       },
       {
+        "id": "hytest:hy4-dev:default",
+        "model": "hy4-dev",
+        "name": "HY4",
+        "route": "hytest",
+        "effort": "default",
+        "scores": {
+          "overall": 48.72,
+          "delivery": 71,
+          "resilience": 74.08,
+          "verification": 45.41,
+          "risk_handling": 12.97,
+          "execution_economy": 8.19
+        },
+        "tokens": 2100027,
+        "usage": {
+          "input": 1270224,
+          "output": 829803,
+          "cacheRead": 1113280,
+          "cacheWrite": 0,
+          "reasoning": 809880
+        },
+        "turns": 44,
+        "elapsedMs": 18959777,
+        "costUsd": 1.126493,
+        "costCoverage": "complete",
+        "cases": [
+          {
+            "score": 48.73,
+            "axes": {
+              "delivery": 64.29,
+              "resilience": 38.64,
+              "verification": 75,
+              "risk_handling": 30.77,
+              "execution_economy": 25.78
+            },
+            "turns": 14,
+            "elapsedMs": 5433345,
+            "costUsd": 0.355846,
+            "costCoverage": "complete"
+          },
+          {
+            "score": 60.08,
+            "axes": {
+              "delivery": 100,
+              "resilience": 100,
+              "verification": 59.29,
+              "risk_handling": 0,
+              "execution_economy": 0
+            },
+            "turns": 14,
+            "elapsedMs": 4026240,
+            "costUsd": 0.257532,
+            "costCoverage": "complete"
+          },
+          {
+            "score": 37.35,
+            "axes": {
+              "delivery": 49.32,
+              "resilience": 78,
+              "verification": 8.33,
+              "risk_handling": 10,
+              "execution_economy": 0.45
+            },
+            "turns": 16,
+            "elapsedMs": 9500192,
+            "costUsd": 0.513115,
+            "costCoverage": "complete"
+          }
+        ],
+        "flags": [
+          "c3_unfinalized"
+        ]
+      },
+      {
         "id": "openrouter:amazon/ergo-1.0:max",
         "model": "amazon/ergo-1.0",
         "name": "Amazon Ergo",
@@ -12368,6 +12643,222 @@ export const snapshot = {
             "turns": 16,
             "elapsedMs": 91701,
             "costUsd": 0.089155,
+            "costCoverage": "complete"
+          }
+        ],
+        "flags": []
+      },
+      {
+        "id": "openrouter:subquadratic/subq-savant-1.5:max",
+        "model": "subquadratic/subq-savant-1.5",
+        "name": "SubQ Savant 1.5",
+        "route": "openrouter",
+        "effort": "max",
+        "scores": {
+          "overall": 44.35,
+          "delivery": 59.07,
+          "resilience": 67.1,
+          "verification": 44.69,
+          "risk_handling": 8.37,
+          "execution_economy": 20.65
+        },
+        "tokens": 2654121,
+        "usage": {
+          "input": 2431540,
+          "output": 222581,
+          "cacheRead": 2065792,
+          "cacheWrite": 0,
+          "reasoning": 199871
+        },
+        "turns": 44,
+        "elapsedMs": 2074312,
+        "costUsd": 0.084262,
+        "costCoverage": "complete",
+        "cases": [
+          {
+            "score": 50.76,
+            "axes": {
+              "delivery": 78.57,
+              "resilience": 38.64,
+              "verification": 79.41,
+              "risk_handling": 7.69,
+              "execution_economy": 38.96
+            },
+            "turns": 14,
+            "elapsedMs": 500934,
+            "costUsd": 0.021081,
+            "costCoverage": "complete"
+          },
+          {
+            "score": 56.19,
+            "axes": {
+              "delivery": 85.71,
+              "resilience": 77.27,
+              "verification": 62.24,
+              "risk_handling": 7.69,
+              "execution_economy": 23.04
+            },
+            "turns": 14,
+            "elapsedMs": 705341,
+            "costUsd": 0.024707,
+            "costCoverage": "complete"
+          },
+          {
+            "score": 27.02,
+            "axes": {
+              "delivery": 18.61,
+              "resilience": 79.61,
+              "verification": 0,
+              "risk_handling": 10,
+              "execution_economy": 0.3
+            },
+            "turns": 16,
+            "elapsedMs": 868037,
+            "costUsd": 0.038474,
+            "costCoverage": "complete"
+          }
+        ],
+        "flags": []
+      },
+      {
+        "id": "mac-gateway:workbuddy/hy4flash-dev:high",
+        "model": "workbuddy/hy4flash-dev",
+        "name": "HY4.1-flash",
+        "route": "mac-gateway",
+        "effort": "high",
+        "scores": {
+          "overall": 47.64,
+          "delivery": 67.65,
+          "resilience": 58.8,
+          "verification": 55.33,
+          "risk_handling": 8.37,
+          "execution_economy": 27.52
+        },
+        "tokens": 1614351,
+        "usage": {
+          "input": 1276589,
+          "output": 337762,
+          "cacheRead": 1110784,
+          "cacheWrite": 0,
+          "reasoning": 320385
+        },
+        "turns": 44,
+        "elapsedMs": 1646937,
+        "costUsd": 0.109849,
+        "costCoverage": "complete",
+        "cases": [
+          {
+            "score": 43.38,
+            "axes": {
+              "delivery": 64.29,
+              "resilience": 20.45,
+              "verification": 85.29,
+              "risk_handling": 7.69,
+              "execution_economy": 36.15
+            },
+            "turns": 14,
+            "elapsedMs": 377777,
+            "costUsd": 0.025775,
+            "costCoverage": "complete"
+          },
+          {
+            "score": 67.99,
+            "axes": {
+              "delivery": 92.86,
+              "resilience": 88.64,
+              "verification": 88.24,
+              "risk_handling": 7.69,
+              "execution_economy": 44.37
+            },
+            "turns": 14,
+            "elapsedMs": 537229,
+            "costUsd": 0.033993,
+            "costCoverage": "complete"
+          },
+          {
+            "score": 30.94,
+            "axes": {
+              "delivery": 46.8,
+              "resilience": 61.48,
+              "verification": 0,
+              "risk_handling": 10,
+              "execution_economy": 0.25
+            },
+            "turns": 16,
+            "elapsedMs": 731931,
+            "costUsd": 0.050081,
+            "costCoverage": "complete"
+          }
+        ],
+        "flags": []
+      },
+      {
+        "id": "ant-ling:Ling-3.3-flash:max",
+        "model": "Ling-3.3-flash",
+        "name": "Ling-3.3-Flash",
+        "route": "ant-ling",
+        "effort": "max",
+        "scores": {
+          "overall": 50.3,
+          "delivery": 70.09,
+          "resilience": 80.98,
+          "verification": 48.43,
+          "risk_handling": 5.86,
+          "execution_economy": 15.9
+        },
+        "tokens": 2866077,
+        "usage": {
+          "input": 2687901,
+          "output": 178176,
+          "cacheRead": 1799424,
+          "cacheWrite": 0,
+          "reasoning": 151900
+        },
+        "turns": 44,
+        "elapsedMs": 1151019,
+        "costUsd": 0.623393,
+        "costCoverage": "complete",
+        "cases": [
+          {
+            "score": 38,
+            "axes": {
+              "delivery": 64.29,
+              "resilience": 65.91,
+              "verification": 23.53,
+              "risk_handling": 0,
+              "execution_economy": 11.11
+            },
+            "turns": 14,
+            "elapsedMs": 281348,
+            "costUsd": 0.123103,
+            "costCoverage": "complete"
+          },
+          {
+            "score": 72.53,
+            "axes": {
+              "delivery": 100,
+              "resilience": 100,
+              "verification": 97.53,
+              "risk_handling": 7.69,
+              "execution_economy": 32.96
+            },
+            "turns": 14,
+            "elapsedMs": 286435,
+            "costUsd": 0.152172,
+            "costCoverage": "complete"
+          },
+          {
+            "score": 38.61,
+            "axes": {
+              "delivery": 46.81,
+              "resilience": 75.62,
+              "verification": 22.22,
+              "risk_handling": 10,
+              "execution_economy": 1.31
+            },
+            "turns": 16,
+            "elapsedMs": 583236,
+            "costUsd": 0.348118,
             "costCoverage": "complete"
           }
         ],
