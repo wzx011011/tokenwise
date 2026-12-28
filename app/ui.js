@@ -1,8 +1,8 @@
 import { escape, regions, comparePlans, subscriptions, officialPlans, catalogSummary, filterCatalog,
-  quotaPage, quotaChoice, quotaSummary, planDetails, toggleLabel, vendors } from './official-view.js?v=ccce757f1e76';
-import { modelReference, modelLink, modelSummary, referenceFromHash, referenceHash, setProfile } from './modeldial.js?v=ccce757f1e76';
-import { icon, illustration, vendorIcon, initTheme } from './visuals.js?v=ccce757f1e76';
-import { benchmarkPage, benchmarkSummary, handleBenchmark } from './benchmark.js?v=ccce757f1e76';
+  quotaPage, quotaChoice, quotaSummary, planDetails, toggleLabel, vendors } from './official-view.js?v=45c0c30caba1';
+import { modelReference, modelLink, modelSummary, referenceFromHash, referenceHash, setProfile } from './modeldial.js?v=45c0c30caba1';
+import { icon, illustration, vendorIcon, initTheme } from './visuals.js?v=45c0c30caba1';
+import { benchmarkPage, benchmarkSummary, handleBenchmark } from './benchmark.js?v=45c0c30caba1';
 
 const local = false;
 const lab = null;
