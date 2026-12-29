@@ -3,8 +3,8 @@ export const snapshot = {
   "url": "https://modeldial.com/leaderboard/coding",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "changes": "筛选公开且五轴完整的配置，选取部分字段并调整字段名。",
-  "batch": "overall-6d127cf308181163c02225ed",
-  "publishedAt": "2026-12-26T09:05:16.626Z",
+  "batch": "overall-4cd60ca2d96787d09a0b85a8",
+  "publishedAt": "2026-12-28T07:47:08.054Z",
   "rows": [
     {
       "id": "cloudflare-reference:gpt-6-astra:max",
@@ -2582,7 +2582,7 @@ export const snapshot = {
       ],
       "tokenEstimated": false,
       "tokenBasis": "reported_input_output",
-      "elapsedMs": 5591442,
+      "elapsedMs": 8830180,
       "timeEstimated": null,
       "costUsd": null,
       "costCoverage": "partial"
@@ -2609,7 +2609,7 @@ export const snapshot = {
       ],
       "tokenEstimated": false,
       "tokenBasis": "reported_input_output",
-      "elapsedMs": 6449648,
+      "elapsedMs": 4404699,
       "timeEstimated": null,
       "costUsd": null,
       "costCoverage": "unknown"
@@ -2635,7 +2635,7 @@ export const snapshot = {
       ],
       "tokenEstimated": false,
       "tokenBasis": "reported_input_output",
-      "elapsedMs": 12965634,
+      "elapsedMs": 16200740,
       "timeEstimated": null,
       "costUsd": null,
       "costCoverage": "unknown"
@@ -2712,7 +2712,7 @@ export const snapshot = {
       ],
       "tokenEstimated": false,
       "tokenBasis": "reported_input_output",
-      "elapsedMs": 10322584,
+      "elapsedMs": 14106247,
       "timeEstimated": null,
       "costUsd": 11.691176,
       "costCoverage": "complete"
@@ -2739,7 +2739,7 @@ export const snapshot = {
       ],
       "tokenEstimated": false,
       "tokenBasis": "reported_input_output",
-      "elapsedMs": 5597488,
+      "elapsedMs": 10635490,
       "timeEstimated": null,
       "costUsd": 8.469582,
       "costCoverage": "complete"
@@ -2758,11 +2758,8 @@ export const snapshot = {
         "aesthetics": 37,
         "maintainability": 53
       },
-      "tokens": 38104502,
-      "tokenCoverage": "partial",
-      "tokenAxes": [
-        "backend"
-      ],
+      "tokens": null,
+      "tokenCoverage": "unknown",
       "tokenEstimated": false,
       "tokenBasis": "reported_input_output",
       "elapsedMs": 17412814,
@@ -2792,7 +2789,7 @@ export const snapshot = {
       ],
       "tokenEstimated": false,
       "tokenBasis": "reported_input_output",
-      "elapsedMs": 4739727,
+      "elapsedMs": 6668837,
       "timeEstimated": null,
       "costUsd": 0.557224,
       "costCoverage": "complete"
@@ -2819,7 +2816,7 @@ export const snapshot = {
       ],
       "tokenEstimated": false,
       "tokenBasis": "reported_input_output",
-      "elapsedMs": 7218640,
+      "elapsedMs": 14408529,
       "timeEstimated": null,
       "costUsd": null,
       "costCoverage": "unknown"
@@ -2846,7 +2843,7 @@ export const snapshot = {
       ],
       "tokenEstimated": false,
       "tokenBasis": "reported_input_output",
-      "elapsedMs": 10064143,
+      "elapsedMs": 13742708,
       "timeEstimated": null,
       "costUsd": null,
       "costCoverage": "unknown"
@@ -2873,7 +2870,7 @@ export const snapshot = {
       ],
       "tokenEstimated": false,
       "tokenBasis": "reported_input_output",
-      "elapsedMs": 2887528,
+      "elapsedMs": 5398463,
       "timeEstimated": null,
       "costUsd": 0.465139,
       "costCoverage": "complete"
@@ -2899,7 +2896,7 @@ export const snapshot = {
       ],
       "tokenEstimated": false,
       "tokenBasis": "reported_input_output",
-      "elapsedMs": 5279071,
+      "elapsedMs": 9872233,
       "timeEstimated": null,
       "costUsd": 108.002576,
       "costCoverage": "complete"
@@ -2926,7 +2923,7 @@ export const snapshot = {
       ],
       "tokenEstimated": false,
       "tokenBasis": "reported_input_output",
-      "elapsedMs": 6743833,
+      "elapsedMs": 7373642,
       "timeEstimated": null,
       "costUsd": 53.456608,
       "costCoverage": "complete"
@@ -2953,7 +2950,7 @@ export const snapshot = {
       ],
       "tokenEstimated": false,
       "tokenBasis": "reported_input_output",
-      "elapsedMs": 3089921,
+      "elapsedMs": 3284959,
       "timeEstimated": null,
       "costUsd": 16.743086,
       "costCoverage": "complete"
@@ -2980,7 +2977,7 @@ export const snapshot = {
       ],
       "tokenEstimated": false,
       "tokenBasis": "reported_input_output",
-      "elapsedMs": 3273407,
+      "elapsedMs": 3709062,
       "timeEstimated": null,
       "costUsd": 21.611079,
       "costCoverage": "complete"
@@ -3007,7 +3004,7 @@ export const snapshot = {
       ],
       "tokenEstimated": false,
       "tokenBasis": "reported_input_output",
-      "elapsedMs": 5206193,
+      "elapsedMs": 8021090,
       "timeEstimated": null,
       "costUsd": 49.194738,
       "costCoverage": "complete"
@@ -3034,7 +3031,7 @@ export const snapshot = {
       ],
       "tokenEstimated": false,
       "tokenBasis": "reported_input_output",
-      "elapsedMs": 4454723,
+      "elapsedMs": 7405243,
       "timeEstimated": null,
       "costUsd": 2.088064,
       "costCoverage": "complete"
@@ -3088,7 +3085,7 @@ export const snapshot = {
       ],
       "tokenEstimated": false,
       "tokenBasis": "reported_input_output",
-      "elapsedMs": 3068378,
+      "elapsedMs": 5519364,
       "timeEstimated": null,
       "costUsd": 2.519794,
       "costCoverage": "complete"
@@ -3115,7 +3112,7 @@ export const snapshot = {
       ],
       "tokenEstimated": false,
       "tokenBasis": "reported_input_output",
-      "elapsedMs": 3056393,
+      "elapsedMs": 5899939,
       "timeEstimated": null,
       "costUsd": 2.182763,
       "costCoverage": "complete"
@@ -3142,7 +3139,7 @@ export const snapshot = {
       ],
       "tokenEstimated": false,
       "tokenBasis": "reported_input_output",
-      "elapsedMs": 8036271,
+      "elapsedMs": 13806133,
       "timeEstimated": null,
       "costUsd": null,
       "costCoverage": "unknown"
@@ -3169,7 +3166,7 @@ export const snapshot = {
       ],
       "tokenEstimated": false,
       "tokenBasis": "reported_input_output",
-      "elapsedMs": 8923052,
+      "elapsedMs": 16738322,
       "timeEstimated": null,
       "costUsd": 0.61587,
       "costCoverage": "complete"
@@ -3196,7 +3193,7 @@ export const snapshot = {
       ],
       "tokenEstimated": false,
       "tokenBasis": "reported_input_output",
-      "elapsedMs": 12398018,
+      "elapsedMs": 16422883,
       "timeEstimated": null,
       "costUsd": 274.980716,
       "costCoverage": "complete"
@@ -3223,7 +3220,7 @@ export const snapshot = {
       ],
       "tokenEstimated": false,
       "tokenBasis": "reported_input_output",
-      "elapsedMs": 14278656,
+      "elapsedMs": 10972324,
       "timeEstimated": null,
       "costUsd": 2.541601,
       "costCoverage": "complete"
@@ -3250,7 +3247,7 @@ export const snapshot = {
       ],
       "tokenEstimated": false,
       "tokenBasis": "reported_input_output",
-      "elapsedMs": 17973286,
+      "elapsedMs": 11083233,
       "timeEstimated": null,
       "costUsd": 104.443438,
       "costCoverage": "complete"
@@ -3277,7 +3274,7 @@ export const snapshot = {
       ],
       "tokenEstimated": false,
       "tokenBasis": "reported_input_output",
-      "elapsedMs": 2073104,
+      "elapsedMs": 3670625,
       "timeEstimated": null,
       "costUsd": 5.771671,
       "costCoverage": "complete"
@@ -3304,7 +3301,7 @@ export const snapshot = {
       ],
       "tokenEstimated": false,
       "tokenBasis": "reported_input_output",
-      "elapsedMs": 8688087,
+      "elapsedMs": 14774707,
       "timeEstimated": null,
       "costUsd": 2.384876,
       "costCoverage": "complete"
@@ -3330,7 +3327,7 @@ export const snapshot = {
       ],
       "tokenEstimated": false,
       "tokenBasis": "reported_input_output",
-      "elapsedMs": 3342605,
+      "elapsedMs": 4728563,
       "timeEstimated": null,
       "costUsd": 0.472598,
       "costCoverage": "complete"
@@ -3357,7 +3354,7 @@ export const snapshot = {
       ],
       "tokenEstimated": false,
       "tokenBasis": "reported_input_output",
-      "elapsedMs": 3186749,
+      "elapsedMs": 5681687,
       "timeEstimated": null,
       "costUsd": 4.473329,
       "costCoverage": "complete"
