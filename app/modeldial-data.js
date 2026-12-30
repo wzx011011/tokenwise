@@ -3,8 +3,8 @@ export const snapshot = {
   "url": "https://modeldial.com/leaderboard/coding",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "changes": "筛选公开且五轴完整的配置，选取部分字段并调整字段名。",
-  "batch": "overall-4cd60ca2d96787d09a0b85a8",
-  "publishedAt": "2026-12-28T07:47:08.054Z",
+  "batch": "overall-1f378b0aeeb4ef1282fc1f77",
+  "publishedAt": "2026-12-29T13:27:13.997Z",
   "rows": [
     {
       "id": "cloudflare-reference:gpt-6-astra:max",
@@ -2122,7 +2122,7 @@ export const snapshot = {
       "tokenBasis": "reported_input_output",
       "elapsedMs": 13652439,
       "timeEstimated": true,
-      "costUsd": 14.2440614,
+      "costUsd": 14.5591884,
       "costCoverage": "estimated"
     },
     {
@@ -3386,8 +3386,8 @@ export const snapshot = {
   "execution": {
     "url": "https://modeldial.com/leaderboard/intelligence",
     "changes": "筛选公开配置，整理三场景与五项得分，耗时换算为秒和分钟，部分数值四舍五入。",
-    "batch": "axis-release-b7e83ae5-537d-45f1-8c4f-383fa16b2398",
-    "publishedAt": "2026-12-26T09:03:18.205Z",
+    "batch": "axis-release-763416f7-7bec-4217-9948-720a6f526a39",
+    "publishedAt": "2026-12-29T13:18:33.360Z",
     "profile": "autonomous-execution-v1-c1_30-c2_35-c3v2_35-optionA-20261128",
     "rows": [
       {
@@ -10433,7 +10433,7 @@ export const snapshot = {
         },
         "turns": 44,
         "elapsedMs": 7016846,
-        "costUsd": 1.390933,
+        "costUsd": 1.941596,
         "costCoverage": "estimated",
         "cases": [
           {
@@ -10447,7 +10447,7 @@ export const snapshot = {
             },
             "turns": 14,
             "elapsedMs": 812035,
-            "costUsd": 0.235536,
+            "costUsd": 0.471072,
             "costCoverage": "complete"
           },
           {
@@ -10461,7 +10461,7 @@ export const snapshot = {
             },
             "turns": 14,
             "elapsedMs": 764021,
-            "costUsd": 0.315127,
+            "costUsd": 0.630254,
             "costCoverage": "complete"
           },
           {
