@@ -3,8 +3,8 @@ export const snapshot = {
   "url": "https://modeldial.com/leaderboard/coding",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "changes": "筛选公开且五轴完整的配置，选取部分字段并调整字段名。",
-  "batch": "overall-1f378b0aeeb4ef1282fc1f77",
-  "publishedAt": "2026-12-29T13:27:13.997Z",
+  "batch": "overall-abfa7a369e9615040d7883db",
+  "publishedAt": "2026-12-30T23:50:11.351Z",
   "rows": [
     {
       "id": "cloudflare-reference:gpt-6-astra:max",
@@ -1528,7 +1528,7 @@ export const snapshot = {
       "tokenBasis": "reported_input_output",
       "elapsedMs": 13146362,
       "timeEstimated": true,
-      "costUsd": 0,
+      "costUsd": 0.133181,
       "costCoverage": "estimated"
     },
     {
@@ -1704,7 +1704,7 @@ export const snapshot = {
       "tokenBasis": "reported_input_output",
       "elapsedMs": 8359886,
       "timeEstimated": true,
-      "costUsd": 7.991046,
+      "costUsd": 8.819081,
       "costCoverage": "estimated"
     },
     {
@@ -2145,7 +2145,7 @@ export const snapshot = {
       "tokenBasis": "reported_input_output",
       "elapsedMs": 26030363,
       "timeEstimated": true,
-      "costUsd": 3.51294273,
+      "costUsd": 3.51266073,
       "costCoverage": "estimated"
     },
     {
@@ -2220,7 +2220,7 @@ export const snapshot = {
       "tokenBasis": "reported_input_output",
       "elapsedMs": 42904005,
       "timeEstimated": true,
-      "costUsd": 314.30641259,
+      "costUsd": 312.37544459,
       "costCoverage": "estimated"
     },
     {
@@ -2588,10 +2588,10 @@ export const snapshot = {
       "costCoverage": "partial"
     },
     {
-      "id": "mac-gateway:qoder/hmodel:max",
-      "model": "qoder/hmodel",
+      "id": "evaluated:hungerg:max",
+      "model": "hungerg",
       "name": "HungerG",
-      "route": "mac-gateway",
+      "route": "evaluated",
       "effort": "max",
       "scores": {
         "overall": 43.87,
@@ -2615,10 +2615,10 @@ export const snapshot = {
       "costCoverage": "unknown"
     },
     {
-      "id": "mac-gateway:devin/swe-2-1:max",
+      "id": "evaluated:devin/swe-2-1:max",
       "model": "devin/swe-2-1",
       "name": "SWE-2.1",
-      "route": "mac-gateway",
+      "route": "evaluated",
       "effort": "max",
       "scores": {
         "overall": 52.02,
@@ -2628,11 +2628,8 @@ export const snapshot = {
         "aesthetics": 30,
         "maintainability": 55
       },
-      "tokens": 85495420,
-      "tokenCoverage": "partial",
-      "tokenAxes": [
-        "backend"
-      ],
+      "tokens": null,
+      "tokenCoverage": "unknown",
       "tokenEstimated": false,
       "tokenBasis": "reported_input_output",
       "elapsedMs": 16200740,
@@ -2745,10 +2742,10 @@ export const snapshot = {
       "costCoverage": "complete"
     },
     {
-      "id": "mac-gateway:trae-cn/Kuka-T-max:default",
-      "model": "trae-cn/Kuka-T-max",
+      "id": "evaluated:kuka-t-max:default",
+      "model": "kuka-t-max",
       "name": "Kuka-T",
-      "route": "mac-gateway",
+      "route": "evaluated",
       "effort": "default",
       "scores": {
         "overall": 55.85,
@@ -2835,10 +2832,9 @@ export const snapshot = {
         "aesthetics": 25,
         "maintainability": 51
       },
-      "tokens": 129380004,
+      "tokens": 73257,
       "tokenCoverage": "partial",
       "tokenAxes": [
-        "backend",
         "frontend"
       ],
       "tokenEstimated": false,
@@ -2846,7 +2842,7 @@ export const snapshot = {
       "elapsedMs": 13742708,
       "timeEstimated": null,
       "costUsd": null,
-      "costCoverage": "unknown"
+      "costCoverage": "partial"
     },
     {
       "id": "openrouter:meta/muse-ember-1.1:free:max",
@@ -3307,10 +3303,10 @@ export const snapshot = {
       "costCoverage": "complete"
     },
     {
-      "id": "mac-gateway:workbuddy/hy4flash-dev:high",
-      "model": "workbuddy/hy4flash-dev",
+      "id": "evaluated:tencent/hy4.1-flash:high",
+      "model": "tencent/hy4.1-flash",
       "name": "HY4.1-flash",
-      "route": "mac-gateway",
+      "route": "evaluated",
       "effort": "high",
       "scores": {
         "overall": 47.32,
@@ -3320,11 +3316,8 @@ export const snapshot = {
         "aesthetics": 15,
         "maintainability": 49
       },
-      "tokens": 64310225,
-      "tokenCoverage": "partial",
-      "tokenAxes": [
-        "backend"
-      ],
+      "tokens": null,
+      "tokenCoverage": "unknown",
       "tokenEstimated": false,
       "tokenBasis": "reported_input_output",
       "elapsedMs": 4728563,
@@ -3386,8 +3379,8 @@ export const snapshot = {
   "execution": {
     "url": "https://modeldial.com/leaderboard/intelligence",
     "changes": "筛选公开配置，整理三场景与五项得分，耗时换算为秒和分钟，部分数值四舍五入。",
-    "batch": "axis-release-763416f7-7bec-4217-9948-720a6f526a39",
-    "publishedAt": "2026-12-29T13:18:33.360Z",
+    "batch": "axis-release-d3140cd1-1a1f-406e-8ab1-c051f43f6ea4",
+    "publishedAt": "2026-12-30T23:29:34.272Z",
     "profile": "autonomous-execution-v1-c1_30-c2_35-c3v2_35-optionA-20261128",
     "rows": [
       {
@@ -4282,7 +4275,7 @@ export const snapshot = {
         },
         "turns": 44,
         "elapsedMs": 1739961,
-        "costUsd": 0.345669,
+        "costUsd": 0.370359,
         "costCoverage": "complete",
         "cases": [
           {
@@ -4296,7 +4289,7 @@ export const snapshot = {
             },
             "turns": 14,
             "elapsedMs": 454943,
-            "costUsd": 0.078064,
+            "costUsd": 0.08364,
             "costCoverage": "complete"
           },
           {
@@ -4310,7 +4303,7 @@ export const snapshot = {
             },
             "turns": 14,
             "elapsedMs": 405578,
-            "costUsd": 0.075482,
+            "costUsd": 0.080873,
             "costCoverage": "complete"
           },
           {
@@ -4324,7 +4317,7 @@ export const snapshot = {
             },
             "turns": 16,
             "elapsedMs": 879440,
-            "costUsd": 0.192123,
+            "costUsd": 0.205846,
             "costCoverage": "complete"
           }
         ],
@@ -8179,7 +8172,7 @@ export const snapshot = {
         },
         "turns": 41,
         "elapsedMs": 1503964,
-        "costUsd": 1.624463,
+        "costUsd": 3.248927,
         "costCoverage": "complete",
         "cases": [
           {
@@ -8193,7 +8186,7 @@ export const snapshot = {
             },
             "turns": 13,
             "elapsedMs": 823739,
-            "costUsd": 0.796428,
+            "costUsd": 1.592857,
             "costCoverage": "complete"
           },
           {
@@ -8207,7 +8200,7 @@ export const snapshot = {
             },
             "turns": 12,
             "elapsedMs": 285558,
-            "costUsd": 0.180717,
+            "costUsd": 0.361434,
             "costCoverage": "complete"
           },
           {
@@ -8221,7 +8214,7 @@ export const snapshot = {
             },
             "turns": 16,
             "elapsedMs": 394667,
-            "costUsd": 0.647318,
+            "costUsd": 1.294636,
             "costCoverage": "complete"
           }
         ],
@@ -9246,10 +9239,10 @@ export const snapshot = {
         "flags": []
       },
       {
-        "id": "mac-gateway:devin/swe-2-1:max",
+        "id": "evaluated:devin/swe-2-1:max",
         "model": "devin/swe-2-1",
         "name": "SWE-2.1",
-        "route": "mac-gateway",
+        "route": "evaluated",
         "effort": "max",
         "scores": {
           "overall": 50.31,
@@ -9318,10 +9311,10 @@ export const snapshot = {
         "flags": []
       },
       {
-        "id": "mac-gateway:qoder/hmodel:max",
-        "model": "qoder/hmodel",
+        "id": "evaluated:hungerg:max",
+        "model": "hungerg",
         "name": "HungerG",
-        "route": "mac-gateway",
+        "route": "evaluated",
         "effort": "max",
         "scores": {
           "overall": 30.32,
@@ -9775,7 +9768,7 @@ export const snapshot = {
         },
         "turns": 42,
         "elapsedMs": 11934189,
-        "costUsd": 111.800374,
+        "costUsd": 107.948076,
         "costCoverage": "complete",
         "cases": [
           {
@@ -9789,7 +9782,7 @@ export const snapshot = {
             },
             "turns": 14,
             "elapsedMs": 3418333,
-            "costUsd": 22.378188,
+            "costUsd": 20.456858,
             "costCoverage": "complete"
           },
           {
@@ -9803,7 +9796,7 @@ export const snapshot = {
             },
             "turns": 12,
             "elapsedMs": 3207274,
-            "costUsd": 25.298069,
+            "costUsd": 25.264967,
             "costCoverage": "complete"
           },
           {
@@ -9817,7 +9810,7 @@ export const snapshot = {
             },
             "turns": 16,
             "elapsedMs": 5308582,
-            "costUsd": 64.124117,
+            "costUsd": 62.226251,
             "costCoverage": "complete"
           }
         ],
@@ -10361,7 +10354,7 @@ export const snapshot = {
         },
         "turns": 44,
         "elapsedMs": 255240,
-        "costUsd": 0,
+        "costUsd": 0.193597,
         "costCoverage": "complete",
         "cases": [
           {
@@ -10375,7 +10368,7 @@ export const snapshot = {
             },
             "turns": 14,
             "elapsedMs": 87441,
-            "costUsd": 0,
+            "costUsd": 0.060416,
             "costCoverage": "complete"
           },
           {
@@ -10389,7 +10382,7 @@ export const snapshot = {
             },
             "turns": 14,
             "elapsedMs": 67581,
-            "costUsd": 0,
+            "costUsd": 0.044357,
             "costCoverage": "complete"
           },
           {
@@ -10403,7 +10396,7 @@ export const snapshot = {
             },
             "turns": 16,
             "elapsedMs": 100218,
-            "costUsd": 0,
+            "costUsd": 0.088824,
             "costCoverage": "complete"
           }
         ],
@@ -11011,7 +11004,7 @@ export const snapshot = {
         },
         "turns": 44,
         "elapsedMs": 18959777,
-        "costUsd": 1.126493,
+        "costUsd": 1.126079,
         "costCoverage": "complete",
         "cases": [
           {
@@ -11025,7 +11018,7 @@ export const snapshot = {
             },
             "turns": 14,
             "elapsedMs": 5433345,
-            "costUsd": 0.355846,
+            "costUsd": 0.355714,
             "costCoverage": "complete"
           },
           {
@@ -11039,7 +11032,7 @@ export const snapshot = {
             },
             "turns": 14,
             "elapsedMs": 4026240,
-            "costUsd": 0.257532,
+            "costUsd": 0.257441,
             "costCoverage": "complete"
           },
           {
@@ -11053,7 +11046,7 @@ export const snapshot = {
             },
             "turns": 16,
             "elapsedMs": 9500192,
-            "costUsd": 0.513115,
+            "costUsd": 0.512924,
             "costCoverage": "complete"
           }
         ],
@@ -11206,10 +11199,10 @@ export const snapshot = {
         "flags": []
       },
       {
-        "id": "mac-gateway:trae-cn/Kuka-T-max:default",
-        "model": "trae-cn/Kuka-T-max",
+        "id": "evaluated:kuka-t-max:default",
+        "model": "kuka-t-max",
         "name": "Kuka-T",
-        "route": "mac-gateway",
+        "route": "evaluated",
         "effort": "default",
         "scores": {
           "overall": 45.81,
@@ -11445,8 +11438,8 @@ export const snapshot = {
         },
         "turns": 43,
         "elapsedMs": 1984778,
-        "costUsd": null,
-        "costCoverage": "unknown",
+        "costUsd": 0.064066,
+        "costCoverage": "complete",
         "cases": [
           {
             "score": 60.05,
@@ -11459,8 +11452,8 @@ export const snapshot = {
             },
             "turns": 13,
             "elapsedMs": 181498,
-            "costUsd": null,
-            "costCoverage": "unknown"
+            "costUsd": 0.022645,
+            "costCoverage": "complete"
           },
           {
             "score": 43.35,
@@ -11473,8 +11466,8 @@ export const snapshot = {
             },
             "turns": 14,
             "elapsedMs": 383664,
-            "costUsd": null,
-            "costCoverage": "unknown"
+            "costUsd": 0.008141,
+            "costCoverage": "complete"
           },
           {
             "score": 12.59,
@@ -11487,8 +11480,8 @@ export const snapshot = {
             },
             "turns": 16,
             "elapsedMs": 1419616,
-            "costUsd": null,
-            "costCoverage": "unknown"
+            "costUsd": 0.03328,
+            "costCoverage": "complete"
           }
         ],
         "flags": []
@@ -12718,10 +12711,10 @@ export const snapshot = {
         "flags": []
       },
       {
-        "id": "mac-gateway:workbuddy/hy4flash-dev:high",
-        "model": "workbuddy/hy4flash-dev",
+        "id": "evaluated:tencent/hy4.1-flash:high",
+        "model": "tencent/hy4.1-flash",
         "name": "HY4.1-flash",
-        "route": "mac-gateway",
+        "route": "evaluated",
         "effort": "high",
         "scores": {
           "overall": 47.64,
