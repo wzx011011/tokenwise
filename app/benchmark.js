@@ -1,7 +1,7 @@
-import { observations as data } from './observations.js?v=d29de3e4d737';
-import { cases } from './cases.js?v=d29de3e4d737';
-import { escape } from './official-view.js?v=d29de3e4d737';
-import { icon } from './visuals.js?v=d29de3e4d737';
+import { observations as data } from './observations.js?v=2072efcc3fc7';
+import { cases } from './cases.js?v=2072efcc3fc7';
+import { escape } from './official-view.js?v=2072efcc3fc7';
+import { icon } from './visuals.js?v=2072efcc3fc7';
 
 const number = n => n.toLocaleString('zh-CN');
 const approximate = n => n === 0 ? '不足 1 万' : '约 ' + number(n / 10000) + ' 万';
